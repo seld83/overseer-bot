@@ -58,6 +58,8 @@ function ChannelRow({ item, label, d, set, roleOpts, presets }) {
   const c = d.channels[item.key] || {};
   const upd = (patch) => set((x) => ({ ...x, channels: { ...x.channels, [item.key]: { ...c, ...patch } } }));
   const roles = c.roles || [];
+  const [rq, setRq] = useState("");
+  const shown = roleOpts.filter((r) => roles.includes(r.id) || !rq || r.label.toLowerCase().includes(rq.toLowerCase())).slice(0, rq ? 60 : 12);
   return (
     <div className="rounded-xl bg-[#F9F8FF] p-3" data-testid={`auto-ch-${tid(item.key)}`}>
       <div className="flex flex-wrap items-center gap-2">
@@ -74,8 +76,9 @@ function ChannelRow({ item, label, d, set, roleOpts, presets }) {
             {Object.entries(presets).map(([k, l]) => <option key={k} value={k}>{l}{k === item.preset ? " (recommended)" : ""}</option>)}
           </select>
           <div className="text-xs text-[#8A87A1]">{PERM_TEXT[c.preset || item.preset]} Also let these roles see it:</div>
+          <input data-testid={`auto-ch-role-search-${tid(item.key)}`} className="taffy-input w-full text-sm py-1.5" placeholder={`Search ${roleOpts.length} roles`} value={rq} onChange={(e) => setRq(e.target.value)} />
           <div className="flex flex-wrap gap-1.5">
-            {roleOpts.map((r) => {
+            {shown.map((r) => {
               const on = roles.includes(r.id);
               return <button key={r.id} type="button" data-testid={`auto-ch-role-${tid(item.key)}-${tid(r.id)}`} onClick={() => upd({ roles: on ? roles.filter((x) => x !== r.id) : [...roles, r.id] })}
                 className={`rounded-full px-2.5 py-1 text-xs font-bold border-2 transition-colors duration-150 ${on ? "bg-[#B8E0D2] border-[#95D5B2]" : "border-[#E8E6F2] bg-white"}`}>{r.label}</button>;
@@ -135,7 +138,7 @@ export default function AutoSetupDialog({ api, gid, items, labels, presets, guil
       <DialogContent className="max-w-2xl max-h-[88vh] overflow-y-auto" data-testid="auto-setup-dialog">
         <DialogHeader>
           {!edited && (todo.length > 0) && (
-            <button type="button" data-testid="auto-create-now" disabled={busy} onClick={start} className="taffy-btn btn-primary w-full justify-center mb-3 mr-8">
+            <button type="button" data-testid="auto-create-now" disabled={busy} onClick={start} className="taffy-btn btn-primary w-[calc(100%-2.5rem)] justify-center mb-3">
               <Sparkles size={16} /> {busy ? "Setting up…" : "Create Now"}</button>
           )}
           <DialogTitle className="font-fredoka text-2xl">Automatic Setup</DialogTitle>

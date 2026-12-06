@@ -135,7 +135,7 @@ export default function QuickSetupTab({ api, gid }) {
           <span className="text-[#8A87A1]">Overseer's role: <b>{data.bot.top_role}</b> — it can only manage roles below it.</span>
         </div>
       </Card>
-      <div className="grid xl:grid-cols-2 gap-6">
+      <div className="grid xl:grid-cols-2 gap-6 items-start">
         <Card title="Roles" testid="qs-roles">{list(["role"])}</Card>
         <Card title="Channels & categories" testid="qs-channels">{list(["category", "text"])}</Card>
       </div>
