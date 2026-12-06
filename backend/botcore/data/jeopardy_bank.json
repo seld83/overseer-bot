@@ -1,0 +1,3583 @@
+{
+"science": {
+"200": [
+[
+"H2O is the chemical formula for this common liquid.",
+"Water",
+[]
+],
+[
+"This scale, named for a Swedish astronomer, sets water's freezing point at 0 and boiling point at 100 degrees.",
+"Celsius",
+[
+"Centigrade"
+]
+],
+[
+"Our Moon's gravity is the main cause of these twice-daily rises and falls of the sea.",
+"Tides",
+[
+"Tide",
+"Ocean tides"
+]
+],
+[
+"Water boils at 100 degrees on this temperature scale, named for a Swedish astronomer.",
+"Celsius",
+[
+"Centigrade",
+"Celsius scale"
+]
+],
+[
+"This German-born physicist developed the theory of general relativity, published in 1915.",
+"Albert Einstein",
+[
+"Einstein"
+]
+],
+[
+"The Greek letter pi represents the ratio of a circle's circumference to this measurement.",
+"Its diameter",
+[
+"diameter"
+]
+]
+],
+"400": [
+[
+"Chemical symbol Au comes from the Latin 'aurum' and stands for this precious metal.",
+"Gold",
+[]
+],
+[
+"The Milky Way is this type of galaxy, named for its pinwheel-like arms.",
+"Spiral",
+[
+"Spiral galaxy",
+"Barred spiral"
+]
+],
+[
+"A rainbow forms when sunlight is split into colors by this process of bending light through water droplets.",
+"Refraction",
+[
+"Dispersion"
+]
+],
+[
+"This bone, also called the thigh bone, is the longest in the human body.",
+"Femur",
+[
+"Thigh bone",
+"Thighbone"
+]
+],
+[
+"A scientist who studies fossils and prehistoric life is called this.",
+"Paleontologist",
+[
+"Palaeontologist"
+]
+],
+[
+"This type of simple machine, like a ramp, is a flat surface set at an angle.",
+"Inclined plane",
+[
+"Ramp",
+"Incline"
+]
+],
+[
+"This type of blood cell, also called an erythrocyte, carries oxygen using hemoglobin.",
+"Red blood cell",
+[
+"Red blood cells",
+"Erythrocyte",
+"RBC"
+]
+],
+[
+"This unit of force is named for the scientist who also lends his name to a famous apple-related legend.",
+"Newton",
+[
+"The newton",
+"N"
+]
+],
+[
+"This Polish-born scientist won Nobel Prizes in both Physics and Chemistry and discovered polonium and radium with her husband Pierre.",
+"Marie Curie",
+[
+"Curie",
+"Madame Curie"
+]
+],
+[
+"In 1928 Alexander Fleming noticed that this mold, genus Penicillium, killed nearby bacteria, leading to the first true antibiotic.",
+"Penicillin",
+[
+"Penicillium",
+"Penicillium mold"
+]
+],
+[
+"This large bone of the upper leg is the longest in the human body.",
+"Femur",
+[
+"Thigh bone",
+"Thighbone"
+]
+],
+[
+"Pioneered by Edward Jenner in 1796, the first vaccine was developed to protect against this disease.",
+"Smallpox",
+[
+"small pox"
+]
+],
+[
+"Named for an Italian physicist, this unit measures electric potential difference.",
+"Volt",
+[
+"volts",
+"V"
+]
+],
+[
+"This Austrian monk's experiments with pea plants laid the foundation for the study of genetics.",
+"Gregor Mendel",
+[
+"Mendel"
+]
+],
+[
+"This lightest noble gas, atomic number 2, is used to fill balloons and cool MRI magnets.",
+"Helium",
+[
+"He"
+]
+]
+],
+"600": [
+[
+"The red pigment in blood that carries oxygen is called this.",
+"Hemoglobin",
+[
+"Haemoglobin"
+]
+],
+[
+"This element, atomic number 79, has the chemical symbol Au.",
+"Gold",
+[
+"Au"
+]
+],
+[
+"This scale for measuring mineral hardness has talc at 1 and diamond at 10.",
+"Mohs scale",
+[
+"Mohs",
+"Mohs hardness scale"
+]
+],
+[
+"This part of the human eye contains rods and cones and converts light into nerve signals.",
+"Retina",
+[
+"The retina"
+]
+],
+[
+"This element, atomic number 79, has the chemical symbol Au.",
+"Gold",
+[
+"Au"
+]
+],
+[
+"This scale, ranging from 1 to 10, rates the hardness of minerals, with talc at the bottom and diamond at the top.",
+"Mohs scale",
+[
+"Mohs",
+"Mohs hardness scale"
+]
+],
+[
+"This German physicist discovered X-rays in 1895 and won the first Nobel Prize in Physics.",
+"Wilhelm Röntgen",
+[
+"Wilhelm Roentgen",
+"Roentgen",
+"Röntgen"
+]
+],
+[
+"This phenomenon, in which light bends as it passes from air into water, is called this.",
+"Refraction",
+[
+"refract"
+]
+],
+[
+"With atomic number 3, this is the lightest of all the metals on the periodic table.",
+"Lithium",
+[
+"Li"
+]
+],
+[
+"The pineal gland secretes this hormone that helps regulate the sleep-wake cycle.",
+"Melatonin",
+[]
+],
+[
+"Light from distant galaxies receding from us is stretched to longer wavelengths, an effect called this.",
+"Redshift",
+[
+"Red shift",
+"Cosmological redshift"
+]
+]
+],
+"800": [
+[
+"The Latin name 'Homo sapiens' translates roughly to 'wise' this.",
+"Man",
+[
+"human",
+"person"
+]
+],
+[
+"This soft mineral, the main ingredient of talcum powder's namesake, sits at 1 on the Mohs hardness scale.",
+"Talc",
+[]
+],
+[
+"Named for a British scientist who studied electromagnetism, this is the SI unit of capacitance.",
+"Farad",
+[
+"The farad",
+"F"
+]
+],
+[
+"Limestone becomes marble through this type of change driven by heat and pressure, giving its rock class the same name.",
+"Metamorphism",
+[
+"Metamorphic",
+"Metamorphic rock"
+]
+],
+[
+"This 17th-century Anglo-Irish scientist's law states that at constant temperature, the pressure and volume of a gas are inversely proportional.",
+"Boyle's law",
+[
+"Boyle",
+"Robert Boyle"
+]
+],
+[
+"Created in 1805 by a British naval officer, this scale rates wind force from 0 to 12.",
+"Beaufort scale",
+[
+"Beaufort",
+"The Beaufort scale"
+]
+],
+[
+"This Swedish naturalist formalized binomial nomenclature in his 1753 work Species Plantarum.",
+"Carl Linnaeus",
+[
+"Linnaeus",
+"Carl Linne",
+"Linne"
+]
+],
+[
+"Named for an Italian scientist, this organelle modifies, sorts and packages proteins for secretion.",
+"Golgi apparatus",
+[
+"Golgi body",
+"Golgi complex",
+"Golgi"
+]
+],
+[
+"The Krebs cycle is also named for this acid found in lemons and limes.",
+"Citric acid",
+[
+"Citrate"
+]
+],
+[
+"With atomic number 3, this alkali metal is the least dense of all metals.",
+"Lithium",
+[]
+],
+[
+"Nicknamed 'water bears', these microscopic animals can survive the vacuum of space in a dried-out state.",
+"Tardigrades",
+[
+"Tardigrade",
+"Water bears"
+]
+]
+],
+"1000": [
+[
+"Immune cells such as macrophages destroy bacteria through this process, whose name means roughly 'cell eating'.",
+"Phagocytosis",
+[
+"Phagocytose"
+]
+],
+[
+"The Chandrasekhar limit, about 1.4 solar masses, is the maximum mass of this type of stellar remnant.",
+"White dwarf",
+[
+"A white dwarf",
+"White dwarf star"
+]
+],
+[
+"A deficiency of this B vitamin, also known as B1, causes the disease beriberi.",
+"Thiamine",
+[
+"Thiamin",
+"Vitamin B1",
+"B1"
+]
+],
+[
+"Of the seven SI base units, this one, named for a wax light source, measures luminous intensity.",
+"Candela",
+[
+"cd"
+]
+],
+[
+"Atoms of different elements that share the same mass number, such as argon-40 and calcium-40, are given this name.",
+"Isobars",
+[
+"Isobar"
+]
+],
+[
+"Neptune's largest moon, it orbits the planet in a retrograde direction and is likely a captured Kuiper Belt object.",
+"Triton",
+[]
+],
+[
+"In 1828 this German chemist synthesized urea from ammonium cyanate, undermining the idea of a special 'vital force' in organic matter.",
+"Friedrich Wöhler",
+[
+"Wohler",
+"Friedrich Wohler",
+"Wöhler"
+]
+],
+[
+"The limit of about 1.4 solar masses for a stable white dwarf bears the name of this Indian-American astrophysicist.",
+"Subrahmanyan Chandrasekhar",
+[
+"Chandrasekhar",
+"Chandra"
+]
+],
+[
+"Rubies and sapphires are gem varieties of this aluminum oxide mineral, which rates 9 on the Mohs scale.",
+"Corundum",
+[]
+],
+[
+"Particles with integer spin, such as photons, are called bosons after this Indian physicist.",
+"Satyendra Nath Bose",
+[
+"Bose",
+"S. N. Bose",
+"Satyendra Bose"
+]
+],
+[
+"The blue color of the daytime sky results from this type of scattering, named for a British physicist and Nobel laureate.",
+"Rayleigh scattering",
+[
+"Rayleigh"
+]
+],
+[
+"Insulin-producing beta cells are found in these pancreatic cell clusters named for a German anatomist.",
+"Islets of Langerhans",
+[
+"Langerhans islets",
+"Pancreatic islets",
+"Islets"
+]
+],
+[
+"The boundary between Earth's crust and mantle is named for a Croatian seismologist; its nickname is this 4-letter word.",
+"Moho",
+[
+"Mohorovicic discontinuity",
+"Mohorovičić discontinuity"
+]
+],
+[
+"Barbara McClintock's work on maize led to the discovery of these mobile DNA sequences, popularly called 'jumping genes'.",
+"Transposons",
+[
+"Transposable elements",
+"Transposon",
+"Transposable element"
+]
+],
+[
+"This limit, named for a 19th-century French astronomer, is the distance within which tidal forces will tear apart a satellite held together only by its own gravity.",
+"Roche limit",
+[
+"Roche"
+]
+],
+[
+"While at the Carlsberg Laboratory in 1909, this Danish chemist introduced the pH scale.",
+"Søren Sørensen",
+[
+"Sorensen",
+"Soren Sorensen",
+"S. P. L. Sørensen"
+]
+]
+]
+},
+"geography": {
+"200": [
+[
+"This river, the longest in Africa, flows north through Egypt into the Mediterranean Sea.",
+"Nile",
+[
+"Nile River",
+"The Nile"
+]
+],
+[
+"Lemurs are native to this large island nation off Africa's southeastern coast.",
+"Madagascar",
+[]
+],
+[
+"This Italian city is built on more than 100 small islands in a lagoon and is famous for its canals.",
+"Venice",
+[
+"Venezia"
+]
+],
+[
+"This U.S. state is an island chain that includes Maui, Kauai, and Oahu.",
+"Hawaii",
+[]
+],
+[
+"Kyoto, Osaka, and Mount Fuji are all found in this island country in East Asia.",
+"Japan",
+[]
+],
+[
+"Table Mountain overlooks Cape Town in this country.",
+"South Africa",
+[
+"Republic of South Africa"
+]
+],
+[
+"Famous for its fjords, this Scandinavian country has Oslo as its capital.",
+"Norway",
+[]
+]
+],
+"400": [
+[
+"The Strait of Gibraltar separates Spain from this North African kingdom.",
+"Morocco",
+[]
+],
+[
+"The Danube River flows through Budapest, the capital of this country.",
+"Hungary",
+[]
+],
+[
+"The Great Barrier Reef lies off the coast of this Australian state.",
+"Queensland",
+[]
+],
+[
+"Nairobi is the capital of this East African country.",
+"Kenya",
+[]
+],
+[
+"Istanbul straddles Europe and Asia, but this country's capital is Ankara.",
+"Turkey",
+[
+"Türkiye",
+"Turkiye"
+]
+],
+[
+"Nairobi is the capital of this East African country, which has Mount Kenya within its borders.",
+"Kenya",
+[]
+],
+[
+"Opened in 1869, this Egyptian waterway links the Mediterranean Sea to the Red Sea.",
+"Suez Canal",
+[
+"Suez"
+]
+],
+[
+"Opened in 1869, this man-made waterway in Egypt links the Mediterranean Sea with the Red Sea.",
+"Suez Canal",
+[
+"Suez",
+"The Suez Canal"
+]
+],
+[
+"The Khyber Pass links Afghanistan with this country.",
+"Pakistan",
+[]
+],
+[
+"The Khyber Pass links Afghanistan with this neighboring country.",
+"Pakistan",
+[]
+]
+],
+"600": [
+[
+"This South American country's name is the Spanish word for the line of latitude it straddles.",
+"Ecuador",
+[]
+],
+[
+"Of the five Great Lakes, this one is the largest by surface area.",
+"Lake Superior",
+[
+"Superior"
+]
+],
+[
+"Vienna, Budapest and Belgrade are all national capitals on this river.",
+"Danube",
+[
+"Danube River"
+]
+],
+[
+"This teardrop-shaped island nation lies off the southeastern tip of India.",
+"Sri Lanka",
+[
+"Ceylon"
+]
+],
+[
+"Turkey, Bulgaria, Romania, Ukraine and Georgia all have coastlines on this sea.",
+"Black Sea",
+[
+"The Black Sea"
+]
+],
+[
+"The Amazon River rises in the Peruvian Andes, but most of its length flows through this country.",
+"Brazil",
+[]
+],
+[
+"After flowing through or along the borders of 10 countries, the Danube empties into this sea via a delta in Romania and Ukraine.",
+"Black Sea",
+[
+"The Black Sea"
+]
+],
+[
+"The Mekong River ends its journey to the South China Sea in a large delta in the south of this country.",
+"Vietnam",
+[
+"Viet Nam"
+]
+],
+[
+"This strait separates Russia's Chukotka Peninsula from Alaska's Seward Peninsula.",
+"Bering Strait",
+[
+"Bering Straits",
+"The Bering Strait"
+]
+],
+[
+"Nicknamed the 'Kingdom in the Sky,' this small country is completely surrounded by South Africa.",
+"Lesotho",
+[]
+],
+[
+"This mountainous kingdom is an enclave entirely surrounded by South Africa.",
+"Lesotho",
+[]
+],
+[
+"The Darién Gap, a break in the Pan-American Highway, lies between Panama and this South American country.",
+"Colombia",
+[]
+],
+[
+"This river flows through the capital cities Vienna, Bratislava, Budapest and Belgrade.",
+"Danube",
+[
+"Danube River"
+]
+],
+[
+"The Arctic archipelago of Svalbard is governed by this country.",
+"Norway",
+[]
+],
+[
+"This Himalayan country's flag is the only national flag that is not a quadrilateral.",
+"Nepal",
+[]
+],
+[
+"Mount Kosciuszko is the highest peak on the mainland of this continent.",
+"Australia",
+[]
+],
+[
+"The Mekong River empties into the South China Sea through a vast delta in this country.",
+"Vietnam",
+[
+"Viet Nam"
+]
+],
+[
+"This mountain kingdom is completely surrounded by South Africa.",
+"Lesotho",
+[
+"Kingdom of Lesotho"
+]
+],
+[
+"Its name means \"Land of Fire,\" and this island at South America's southern tip is split between Chile and Argentina.",
+"Tierra del Fuego",
+[]
+],
+[
+"The roadless Darién Gap lies between Panama and this South American country.",
+"Colombia",
+[]
+]
+],
+"800": [
+[
+"This cold desert stretches across northern China and southern Mongolia.",
+"Gobi",
+[
+"Gobi Desert",
+"The Gobi"
+]
+],
+[
+"Of the five Great Lakes, this is the only one located entirely within the United States.",
+"Lake Michigan",
+[
+"Michigan"
+]
+],
+[
+"Along with Russia, Iran, Kazakhstan and Turkmenistan, this country with the capital Baku borders the Caspian Sea.",
+"Azerbaijan",
+[]
+],
+[
+"Formerly British Guiana, this South American country with the capital Georgetown gained independence in 1966.",
+"Guyana",
+[]
+],
+[
+"Vientiane is the capital of this landlocked Southeast Asian country.",
+"Laos",
+[
+"Lao PDR"
+]
+],
+[
+"Mount Kosciuszko is the highest peak on the mainland of this country.",
+"Australia",
+[]
+],
+[
+"The Palk Strait separates India from this island nation.",
+"Sri Lanka",
+[
+"Ceylon"
+]
+],
+[
+"This tiny principality lies in the Pyrenees between France and Spain.",
+"Andorra",
+[]
+],
+[
+"Thimphu is the capital of this Himalayan kingdom.",
+"Bhutan",
+[
+"Kingdom of Bhutan"
+]
+]
+],
+"1000": [
+[
+"The Blue Nile and the White Nile join at this Sudanese city to form the main Nile.",
+"Khartoum",
+[]
+],
+[
+"The Bosporus and the Dardanelles are linked by this small inland sea.",
+"Sea of Marmara",
+[
+"Marmara Sea",
+"Marmara"
+]
+],
+[
+"The Skagerrak strait separates Norway from the Jutland peninsula of this country.",
+"Denmark",
+[]
+],
+[
+"Africa's deepest lake, it is a long, narrow Rift Valley lake bordered by Tanzania, Burundi, Zambia and the DRC.",
+"Lake Tanganyika",
+[
+"Tanganyika"
+]
+],
+[
+"Issyk-Kul, one of the world's largest mountain lakes, lies in this Central Asian country.",
+"Kyrgyzstan",
+[
+"Kyrgyz Republic"
+]
+],
+[
+"Lake Tanganyika, the world's longest freshwater lake, is bordered by Tanzania, Burundi, the Democratic Republic of the Congo and this country.",
+"Zambia",
+[]
+],
+[
+"Paramaribo is the capital of this former Dutch colony on South America's northeast coast.",
+"Suriname",
+[
+"Surinam"
+]
+]
+]
+},
+"history": {
+"200": [
+[
+"This ancient wonder of Egypt, built for Pharaoh Khufu, is the only one of the Seven Wonders still largely standing.",
+"Great Pyramid of Giza",
+[
+"Great Pyramid",
+"Pyramid of Khufu",
+"Pyramids of Giza"
+]
+],
+[
+"The Mayflower carried these religious separatists to Plymouth in 1620.",
+"Pilgrims",
+[
+"The Pilgrims"
+]
+],
+[
+"This English king had six wives and broke with the Roman Catholic Church.",
+"Henry VIII",
+[
+"Henry the Eighth",
+"King Henry VIII"
+]
+],
+[
+"This 1889 French landmark was built for the World's Fair and designed by the firm of Gustave Eiffel.",
+"Eiffel Tower",
+[
+"The Eiffel Tower"
+]
+],
+[
+"In 1903, brothers Orville and Wilbur made the first powered airplane flights at Kitty Hawk, North Carolina; they share this surname.",
+"Wright",
+[
+"Wright brothers"
+]
+],
+[
+"This 1963 event saw Martin Luther King Jr. deliver his 'I Have a Dream' speech in Washington, D.C.",
+"March on Washington",
+[
+"The March on Washington",
+"Civil Rights March on Washington"
+]
+],
+[
+"This ancient civilization built the Colosseum in its capital city.",
+"Romans",
+[
+"Ancient Rome",
+"Roman Empire",
+"Rome"
+]
+],
+[
+"This 1914 assassination of Archduke Franz Ferdinand in Sarajevo helped trigger this global conflict.",
+"World War I",
+[
+"WWI",
+"First World War",
+"The Great War"
+]
+],
+[
+"This 1969 NASA mission saw Neil Armstrong and Buzz Aldrin land on the Moon.",
+"Apollo 11",
+[
+"Apollo Eleven"
+]
+],
+[
+"This English king broke with the Roman Catholic Church in the 1530s and had six wives.",
+"Henry VIII",
+[
+"Henry the Eighth",
+"King Henry VIII"
+]
+],
+[
+"This 1773 colonial protest in Boston saw tea thrown into the harbor.",
+"Boston Tea Party",
+[
+"The Boston Tea Party"
+]
+],
+[
+"This German printer introduced movable-type printing to Europe around 1440.",
+"Johannes Gutenberg",
+[
+"Gutenberg"
+]
+],
+[
+"This 1960s crisis over Soviet missiles in Cuba brought the U.S. and USSR close to nuclear war.",
+"Cuban Missile Crisis",
+[
+"The Cuban Missile Crisis",
+"Missile Crisis of 1962"
+]
+]
+],
+"400": [
+[
+"In 1066, William the Conqueror won this battle on English soil against King Harold II.",
+"Battle of Hastings",
+[
+"Hastings"
+]
+],
+[
+"In 1215, King John of England sealed this charter at Runnymede, limiting royal power.",
+"Magna Carta",
+[
+"Magna Charta"
+]
+],
+[
+"This Carthaginian general famously crossed the Alps with elephants to attack Rome.",
+"Hannibal",
+[
+"Hannibal Barca"
+]
+],
+[
+"This Roman emperor reportedly 'fiddled' while Rome burned in 64 AD, according to legend.",
+"Nero",
+[
+"Emperor Nero"
+]
+],
+[
+"In 1066, William the Conqueror won this battle against King Harold II of England.",
+"Battle of Hastings",
+[
+"Hastings"
+]
+],
+[
+"This 1215 charter, sealed by King John at Runnymede, limited the power of the English monarch.",
+"Magna Carta",
+[
+"Magna Carta Libertatum",
+"The Great Charter"
+]
+],
+[
+"This 1storm-named 1588 naval event saw England defeat a Spanish fleet sent by Philip II.",
+"Spanish Armada",
+[
+"The Spanish Armada",
+"Armada"
+]
+],
+[
+"This Carthaginian general famously crossed the Alps with elephants to attack Rome.",
+"Hannibal",
+[
+"Hannibal Barca"
+]
+],
+[
+"As Prussia's minister-president, this \"Iron Chancellor\" engineered the unification of Germany under Wilhelm I in 1871.",
+"Otto von Bismarck",
+[
+"Bismarck"
+]
+],
+[
+"At Agincourt in 1415, English longbowmen helped this king, the subject of a Shakespeare play, defeat a larger French army.",
+"Henry V",
+[
+"Henry the Fifth",
+"King Henry V"
+]
+],
+[
+"A grandson of Genghis Khan, he completed the conquest of Song China and founded the Yuan dynasty.",
+"Kublai Khan",
+[
+"Kublai",
+"Khubilai Khan"
+]
+],
+[
+"Tsar Peter the Great founded this Russian city in 1703 on the Neva River as his \"window on Europe.\"",
+"Saint Petersburg",
+[
+"St. Petersburg",
+"St Petersburg"
+]
+],
+[
+"This king founded the Achaemenid Persian Empire after conquering Babylon in 539 BC.",
+"Cyrus the Great",
+[
+"Cyrus II",
+"Cyrus"
+]
+],
+[
+"This Babylonian king is famed for a law code inscribed on a basalt stele that includes \"an eye for an eye\" style penalties.",
+"Hammurabi",
+[
+"Hammurapi"
+]
+],
+[
+"England's Peasants' Revolt of 1381 was triggered largely by the imposition of this kind of per-person tax.",
+"A poll tax",
+[
+"poll tax",
+"head tax"
+]
+],
+[
+"The 1485 Battle of Bosworth Field ended with the death of this English king, the last of the Plantagenets.",
+"Richard III",
+[
+"Richard the Third"
+]
+],
+[
+"The 1954 fall of this fortified valley outpost in northwestern Vietnam ended major French military involvement in Indochina.",
+"Dien Bien Phu",
+[
+"Điện Biên Phủ",
+"Battle of Dien Bien Phu"
+]
+]
+],
+"600": [
+[
+"In 1969, Neil Armstrong and Buzz Aldrin landed on the Moon aboard this Apollo 11 lunar module.",
+"Eagle",
+[
+"The Eagle"
+]
+],
+[
+"This Chinese dynasty, founded by Liu Bang in 206 BCE, gave its name to China's majority ethnic group.",
+"Han dynasty",
+[
+"Han",
+"The Han"
+]
+],
+[
+"In 1066, William of Normandy defeated King Harold II at a battle named for this English town in East Sussex.",
+"Hastings",
+[
+"Battle of Hastings"
+]
+],
+[
+"This woman ruled Egypt as pharaoh in the 15th century BC and built a mortuary temple at Deir el-Bahari.",
+"Hatshepsut",
+[
+"Queen Hatshepsut"
+]
+],
+[
+"In 1822 this French scholar announced his decipherment of Egyptian hieroglyphs using the Rosetta Stone.",
+"Jean-François Champollion",
+[
+"Champollion"
+]
+],
+[
+"The 1868 restoration of imperial rule in Japan gave its name to this era, which lasted until 1912.",
+"Meiji",
+[
+"Meiji era",
+"Meiji Restoration"
+]
+],
+[
+"A revolt in 1857 by Indian soldiers in the East India Company's army is often called this, after the name for such soldiers.",
+"Sepoy Mutiny",
+[
+"Sepoy Rebellion",
+"Indian Rebellion of 1857",
+"Indian Mutiny"
+]
+],
+[
+"During the 1962 Cuban Missile Crisis, President Kennedy called the naval blockade of Cuba by this milder-sounding word.",
+"Quarantine",
+[]
+],
+[
+"Austria's foreign minister, this man dominated the 1814–15 Congress of Vienna.",
+"Klemens von Metternich",
+[
+"Metternich",
+"Prince Metternich"
+]
+],
+[
+"In 216 BC Hannibal destroyed a much larger Roman army at this village in southeastern Italy.",
+"Cannae",
+[
+"Battle of Cannae"
+]
+],
+[
+"In 1822 this Frenchman announced his breakthrough in deciphering Egyptian hieroglyphs using the Rosetta Stone.",
+"Jean-François Champollion",
+[
+"Champollion"
+]
+],
+[
+"A grandson of Genghis Khan, he founded China's Yuan dynasty.",
+"Kublai Khan",
+[
+"Kublai",
+"Khubilai Khan"
+]
+],
+[
+"The Meiji Restoration of 1868 ended the rule of this family's shogunate in Japan.",
+"Tokugawa",
+[
+"Tokugawa shogunate"
+]
+],
+[
+"In 1429 Joan of Arc helped lift the English siege of this city on the Loire.",
+"Orléans",
+[
+"Orleans"
+]
+]
+],
+"800": [
+[
+"King John sealed Magna Carta in 1215 at this meadow beside the River Thames.",
+"Runnymede",
+[
+"Runnymeade"
+]
+],
+[
+"This Austrian statesman dominated the 1815 Congress of Vienna, which redrew Europe after Napoleon's fall.",
+"Klemens von Metternich",
+[
+"Metternich",
+"Prince Metternich"
+]
+],
+[
+"This Athenian general turned historian wrote an account of the war between Athens and Sparta.",
+"Thucydides",
+[]
+],
+[
+"The 1884–85 meeting in the German capital that set rules for European claims in Africa is known by this name.",
+"Berlin Conference",
+[
+"Congress of Berlin 1884",
+"Berlin West Africa Conference"
+]
+],
+[
+"The 1648 peace settlements that ended the Thirty Years' War are named for this region of northwestern Germany.",
+"Westphalia",
+[
+"Peace of Westphalia"
+]
+],
+[
+"The 1857 rebellion in India began among these native soldiers serving in the East India Company's armies.",
+"Sepoys",
+[
+"sepoy"
+]
+],
+[
+"Issued by Henry IV of France in 1598, this edict granted limited toleration to Huguenots until Louis XIV revoked it in 1685.",
+"Edict of Nantes",
+[
+"Nantes"
+]
+],
+[
+"Named for two diplomats, this secret 1916 British-French agreement divided much of the Ottoman Empire's Arab lands into spheres of influence.",
+"Sykes-Picot Agreement",
+[
+"Sykes-Picot",
+"Sykes Picot"
+]
+],
+[
+"In 31 BC Octavian's fleet defeated Mark Antony and Cleopatra in this naval battle off western Greece.",
+"Actium",
+[
+"Battle of Actium"
+]
+],
+[
+"As Austria's foreign minister, this prince dominated the 1814–15 Congress of Vienna.",
+"Metternich",
+[
+"Klemens von Metternich",
+"Prince Metternich"
+]
+],
+[
+"In January 1917 this German foreign secretary's secret telegram proposed a military alliance with Mexico if the U.S. entered World War I.",
+"Arthur Zimmermann",
+[
+"Zimmermann"
+]
+],
+[
+"King John affixed his seal to Magna Carta in 1215 at this meadow beside the Thames.",
+"Runnymede",
+[
+"Runnymeade"
+]
+],
+[
+"In 1757 Robert Clive's East India Company forces defeated the Nawab of Bengal, Siraj ud-Daulah, at this battle.",
+"Plassey",
+[
+"Battle of Plassey",
+"Palashi"
+]
+],
+[
+"Issued in 313 by Constantine and Licinius, this edict named for an Italian city granted Christians freedom of worship.",
+"Edict of Milan",
+[
+"Milan"
+]
+],
+[
+"This 14th-century ruler of the Mali Empire made a 1324 pilgrimage to Mecca whose lavish gold spending reportedly disrupted Cairo's economy.",
+"Mansa Musa",
+[
+"Musa I of Mali",
+"Musa Keita I"
+]
+],
+[
+"Miguel de Cervantes lost the use of his left hand fighting in this 1571 naval battle against the Ottomans.",
+"Lepanto",
+[
+"Battle of Lepanto"
+]
+],
+[
+"In 1819 cavalry charged a reform meeting at St Peter's Field in Manchester in this massacre, whose name mocked Waterloo.",
+"Peterloo",
+[
+"Peterloo Massacre"
+]
+]
+],
+"1000": [
+[
+"The word \"draconian\" comes from the name of this 7th-century BC Athenian lawgiver known for harsh punishments.",
+"Draco",
+[
+"Dracon"
+]
+],
+[
+"In 1071 the Seljuk Turks under Alp Arslan captured Byzantine Emperor Romanos IV at this battle in eastern Anatolia.",
+"Manzikert",
+[
+"Battle of Manzikert",
+"Malazgirt"
+]
+],
+[
+"The 1648 agreements signed at Osnabrück and Münster that ended the Thirty Years' War are named for this region of Germany.",
+"Westphalia",
+[
+"Peace of Westphalia"
+]
+],
+[
+"In 1453 this battle in Gascony, where French cannon crushed an English army, is traditionally considered the last of the Hundred Years' War.",
+"Castillon",
+[
+"Battle of Castillon"
+]
+],
+[
+"Louis XIV's 1685 Edict of Fontainebleau revoked this 1598 edict of Henry IV that had granted toleration to the Huguenots.",
+"Edict of Nantes",
+[
+"Nantes"
+]
+],
+[
+"Horrified by the carnage of his c. 261 BC conquest of this eastern Indian region, Emperor Ashoka turned toward Buddhism.",
+"Kalinga",
+[
+"Kalinga War"
+]
+],
+[
+"Signed in 1854 after Commodore Perry's return to Japan, this treaty opened the ports of Shimoda and Hakodate to American ships.",
+"Treaty of Kanagawa",
+[
+"Kanagawa",
+"Convention of Kanagawa"
+]
+],
+[
+"Claiming to be the dead Tsar Peter III, this Don Cossack led a massive 1773–75 uprising against Catherine the Great.",
+"Pugachev",
+[
+"Yemelyan Pugachev",
+"Emelyan Pugachev"
+]
+],
+[
+"The principle cuius regio, eius religio, letting each German prince set his territory's religion, was established by this 1555 peace.",
+"Peace of Augsburg",
+[
+"Augsburg",
+"Religious Peace of Augsburg"
+]
+]
+]
+},
+"animals": {
+"200": [
+[
+"This black-and-white bear native to China eats almost nothing but bamboo.",
+"Giant panda",
+[
+"Panda",
+"Panda bear"
+]
+],
+[
+"A male lion is easily recognized by this feature, a thick fringe of hair around its head and neck.",
+"Mane",
+[
+"The mane"
+]
+],
+[
+"This bird, often associated with Thanksgiving dinner, is native to North America.",
+"Turkey",
+[
+"Wild turkey"
+]
+],
+[
+"This slow-moving reptile carries its protective shell wherever it goes.",
+"Turtle",
+[
+"Tortoise"
+]
+],
+[
+"Baby frogs hatch from eggs as these aquatic larvae with tails and no legs.",
+"Tadpoles",
+[
+"Tadpole",
+"Polliwog"
+]
+],
+[
+"This eight-legged creature spins silk webs to catch its prey.",
+"Spider",
+[
+"Spiders"
+]
+],
+[
+"This insect transforms from a caterpillar into a winged adult after forming a chrysalis.",
+"Butterfly",
+[
+"Butterflies"
+]
+],
+[
+"This farm animal gives us wool, and its young is called a lamb.",
+"Sheep",
+[
+"Sheeps"
+]
+],
+[
+"This hardworking insect lives in a colony with a queen and is often seen carrying food many times its size.",
+"Ant",
+[
+"Ants"
+]
+],
+[
+"This bird is known for being a wise symbol and hunts at night, turning its head far around to look behind it.",
+"Owl",
+[
+"Owls"
+]
+],
+[
+"This black-and-white bear native to China feeds almost entirely on bamboo.",
+"Giant panda",
+[
+"Panda",
+"Pandas",
+"Panda bear"
+]
+]
+],
+"400": [
+[
+"Camels store fat in this part of their bodies, not water as many people believe.",
+"Hump",
+[
+"Humps",
+"The hump"
+]
+],
+[
+"This amphibian's name comes from Greek for 'two lives,' reflecting its life in water and on land; frogs and salamanders belong to this class.",
+"Amphibians",
+[
+"Amphibian"
+]
+],
+[
+"This sea mammal, famous for its intelligence and clicking sounds, is not a fish despite its appearance.",
+"Dolphin",
+[
+"Dolphins"
+]
+],
+[
+"This slow-moving mammal of Central and South American rainforests spends most of its life hanging upside down from trees.",
+"Sloth",
+[
+"Sloths",
+"Three-toed sloth"
+]
+],
+[
+"This insect undergoes complete metamorphosis, changing from caterpillar to chrysalis to winged adult.",
+"Butterfly",
+[
+"Butterflies"
+]
+],
+[
+"Chameleons are famous for catching insects with a long, sticky one of these body parts.",
+"Tongue",
+[
+"Tongues"
+]
+],
+[
+"This is the only group of mammals capable of true, sustained flight.",
+"Bats",
+[
+"bat"
+]
+],
+[
+"Pangolins are the only mammals covered in these keratin plates.",
+"Scales",
+[
+"scale"
+]
+],
+[
+"Blue whales feed mainly on these tiny shrimp-like crustaceans.",
+"Krill",
+[]
+],
+[
+"The largest living member of the deer family is this antlered animal, found across northern North America.",
+"Moose",
+[]
+],
+[
+"Clownfish live safely among the stinging tentacles of this animal.",
+"Sea anemone",
+[
+"anemone",
+"sea anemones",
+"anemones"
+]
+],
+[
+"Covered in overlapping keratin scales, this toothless, ant-eating mammal curls into a ball when threatened.",
+"Pangolin",
+[
+"pangolins"
+]
+]
+],
+"600": [
+[
+"This spiny rodent-like mammal rolls into a ball when threatened; one type is named for its resemblance to a pig.",
+"Hedgehog",
+[
+"Hedgehogs"
+]
+],
+[
+"Sea creatures called Portuguese man o' war are often mistaken for this type of stinging, bell-shaped animal.",
+"Jellyfish",
+[
+"Jellyfishes",
+"Jelly"
+]
+],
+[
+"This spiny rodent rolls into a ball? No, that's the hedgehog, but this large rodent with quills, found in the Americas and Africa, raises them as a defense.",
+"Porcupine",
+[
+"Porcupines"
+]
+],
+[
+"Pods of these marine mammals, including the orca, communicate with clicks and whistles; the bottlenose is a well-known type.",
+"Dolphin",
+[
+"Dolphins"
+]
+],
+[
+"Koalas feed almost exclusively on the leaves of this type of tree, also called a gum tree.",
+"Eucalyptus",
+[
+"gum tree",
+"eucalyptus tree"
+]
+],
+[
+"Monarch butterfly caterpillars feed almost exclusively on the leaves of this plant.",
+"Milkweed",
+[
+"milkweeds"
+]
+],
+[
+"The largest living carnivorous marsupial, it is found in the wild only on an Australian island state.",
+"Tasmanian devil",
+[
+"devil"
+]
+],
+[
+"The only mammals with a body covered in large keratin scales belong to this group, which includes species in Africa and Asia.",
+"Pangolin",
+[
+"Pangolins",
+"Scaly anteater"
+]
+],
+[
+"The long spiral tusk of this Arctic whale is actually an elongated left canine tooth.",
+"Narwhal",
+[
+"Narwhale"
+]
+]
+],
+"800": [
+[
+"This African mammal's name means 'river horse' in Greek.",
+"Hippopotamus",
+[
+"Hippo",
+"Hippos",
+"Hippopotami"
+]
+],
+[
+"In seahorses, this sex carries the fertilized eggs in a brood pouch until they hatch.",
+"Male",
+[
+"males",
+"the male",
+"father"
+]
+],
+[
+"This burrowing Australian marsupial is known for producing cube-shaped droppings.",
+"Wombat",
+[
+"wombats"
+]
+],
+[
+"Nicknamed 'water bears', these microscopic animals can survive extreme dehydration and even the vacuum of space.",
+"Tardigrades",
+[
+"tardigrade",
+"water bears"
+]
+],
+[
+"The platypus and the echidna belong to this order of egg-laying mammals.",
+"Monotremes",
+[
+"monotreme"
+]
+],
+[
+"The small, smiling marsupial called the quokka is famously found on Rottnest Island off this Australian state.",
+"Western Australia",
+[
+"WA"
+]
+],
+[
+"This seabird's yearly migration from the Arctic to the Antarctic and back is among the longest of any animal.",
+"Arctic tern",
+[
+"tern"
+]
+],
+[
+"This burrowing Australian marsupial is the only known animal to produce cube-shaped droppings.",
+"Wombat",
+[
+"Common wombat"
+]
+],
+[
+"Native to the lakes near Mexico City, this salamander keeps its feathery external gills for life, a trait called neoteny.",
+"Axolotl",
+[
+"Mexican walking fish"
+]
+],
+[
+"This Madagascan primate finds grubs by tapping on wood with a thin, elongated middle finger.",
+"Aye-aye",
+[
+"Aye aye"
+]
+],
+[
+"Rottnest Island off Western Australia is famous for this small, smiling-looking wallaby relative.",
+"Quokka",
+[
+"Quokkas"
+]
+]
+],
+"1000": [
+[
+"A group of these black-and-white African equids is called a dazzle.",
+"Zebras",
+[
+"Zebra"
+]
+],
+[
+"This reptile's temperature-dependent egg incubation determines the sex of hatchlings in many species, including the American alligator.",
+"Alligator",
+[
+"Alligators",
+"American alligator"
+]
+],
+[
+"A baby platypus or baby echidna is called by this cute name.",
+"Puggle",
+[
+"a puggle"
+]
+],
+[
+"A group of flamingos is called by this showy collective noun.",
+"Flamboyance",
+[
+"a flamboyance"
+]
+],
+[
+"A group of flamingos is known by this showy collective noun.",
+"Flamboyance",
+[
+"a flamboyance"
+]
+],
+[
+"The axolotl, a salamander that keeps its larval features as an adult, is native to lakes near this North American capital.",
+"Mexico City",
+[
+"Mexico"
+]
+],
+[
+"Like humans, koalas have unique swirling patterns on their fingertips known by this term.",
+"Fingerprints",
+[
+"fingerprint"
+]
+],
+[
+"A young hare is called by this name, not 'bunny' or 'kit'.",
+"Leveret",
+[
+"a leveret"
+]
+],
+[
+"This fish-eating crocodilian of the Indian subcontinent has a very long, narrow snout and a bulbous knob on the male's snout tip.",
+"Gharial",
+[
+"gavial"
+]
+],
+[
+"Three-toed sloths descend from the trees about once a week to do this.",
+"Defecate",
+[
+"poop",
+"go to the bathroom",
+"excrete"
+]
+],
+[
+"This beetle defends itself by spraying a hot, noxious chemical mixture from the tip of its abdomen.",
+"Bombardier beetle",
+[
+"bombardier"
+]
+],
+[
+"The brown pigment called sepia was originally made from the ink of this cephalopod.",
+"Cuttlefish",
+[
+"cuttle fish",
+"cuttlefishes"
+]
+],
+[
+"Although it has zebra-like stripes on its legs, this forest dweller of the Democratic Republic of the Congo is the giraffe's closest living relative.",
+"Okapi",
+[
+"Forest giraffe"
+]
+],
+[
+"This crustacean's club-like appendages strike so fast they create cavitation bubbles, and its eyes have up to 16 types of photoreceptors.",
+"Mantis shrimp",
+[
+"Stomatopod",
+"Peacock mantis shrimp"
+]
+],
+[
+"Despite its common name \"flying lemur,\" this Southeast Asian mammal neither flies nor is a lemur; it glides.",
+"Colugo",
+[
+"Colugos"
+]
+],
+[
+"This critically endangered antelope of the Central Asian steppe is recognizable by its large, bulbous, flexible nose.",
+"Saiga",
+[
+"Saiga antelope"
+]
+],
+[
+"Looking like a cat but related to mongooses, this is the largest carnivorous mammal native to Madagascar.",
+"Fossa",
+[
+"Cryptoprocta"
+]
+],
+[
+"Unlike its relative the manatee, which has a paddle-shaped tail, this sea cow has a fluked, whale-like tail.",
+"Dugong",
+[
+"Dugongs"
+]
+],
+[
+"This beetle defends itself by mixing hydroquinones and hydrogen peroxide in its abdomen and spraying a hot, noxious jet.",
+"Bombardier beetle",
+[
+"Bombardier"
+]
+],
+[
+"This Australian bird's tail resembles an ancient stringed instrument, and it can mimic sounds like camera shutters and chainsaws.",
+"Lyrebird",
+[
+"Superb lyrebird"
+]
+],
+[
+"This striped, termite-eating marsupial of Western Australia is unusual among marsupials for being active by day.",
+"Numbat",
+[
+"Banded anteater"
+]
+],
+[
+"By snapping a specialized claw shut, this small crustacean creates a cavitation bubble that stuns prey and makes a very loud pop.",
+"Pistol shrimp",
+[
+"Snapping shrimp"
+]
+]
+]
+},
+"food": {
+"200": [
+[
+"This Italian dish of flattened dough topped with tomato sauce and mozzarella is said to have been named for Queen Margherita in one version.",
+"Pizza",
+[
+"Pizza Margherita"
+]
+],
+[
+"This Japanese dish features vinegared rice often topped with raw fish.",
+"Sushi",
+[
+"Nigiri"
+]
+],
+[
+"This spicy Korean dish of fermented, seasoned cabbage is a staple side dish.",
+"Kimchi",
+[
+"Kimchee"
+]
+],
+[
+"This French pastry shaped like a crescent is traditionally eaten at breakfast.",
+"Croissant",
+[
+"Croissants"
+]
+],
+[
+"Champagne is a sparkling wine from this country.",
+"France",
+[]
+],
+[
+"This Mexican beverage-turned-spirit is distilled from the blue agave plant.",
+"Tequila",
+[]
+],
+[
+"Spaghetti, penne and fusilli are all types of this food.",
+"Pasta",
+[]
+],
+[
+"A BLT sandwich contains bacon, tomato and this leafy green.",
+"Lettuce",
+[]
+],
+[
+"This breakfast food is made from rolled oats cooked in water or milk.",
+"Oatmeal",
+[
+"Porridge"
+]
+],
+[
+"This Japanese dish consists of vinegared rice paired with ingredients like raw fish, and is often served with wasabi and pickled ginger.",
+"Sushi",
+[]
+],
+[
+"This spicy Korean dish of fermented vegetables, typically cabbage, is a staple side at meals.",
+"Kimchi",
+[
+"Kimchee"
+]
+],
+[
+"Champagne is a sparkling wine from a region of this country.",
+"France",
+[]
+],
+[
+"This Mexican beverage, made from agave, is the main spirit in a margarita.",
+"Tequila",
+[]
+]
+],
+"400": [
+[
+"This cold Spanish soup is made from raw blended tomatoes, peppers and cucumber.",
+"Gazpacho",
+[]
+],
+[
+"The main ingredient in a traditional Caesar salad is this type of lettuce.",
+"Romaine",
+[
+"Cos",
+"Romaine lettuce"
+]
+],
+[
+"Bread dough rises because yeast produces bubbles of this gas.",
+"Carbon dioxide",
+[
+"CO2"
+]
+],
+[
+"A Reuben sandwich is traditionally made with corned beef, Swiss cheese, sauerkraut, and this type of bread.",
+"Rye",
+[
+"Rye bread"
+]
+],
+[
+"This Spanish rice dish, flavored with saffron, originated in the region of Valencia.",
+"Paella",
+[]
+],
+[
+"This Scottish dish is a savory pudding traditionally made with sheep offal, oatmeal, and spices, and celebrated on Burns Night.",
+"Haggis",
+[]
+],
+[
+"This hot sauce, named for a Louisiana parish, is made from tabasco peppers and is sold in a small bottle with a red cap.",
+"Tabasco",
+[
+"Tabasco sauce"
+]
+],
+[
+"In baking, this ingredient, abbreviated NaHCO3, is also known as bicarbonate of soda.",
+"Baking soda",
+[
+"Sodium bicarbonate",
+"Bicarbonate of soda"
+]
+],
+[
+"The green paste served with sushi is often just horseradish and food coloring, since real versions of this Japanese plant are costly.",
+"Wasabi",
+[]
+],
+[
+"Juniper berries give this clear spirit its primary flavor.",
+"Gin",
+[]
+],
+[
+"This Cuban highball combines white rum, lime juice, sugar, soda water, and muddled mint.",
+"Mojito",
+[
+"The Mojito"
+]
+],
+[
+"Pronounced \"fuh,\" this Vietnamese noodle soup is typically flavored with star anise and served with beef or chicken.",
+"Pho",
+[
+"Phở"
+]
+],
+[
+"Traditionally slapped against the wall of a tandoor oven to bake, this leavened flatbread is a staple of Indian restaurants.",
+"Naan",
+[
+"Naan bread"
+]
+],
+[
+"Meringue is made primarily by whipping sugar with these.",
+"Egg whites",
+[
+"Egg white",
+"Whites"
+]
+],
+[
+"A classic dry martini is made with gin and a splash of this fortified, aromatized wine.",
+"Vermouth",
+[
+"Dry vermouth"
+]
+],
+[
+"Authentic mozzarella di bufala is made from the milk of this animal.",
+"Water buffalo",
+[
+"Buffalo",
+"Italian water buffalo"
+]
+],
+[
+"Tahini, an ingredient in hummus, is a paste ground from this seed.",
+"Sesame",
+[
+"Sesame seeds"
+]
+]
+],
+"600": [
+[
+"This French term, meaning \"to the tooth,\" describes pasta cooked until firm when bitten.",
+"Al dente",
+[]
+],
+[
+"Pesto alla Genovese traditionally features basil, pine nuts, garlic, olive oil, and this hard cheese.",
+"Parmesan",
+[
+"Parmigiano-Reggiano",
+"Parmigiano",
+"Pecorino"
+]
+],
+[
+"This type of tea, often served with milk and spices like cardamom and ginger, is called \"masala\" tea in India.",
+"Chai",
+[
+"Masala chai"
+]
+],
+[
+"Vanilla comes from the seed pods of a type of this flowering plant family, known for its showy blooms.",
+"Orchid",
+[
+"Orchids"
+]
+],
+[
+"This Middle Eastern dip is made from roasted, mashed eggplant and tahini.",
+"Baba ghanoush",
+[
+"Baba ganoush",
+"Baba ghanouj",
+"Baba ganouj"
+]
+],
+[
+"Equal parts gin, Campari, and sweet vermouth make up this red Italian cocktail.",
+"Negroni",
+[
+"The Negroni"
+]
+],
+[
+"This style of pale golden lager takes its name from the Czech city of Plzeň.",
+"Pilsner",
+[
+"Pilsener",
+"Pils"
+]
+],
+[
+"This sparkling Italian wine from the Veneto region is made mainly from the Glera grape.",
+"Prosecco",
+[]
+],
+[
+"This Italian cocktail combines equal parts gin, Campari, and sweet vermouth.",
+"Negroni",
+[]
+],
+[
+"This cold tomato-based soup comes from Andalusia in southern Spain.",
+"Gazpacho",
+[]
+],
+[
+"The Scoville scale, devised by pharmacist Wilbur Scoville, rates the heat of these.",
+"Chili peppers",
+[
+"Chilies",
+"Peppers",
+"Chile peppers"
+]
+],
+[
+"Tequila must be made from the blue variety of this plant.",
+"Agave",
+[
+"Blue agave"
+]
+],
+[
+"The Greek and Turkish pastry baklava is made of layers of this paper-thin dough.",
+"Phyllo",
+[
+"Filo",
+"Phyllo dough",
+"Filo pastry"
+]
+],
+[
+"Marsala, a fortified wine often used in cooking chicken dishes, comes from this Italian island.",
+"Sicily",
+[]
+],
+[
+"Poutine, a dish of fries, gravy, and cheese curds, originated in this Canadian province.",
+"Quebec",
+[
+"Québec"
+]
+],
+[
+"This salty little fish is a key fermented ingredient in Worcestershire sauce.",
+"Anchovy",
+[
+"Anchovies"
+]
+],
+[
+"Baklava is made by layering nuts and syrup between sheets of this paper-thin dough.",
+"Phyllo",
+[
+"Filo",
+"Phyllo dough",
+"Filo dough"
+]
+]
+],
+"800": [
+[
+"The main ingredient in the Middle Eastern dish falafel is typically ground chickpeas or this other legume, fava beans.",
+"Fava beans",
+[
+"Broad beans",
+"Fava",
+"Favas"
+]
+],
+[
+"Cooking fish in a sealed parchment pouch is known by this French phrase meaning \"in paper.\"",
+"En papillote",
+[
+"Papillote",
+"En papillotte"
+]
+],
+[
+"A béchamel sauce starts with milk thickened by this cooked mixture of butter and flour.",
+"Roux",
+[]
+],
+[
+"The Korean staple kimchi is most commonly made from this type of cabbage.",
+"Napa cabbage",
+[
+"Chinese cabbage",
+"Napa"
+]
+],
+[
+"The French dish cassoulet is a slow-cooked casserole of meats and these legumes.",
+"White beans",
+[
+"Haricot beans",
+"Beans"
+]
+],
+[
+"The meringue dessert pavlova is named for a ballerina with this surname.",
+"Pavlova",
+[
+"Anna Pavlova"
+]
+],
+[
+"The Roman pasta dish cacio e pepe gets its flavor from black pepper and this sharp sheep's-milk cheese.",
+"Pecorino Romano",
+[
+"Pecorino"
+]
+],
+[
+"The world's costliest spice, saffron, consists of the dried stigmas of this flower.",
+"Crocus",
+[
+"Saffron crocus",
+"Crocus sativus"
+]
+],
+[
+"Vanilla is obtained from the cured pod of a climbing plant belonging to this large flower family.",
+"Orchid",
+[
+"Orchids",
+"Orchidaceae"
+]
+],
+[
+"A classic Negroni combines gin, Campari and equal parts of this aromatized, fortified wine.",
+"Sweet vermouth",
+[
+"Vermouth",
+"Red vermouth",
+"Rosso vermouth"
+]
+],
+[
+"This French celebration dessert is a cone-shaped tower of cream-filled choux puffs held together with caramel.",
+"Croquembouche",
+[
+"Croque en bouche"
+]
+],
+[
+"The spice mace is the dried, lacy covering of the seed of this tree, which also gives us a more common spice.",
+"Nutmeg",
+[
+"Nutmeg tree"
+]
+],
+[
+"Zabaglione is traditionally whisked from egg yolks, sugar and this fortified wine from Sicily.",
+"Marsala",
+[
+"Marsala wine"
+]
+],
+[
+"In Japan, the pufferfish whose organs contain deadly tetrodotoxin is served as this delicacy.",
+"Fugu",
+[]
+]
+],
+"1000": [
+[
+"Named for a valley in Switzerland's canton of Bern, this cheese is what Americans usually mean by \"Swiss cheese.\"",
+"Emmental",
+[
+"Emmentaler",
+"Emmenthal",
+"Emmenthaler"
+]
+],
+[
+"The Caesar salad is credited to restaurateur Caesar Cardini, who worked in this Mexican border city.",
+"Tijuana",
+[]
+],
+[
+"Along with béchamel, velouté, hollandaise and tomato, this brown sauce is counted among the five French \"mother sauces.\"",
+"Espagnole",
+[
+"Sauce espagnole",
+"Brown sauce"
+]
+],
+[
+"Prosecco is made mainly from this white grape variety, formerly also called Prosecco.",
+"Glera",
+[]
+],
+[
+"Of the three main varieties of cacao, this one, whose name is Spanish for \"native,\" is prized for flavor but is relatively rare.",
+"Criollo",
+[]
+]
+]
+},
+"movies": {
+"200": [
+[
+"This 1997 James Cameron film about a doomed ocean liner won 11 Academy Awards.",
+"Titanic",
+[]
+],
+[
+"On the swamp planet Dagobah, this small green Jedi Master trains Luke Skywalker.",
+"Yoda",
+[
+"Master Yoda"
+]
+],
+[
+"Homer, Marge, Bart, Lisa and Maggie live in this fictional town.",
+"Springfield",
+[]
+],
+[
+"In this Pixar film, a clownfish named Marlin crosses the ocean to find his son.",
+"Finding Nemo",
+[
+"Nemo"
+]
+],
+[
+"Heath Ledger won a posthumous Oscar for playing this villain in The Dark Knight.",
+"The Joker",
+[
+"Joker"
+]
+],
+[
+"Harry Potter is sorted into this Hogwarts house, whose mascot is a lion.",
+"Gryffindor",
+[]
+],
+[
+"In this 1975 film, Chief Brody says, \"You're gonna need a bigger boat.\"",
+"Jaws",
+[]
+],
+[
+"In The Lion King, Simba's villainous uncle goes by this one-word name.",
+"Scar",
+[]
+],
+[
+"This HBO fantasy series, based on novels by George R.R. Martin, centers on the fight for the Iron Throne.",
+"Game of Thrones",
+[]
+],
+[
+"Mike Myers voices this green ogre who lives in a swamp and is joined by a talking Donkey.",
+"Shrek",
+[]
+],
+[
+"In 'The Lion King', this is the name of Simba's villainous uncle.",
+"Scar",
+[]
+],
+[
+"Walter White, a high school chemistry teacher turned drug manufacturer, is the main character of this AMC series.",
+"Breaking Bad",
+[]
+],
+[
+"Mike Myers voices this green ogre who lives in a swamp in a 2001 DreamWorks animated hit.",
+"Shrek",
+[]
+],
+[
+"This 1993 Spielberg film, based on a Michael Crichton novel, features cloned dinosaurs on Isla Nublar.",
+"Jurassic Park",
+[]
+],
+[
+"In 'Finding Nemo', Ellen DeGeneres voices this forgetful blue tang fish.",
+"Dory",
+[]
+],
+[
+"This 1942 Humphrey Bogart film set in Morocco includes the line 'Here's looking at you, kid.'",
+"Casablanca",
+[]
+],
+[
+"In 'The Office' (U.S. version), Steve Carell plays this regional manager of Dunder Mifflin's Scranton branch.",
+"Michael Scott",
+[
+"Michael Gary Scott"
+]
+],
+[
+"This HBO fantasy series based on George R. R. Martin's novels features the Seven Kingdoms and the Iron Throne.",
+"Game of Thrones",
+[
+"GoT"
+]
+],
+[
+"In this 1942 film, Humphrey Bogart plays Rick Blaine, owner of a nightclub in Morocco.",
+"Casablanca",
+[]
+],
+[
+"Tom Hanks's character befriends a volleyball he names Wilson in this 2000 film.",
+"Cast Away",
+[
+"Castaway"
+]
+],
+[
+"Chemistry teacher Walter White turns to making meth in this AMC drama.",
+"Breaking Bad",
+[]
+],
+[
+"In Orson Welles's 1941 film, Charles Foster Kane's dying word is this.",
+"Rosebud",
+[]
+],
+[
+"Andy Dufresne tunnels out of Shawshank prison behind a poster of Rita Hayworth in this film.",
+"The Shawshank Redemption",
+[
+"Shawshank Redemption",
+"Shawshank"
+]
+],
+[
+"Arnold Schwarzenegger played a cyborg assassin in this 1984 James Cameron film.",
+"The Terminator",
+[
+"Terminator"
+]
+],
+[
+"This sitcom is set in a Boston bar \"where everybody knows your name.\"",
+"Cheers",
+[]
+],
+[
+"Gene Roddenberry created this sci-fi franchise featuring Captain Kirk and Mr. Spock.",
+"Star Trek",
+[]
+],
+[
+"In The Wizard of Oz, Dorothy is whisked away from this U.S. state.",
+"Kansas",
+[]
+],
+[
+"Mike Myers voices this green ogre in a 2001 DreamWorks animated film.",
+"Shrek",
+[]
+],
+[
+"Orson Welles directed and starred in this 1941 film that begins with a dying magnate whispering \"Rosebud.\"",
+"Citizen Kane",
+[
+"Kane"
+]
+],
+[
+"The 1954 Japanese film \"Gojira\" introduced this giant monster to the world.",
+"Godzilla",
+[
+"Gojira"
+]
+]
+],
+"400": [
+[
+"In Stranger Things, Eleven loves this brand of frozen waffles.",
+"Eggo",
+[
+"Eggos"
+]
+],
+[
+"This 1997 film directed by James Cameron ends with an elderly Rose dropping a diamond necklace into the ocean.",
+"Titanic",
+[
+"The Titanic"
+]
+],
+[
+"In the Star Wars films, this Jedi Master is Yoda's student and Luke Skywalker's first mentor, played by Alec Guinness in the original film.",
+"Obi-Wan Kenobi",
+[
+"Obi Wan Kenobi",
+"Ben Kenobi",
+"Obi-Wan"
+]
+],
+[
+"This 1975 Steven Spielberg thriller about a shark terrorizing Amity Island is often called the first summer blockbuster.",
+"Jaws",
+[]
+],
+[
+"Hugh Laurie played this brilliant, cane-using, pill-popping diagnostician on a long-running Fox medical drama.",
+"Dr. House",
+[
+"Gregory House",
+"House",
+"Dr. Gregory House"
+]
+],
+[
+"Alfred Hitchcock directed this 1960 thriller in which Janet Leigh's character meets her end at the Bates Motel.",
+"Psycho",
+[]
+],
+[
+"This animated series features the Griffin family of Quahog, Rhode Island, including a talking dog named Brian.",
+"Family Guy",
+[]
+],
+[
+"Alfred Hitchcock's 1960 thriller is set partly at the Bates Motel.",
+"Psycho",
+[]
+],
+[
+"Jason Alexander played this balding, neurotic friend of Jerry on Seinfeld.",
+"George Costanza",
+[
+"George",
+"Costanza"
+]
+],
+[
+"Frances McDormand won Best Actress as pregnant police chief Marge Gunderson in this Coen brothers film.",
+"Fargo",
+[]
+],
+[
+"This New Zealand director made The Lord of the Rings trilogy.",
+"Peter Jackson",
+[]
+],
+[
+"FBI Agent Dale Cooper investigates the murder of Laura Palmer in this David Lynch–co-created series.",
+"Twin Peaks",
+[]
+],
+[
+"This cartoonist created The Simpsons.",
+"Matt Groening",
+[
+"Groening"
+]
+],
+[
+"In \"Twin Peaks,\" FBI Agent Dale Cooper arrives in town to investigate the murder of this homecoming queen.",
+"Laura Palmer",
+[]
+],
+[
+"Wes Anderson's 2014 film about a concierge named Gustave H. takes place in this title lodging in the fictional Republic of Zubrowka.",
+"The Grand Budapest Hotel",
+[
+"Grand Budapest Hotel",
+"Grand Budapest"
+]
+],
+[
+"Frances McDormand won an Oscar for playing pregnant police chief Marge Gunderson in this 1996 Coen brothers film.",
+"Fargo",
+[]
+],
+[
+"In the original \"Star Wars,\" Han Solo and Chewbacca pilot this ship, which Han says made the Kessel Run in less than twelve parsecs.",
+"The Millennium Falcon",
+[
+"Millennium Falcon"
+]
+],
+[
+"Frances McDormand won her first Best Actress Oscar for playing this pregnant police chief in Fargo.",
+"Marge Gunderson",
+[
+"Marge"
+]
+],
+[
+"In Rear Window, James Stewart's L.B. Jefferies, laid up with a broken leg, works in this profession.",
+"Photographer",
+[
+"photojournalist",
+"a photographer"
+]
+],
+[
+"Donald O'Connor performs \"Make 'Em Laugh\" in this 1952 musical.",
+"Singin' in the Rain",
+[
+"Singing in the Rain"
+]
+]
+],
+"600": [
+[
+"Steven Spielberg won his first Best Director Oscar for this 1993 black-and-white Holocaust drama.",
+"Schindler's List",
+[
+"Schindlers List"
+]
+],
+[
+"HBO's Game of Thrones is based on this series of novels by George R. R. Martin.",
+"A Song of Ice and Fire",
+[
+"Song of Ice and Fire"
+]
+],
+[
+"HBO's \"The Wire\" is set primarily in this Maryland city.",
+"Baltimore",
+[]
+],
+[
+"Robert De Niro plays Travis Bickle, an insomniac Vietnam veteran, in this 1976 Martin Scorsese film.",
+"Taxi Driver",
+[]
+],
+[
+"Carol Reed's 1949 film \"The Third Man,\" famous for its zither score, is set in this postwar European capital.",
+"Vienna",
+[]
+],
+[
+"Hayao Miyazaki's film about a girl named Chihiro won the Oscar for Best Animated Feature for this 2001 Japanese release.",
+"Spirited Away",
+[]
+],
+[
+"Anton Karas's zither music is the signature sound of this 1949 film set in postwar Vienna.",
+"The Third Man",
+[
+"Third Man"
+]
+],
+[
+"In Twin Peaks, Agent Cooper often goes to this diner for coffee and cherry pie.",
+"Double R Diner",
+[
+"Double R",
+"The Double R Diner"
+]
+],
+[
+"On Cheers, Sam Malone was a former relief pitcher for this Major League Baseball team.",
+"Boston Red Sox",
+[
+"Red Sox"
+]
+],
+[
+"Vangelis won the Best Original Score Oscar for this film about British runners at the 1924 Olympics.",
+"Chariots of Fire",
+[]
+],
+[
+"In Monty Python and the Holy Grail, the Knights Who Say \"Ni\" demand this item.",
+"A shrubbery",
+[
+"shrubbery"
+]
+],
+[
+"This is the home planet of the Time Lords in Doctor Who.",
+"Gallifrey",
+[]
+],
+[
+"In Casablanca, Paul Henreid plays this Resistance leader who is married to Ilsa.",
+"Victor Laszlo",
+[
+"Laszlo"
+]
+]
+],
+"800": [
+[
+"In Ingmar Bergman's 1957 film, a medieval knight returning from the Crusades plays a game of chess with Death in this film.",
+"The Seventh Seal",
+[
+"Seventh Seal"
+]
+],
+[
+"Cleavon Little plays Bart, a Black sheriff in the town of Rock Ridge, in this 1974 Mel Brooks western spoof.",
+"Blazing Saddles",
+[]
+],
+[
+"\"Game of Thrones\" is based on a series of novels by George R.R. Martin with this overall title.",
+"A Song of Ice and Fire",
+[
+"Song of Ice and Fire"
+]
+],
+[
+"In \"Mad Men,\" Don Draper works at this fictional Madison Avenue advertising agency, Sterling Cooper being its name early on.",
+"Sterling Cooper",
+[
+"Sterling Cooper Draper Pryce"
+]
+],
+[
+"Akira Kurosawa's 1985 epic transplants Shakespeare's King Lear to feudal Japan.",
+"Ran",
+[]
+],
+[
+"Peter Lorre played a child murderer in Fritz Lang's 1931 film with this one-letter title.",
+"M",
+[]
+],
+[
+"On The Sopranos, Tony Soprano sees this psychiatrist, played by Lorraine Bracco.",
+"Dr. Jennifer Melfi",
+[
+"Melfi",
+"Jennifer Melfi"
+]
+],
+[
+"In the 2012 Sight & Sound critics' poll, this Hitchcock film displaced Citizen Kane at No. 1.",
+"Vertigo",
+[]
+],
+[
+"Coppola's Apocalypse Now is loosely based on Heart of Darkness by this author.",
+"Joseph Conrad",
+[
+"Conrad"
+]
+]
+],
+"1000": [
+[
+"Stanley Kubrick's 1975 period film starring Ryan O'Neal follows an Irish rogue and is based on a novel by William Makepeace Thackeray.",
+"Barry Lyndon",
+[]
+],
+[
+"This cinematographer, known for deep-focus photography, shot Orson Welles's Citizen Kane.",
+"Gregg Toland",
+[
+"Toland"
+]
+],
+[
+"Bernard Herrmann's score for Hitchcock's Psycho uses only this section of the orchestra.",
+"Strings",
+[
+"string instruments",
+"the strings",
+"string section"
+]
+],
+[
+"The crew gave the mechanical shark in Jaws this nickname, reportedly after Spielberg's lawyer.",
+"Bruce",
+[]
+]
+]
+},
+"music": {
+"200": [
+[
+"This Italian musical term, abbreviated f, means to play loudly.",
+"Forte",
+[]
+],
+[
+"The G clef is another name for this clef, used for higher notes in sheet music.",
+"Treble clef",
+[
+"Treble"
+]
+],
+[
+"Elvis Presley's Memphis mansion bore this name.",
+"Graceland",
+[]
+],
+[
+"This Canadian singer had a huge hit with \"My Heart Will Go On\" from the film \"Titanic.\"",
+"Celine Dion",
+[
+"Céline Dion",
+"Dion"
+]
+],
+[
+"Founded by Berry Gordy in Detroit, this record label's home was nicknamed \"Hitsville U.S.A.\"",
+"Motown",
+[
+"Motown Records"
+]
+],
+[
+"A group of four singers or instrumentalists is known by this term.",
+"Quartet",
+[
+"Quartette"
+]
+],
+[
+"Tchaikovsky wrote this Christmas-themed ballet featuring the Sugar Plum Fairy.",
+"The Nutcracker",
+[
+"Nutcracker"
+]
+],
+[
+"Elvis Presley's Memphis mansion bears this name.",
+"Graceland",
+[]
+],
+[
+"Antonio Vivaldi's best-known work is a set of four violin concertos named for these.",
+"The Four Seasons",
+[
+"Four Seasons",
+"The Seasons",
+"Seasons"
+]
+],
+[
+"This Rodgers and Hammerstein musical features the songs \"Edelweiss\" and \"Do-Re-Mi.\"",
+"The Sound of Music",
+[
+"Sound of Music"
+]
+],
+[
+"Berry Gordy founded Motown Records in this U.S. city in 1959.",
+"Detroit",
+[]
+]
+],
+"400": [
+[
+"Beethoven wrote nine of these large orchestral works, the last of which includes the \"Ode to Joy.\"",
+"Symphonies",
+[
+"Symphony"
+]
+],
+[
+"Mozart was born in this Austrian city, which later hosted a famous annual festival.",
+"Salzburg",
+[]
+],
+[
+"This Austrian composer wrote the operas \"The Magic Flute\" and \"The Marriage of Figaro.\"",
+"Mozart",
+[
+"Wolfgang Amadeus Mozart",
+"W. A. Mozart"
+]
+],
+[
+"In musical notation, the Italian term \"fortissimo\" means to play this way.",
+"Very loud",
+[
+"Very loudly",
+"Extremely loud",
+"Loud"
+]
+],
+[
+"Mick Jagger is the longtime frontman of this band that formed in London in 1962.",
+"The Rolling Stones",
+[
+"Rolling Stones"
+]
+],
+[
+"Aretha Franklin, who recorded \"Respect,\" is known by this royal nickname.",
+"Queen of Soul",
+[
+"The Queen of Soul"
+]
+],
+[
+"\"Dreams\" and \"Go Your Own Way\" are on this band's 1977 album Rumours.",
+"Fleetwood Mac",
+[]
+],
+[
+"Prince's 1984 film and its soundtrack album share this colorful weather-related title.",
+"Purple Rain",
+[]
+],
+[
+"The cover of this 1967 Beatles album features a collage of famous faces and wax figures around the band in colorful military-style uniforms.",
+"Sgt. Pepper's Lonely Hearts Club Band",
+[
+"Sgt. Pepper",
+"Sergeant Pepper",
+"Sgt Pepper's Lonely Hearts Club Band"
+]
+],
+[
+"Johann Strauss II's best-known waltz is titled \"On the Beautiful\" this color of river.",
+"The Blue Danube",
+[
+"Blue Danube",
+"An der schönen blauen Donau"
+]
+],
+[
+"Miles Davis's 1959 modal jazz landmark, with Coltrane and Bill Evans, has this four-word title that sounds like a mood.",
+"Kind of Blue",
+[]
+],
+[
+"Prince's 1984 album and film share a title with this color-related weather phrase.",
+"Purple Rain",
+[]
+],
+[
+"This pop artist designed the peelable banana cover of The Velvet Underground & Nico.",
+"Andy Warhol",
+[
+"Warhol"
+]
+]
+],
+"600": [
+[
+"Harpo Marx of the Marx Brothers famously played this large stringed instrument.",
+"Harp",
+[]
+],
+[
+"This Italian composer wrote the operas \"Rigoletto\" and \"Aida.\"",
+"Giuseppe Verdi",
+[
+"Verdi"
+]
+],
+[
+"The opera \"Carmen\" was composed by this Frenchman.",
+"Bizet",
+[
+"Georges Bizet"
+]
+],
+[
+"English composer Gustav Holst is best known for this seven-movement orchestral suite that begins with \"Mars, the Bringer of War.\"",
+"The Planets",
+[
+"Planets"
+]
+],
+[
+"Invented by a Russian physicist in the 1920s, this eerie electronic instrument is played without being touched.",
+"Theremin",
+[
+"The theremin",
+"Etherphone"
+]
+],
+[
+"Ko-Ko, the Lord High Executioner, is a character in this Gilbert and Sullivan comic opera set in Japan.",
+"The Mikado",
+[
+"Mikado"
+]
+],
+[
+"Antonio Stradivari crafted his renowned violins in this northern Italian city.",
+"Cremona",
+[]
+],
+[
+"Pianist Clara Wieck married this Romantic composer in 1840.",
+"Robert Schumann",
+[
+"Schumann"
+]
+],
+[
+"Ravel's 1928 orchestral work repeats one theme over a steady snare drum rhythm, growing steadily louder.",
+"Boléro",
+[
+"Bolero"
+]
+],
+[
+"Ko-Ko, the Lord High Executioner, appears in this Gilbert and Sullivan operetta set in Japan.",
+"The Mikado",
+[
+"Mikado"
+]
+],
+[
+"Known as the \"Waltz King,\" this Viennese composer wrote \"The Blue Danube.\"",
+"Johann Strauss II",
+[
+"Johann Strauss",
+"Johann Strauss Jr.",
+"Strauss"
+]
+],
+[
+"The famed Stradivari family of violin makers worked in this northern Italian city.",
+"Cremona",
+[]
+],
+[
+"Gilbert and Sullivan's 1885 operetta is set in the fictional Japanese town of Titipu and is known by this title.",
+"The Mikado",
+[
+"Mikado"
+]
+],
+[
+"In this Verdi opera, the hunchbacked court jester's daughter Gilda is seduced by the Duke of Mantua.",
+"Rigoletto",
+[]
+],
+[
+"This composer-lyricist wrote the lyrics for Leonard Bernstein's West Side Story.",
+"Stephen Sondheim",
+[
+"Sondheim"
+]
+]
+],
+"800": [
+[
+"The treble clef is also known by this letter-based name because it curls around a particular line of the staff.",
+"G clef",
+[
+"The G clef",
+"G"
+]
+],
+[
+"Queen's \"Bohemian Rhapsody\" first appeared on this 1975 album named after a Marx Brothers film.",
+"A Night at the Opera",
+[
+"Night at the Opera"
+]
+],
+[
+"Orchestras traditionally tune to the A played by this double-reed woodwind.",
+"Oboe",
+[
+"The oboe"
+]
+],
+[
+"Stravinsky's 1913 ballet with a pounding, dissonant score is said to have provoked a near-riot at its Paris premiere; its title names this season.",
+"The Rite of Spring",
+[
+"Rite of Spring",
+"Le Sacre du printemps"
+]
+],
+[
+"In July 1965, Bob Dylan shocked fans by performing with an electric band at this Rhode Island festival.",
+"Newport Folk Festival",
+[
+"Newport",
+"Newport Folk"
+]
+],
+[
+"In 1959 this man founded the Detroit record label Tamla, which soon became Motown Records.",
+"Berry Gordy",
+[
+"Berry Gordy Jr.",
+"Gordy"
+]
+],
+[
+"Also called the G clef, this clef curls around the second line of the staff and is used for higher-pitched notes.",
+"Treble clef",
+[
+"Treble",
+"G clef"
+]
+],
+[
+"Aaron Copland's Pulitzer-winning ballet score uses the Shaker melody \"Simple Gifts\" and takes its title from a mountain range and a season.",
+"Appalachian Spring",
+[]
+],
+[
+"Traditional to Java and Bali, this type of Indonesian ensemble is made up mostly of tuned gongs, metallophones and drums.",
+"Gamelan",
+[
+"Gamelan orchestra"
+]
+],
+[
+"Aaron Copland's Pulitzer-winning 1944 ballet, written for Martha Graham, is named for a spring in a mountain range.",
+"Appalachian Spring",
+[]
+],
+[
+"Invented by Leon Theremin in the 1920s, this electronic instrument is played without being touched.",
+"Theremin",
+[
+"Termenvox"
+]
+],
+[
+"Shostakovich's Symphony No. 7 is known by the name of this Soviet city that was besieged during World War II.",
+"Leningrad",
+[
+"Saint Petersburg",
+"St. Petersburg"
+]
+],
+[
+"In July 1965, Bob Dylan's amplified set at this Rhode Island festival famously drew a mixed reaction from the crowd.",
+"Newport Folk Festival",
+[
+"Newport Folk",
+"Newport"
+]
+],
+[
+"In Mozart's \"The Magic Flute,\" Papageno makes his living as this kind of catcher.",
+"Bird catcher",
+[
+"Birdcatcher",
+"Catcher of birds"
+]
+],
+[
+"Glenn Gould's acclaimed 1955 debut recording was of this Bach work, named for a harpsichordist who may have played it for an insomniac count.",
+"Goldberg Variations",
+[
+"The Goldberg Variations"
+]
+],
+[
+"The standard concert pitch of A above middle C is tuned to this many hertz.",
+"440",
+[
+"440 Hz",
+"440 hertz"
+]
+],
+[
+"J.S. Bach compiled two books of 24 preludes and fugues, one in every major and minor key, under this title.",
+"The Well-Tempered Clavier",
+[
+"Well-Tempered Clavier",
+"Well Tempered Clavier",
+"Das wohltemperierte Klavier"
+]
+],
+[
+"Ravel's 1922 orchestration of this Mussorgsky piano suite ends with \"The Great Gate of Kiev.\"",
+"Pictures at an Exhibition",
+[
+"Pictures from an Exhibition"
+]
+],
+[
+"Frédéric Chopin had a roughly nine-year relationship with this French novelist, born Aurore Dupin, who wrote under a male pen name.",
+"George Sand",
+[
+"Sand"
+]
+]
+],
+"1000": [
+[
+"A modern concert version of this instrument typically has 47 strings and seven pedals.",
+"Harp",
+[
+"Concert harp",
+"Pedal harp"
+]
+],
+[
+"The electronic pioneers Kraftwerk formed in this German city on the Rhine.",
+"Düsseldorf",
+[
+"Dusseldorf"
+]
+],
+[
+"Ravel's 1928 Boléro was written on commission from this Russian-born dancer, who premiered it at the Paris Opéra.",
+"Ida Rubinstein",
+[
+"Rubinstein"
+]
+],
+[
+"Philip Glass and Robert Wilson collaborated on this 1976 opera, named for a physicist and a seaside setting.",
+"Einstein on the Beach",
+[]
+],
+[
+"The rotating speaker cabinet often paired with the Hammond organ is named for inventor Don this.",
+"Leslie",
+[
+"Don Leslie",
+"Leslie speaker"
+]
+],
+[
+"Tchaikovsky used this keyboard percussion instrument, newly discovered in Paris, for the Sugar Plum Fairy's dance in The Nutcracker.",
+"Celesta",
+[
+"Celeste",
+"Celesta"
+]
+],
+[
+"Handel's Messiah received its premiere in 1742 in this European capital city.",
+"Dublin",
+[]
+],
+[
+"Elvis Presley's first commercial single for Sun Records in 1954 was this song, originally by Arthur Crudup.",
+"That's All Right",
+[
+"That's All Right Mama",
+"Thats All Right"
+]
+],
+[
+"Aretha Franklin's 1967 hit \"Respect\" was originally written and recorded in 1965 by this soul singer.",
+"Otis Redding",
+[
+"Redding"
+]
+],
+[
+"This Duke Ellington collaborator wrote \"Take the 'A' Train\" and \"Lush Life.\"",
+"Billy Strayhorn",
+[
+"Strayhorn"
+]
+]
+]
+},
+"games": {
+"200": [
+[
+"This Italian plumber with a red cap first appeared in the 1981 arcade game Donkey Kong, where he was called Jumpman.",
+"Mario",
+[
+"Super Mario",
+"Jumpman"
+]
+],
+[
+"This Nintendo franchise features creatures such as Pikachu that trainers capture in Poké Balls.",
+"Pokémon",
+[
+"Pokemon"
+]
+],
+[
+"This blue hedgehog is Sega's famous mascot who runs at super speed and collects golden rings.",
+"Sonic the Hedgehog",
+[
+"Sonic"
+]
+],
+[
+"This Microsoft game franchise stars Master Chief, a armored super-soldier.",
+"Halo",
+[]
+],
+[
+"This Rockstar Games series is known for crime in fictional cities such as Vice City and Liberty City.",
+"Grand Theft Auto",
+[
+"GTA"
+]
+],
+[
+"Players in Animal Crossing: New Horizons move to a deserted one of these landmasses surrounded by water.",
+"Island",
+[
+"A deserted island"
+]
+],
+[
+"In this 2018 multiplayer game, Crewmates try to find the Impostors aboard a spaceship.",
+"Among Us",
+[]
+],
+[
+"The hero of the 1981 arcade game Donkey Kong was originally called Jumpman but is better known by this name.",
+"Mario",
+[]
+]
+],
+"400": [
+[
+"This Nintendo handheld, launched in 1989, came with the game Tetris in many bundles.",
+"Game Boy",
+[
+"Gameboy"
+]
+],
+[
+"This fighting game series features the cry \"Finish him!\" and brutal moves called Fatalities.",
+"Mortal Kombat",
+[]
+],
+[
+"The Sims characters speak in this nonsensical made-up language.",
+"Simlish",
+[]
+],
+[
+"Valve's 1998 first-person shooter stars theoretical physicist Gordon Freeman and the Black Mesa incident.",
+"Half-Life",
+[
+"Half Life"
+]
+],
+[
+"Master Chief is the armored hero of this Bungie-originated sci-fi shooter franchise.",
+"Halo",
+[]
+],
+[
+"Rockstar's crime series set in places like Liberty City and Vice City is known by this three-word title.",
+"Grand Theft Auto",
+[
+"GTA"
+]
+],
+[
+"Blizzard's massively multiplayer online game, released in 2004, is set in the world of Azeroth.",
+"World of Warcraft",
+[
+"WoW"
+]
+],
+[
+"The three pieces of the Triforce represent Power, Wisdom, and this.",
+"Courage",
+[]
+],
+[
+"Scorpion and Sub-Zero are famous fighters in this gory fighting game franchise that debuted in 1992.",
+"Mortal Kombat",
+[
+"MK"
+]
+],
+[
+"In The Legend of Zelda series, the three pieces of the Triforce represent power, wisdom, and this.",
+"Courage",
+[]
+],
+[
+"Hironobu Sakaguchi created this long-running RPG series, named because he feared it might be his last game.",
+"Final Fantasy",
+[]
+],
+[
+"After SimCity, designer Will Wright created this life-simulation game, released in 2000.",
+"The Sims",
+[
+"Sims"
+]
+]
+],
+"600": [
+[
+"Sony's PlayStation was first released in this country in 1994.",
+"Japan",
+[]
+],
+[
+"In this Nintendo game series, players dress as an Inkling and shoot ink to cover turf.",
+"Splatoon",
+[]
+],
+[
+"Atari's 1972 arcade hit Pong simulated this tabletop sport.",
+"Table tennis",
+[
+"Ping pong",
+"Ping-Pong"
+]
+],
+[
+"In Skyrim, the player character is known by this title, meaning one born with a dragon's soul.",
+"Dragonborn",
+[
+"The Dragonborn",
+"Dovahkiin"
+]
+],
+[
+"In Portal, this sinister artificial intelligence guides and taunts Chell through test chambers.",
+"GLaDOS",
+[
+"Glados"
+]
+],
+[
+"Super Mario Bros. was a launch-era hit for this Nintendo console, known in Japan as the Famicom.",
+"NES",
+[
+"Nintendo Entertainment System"
+]
+],
+[
+"In Portal, this sardonic artificial intelligence runs the Aperture Science Enrichment Center.",
+"GLaDOS",
+[]
+],
+[
+"In Skyrim, the player character is known by this title, one with the blood and soul of a dragon.",
+"Dragonborn",
+[
+"Dovahkiin"
+]
+],
+[
+"Atari's 1972 hit Pong simulated this sport.",
+"Table tennis",
+[
+"Ping pong",
+"Ping-pong"
+]
+],
+[
+"Grand Theft Auto: Vice City is set in a fictionalized version of this Florida city in the 1980s.",
+"Miami",
+[]
+],
+[
+"Half-Life's silent protagonist Gordon Freeman holds a doctorate in this field and works at Black Mesa.",
+"Theoretical physics",
+[
+"Physics",
+"Physicist",
+"Theoretical physicist"
+]
+],
+[
+"In the original Half-Life, the Resonance Cascade disaster occurs at this New Mexico research facility.",
+"Black Mesa",
+[
+"Black Mesa Research Facility"
+]
+],
+[
+"This Dragon Ball creator designed the characters of Chrono Trigger.",
+"Akira Toriyama",
+[
+"Toriyama"
+]
+],
+[
+"The first episode of the original 1993 Doom, Knee-Deep in the Dead, is set on this moon of Mars.",
+"Phobos",
+[]
+]
+],
+"800": [
+[
+"Half-Life's silent protagonist, a theoretical physicist who wields a crowbar, has this full name.",
+"Gordon Freeman",
+[
+"Freeman"
+]
+],
+[
+"In Animal Crossing: New Horizons, this raccoon dog runs the island's shop and holds your mortgage.",
+"Tom Nook",
+[
+"Nook",
+"Timmy and Tommy"
+]
+],
+[
+"Ryu and Ken's signature fireball move in Street Fighter goes by this name.",
+"Hadouken",
+[
+"Hadoken"
+]
+],
+[
+"Valve's 2004 sequel introduced the Zero Point Energy Field Manipulator, better known as the gravity gun.",
+"Half-Life 2",
+[
+"Half Life 2",
+"HL2"
+]
+],
+[
+"The Elder Scrolls V: Skyrim takes place on this continent of the world of Nirn.",
+"Tamriel",
+[]
+],
+[
+"Long before video games, Nintendo was founded in 1889 to produce these, specifically hanafuda.",
+"Playing cards",
+[
+"Hanafuda",
+"Cards"
+]
+],
+[
+"This 2000 Nintendo 64 Zelda sequel takes place in the parallel land of Termina and has Link racing a three-day countdown.",
+"Majora's Mask",
+[
+"The Legend of Zelda: Majora's Mask"
+]
+],
+[
+"This Japanese composer wrote the music for many Final Fantasy games, including the \"One-Winged Angel\" theme from Final Fantasy VII.",
+"Nobuo Uematsu",
+[
+"Uematsu"
+]
+],
+[
+"Released in 1972, this Magnavox system is generally recognized as the first commercial home video game console.",
+"Magnavox Odyssey",
+[
+"Odyssey"
+]
+],
+[
+"This Japanese studio developed Elden Ring, working with author George R. R. Martin on its world's mythos.",
+"FromSoftware",
+[
+"From Software"
+]
+],
+[
+"Microsoft acquired this Swedish studio, creator of Minecraft, in 2014.",
+"Mojang",
+[
+"Mojang Studios",
+"Mojang AB"
+]
+],
+[
+"In StarCraft, this planet is the homeworld of the Protoss.",
+"Aiur",
+[
+"Planet Aiur"
+]
+],
+[
+"Ness, the hero of EarthBound, starts his adventure in this small town.",
+"Onett",
+[]
+],
+[
+"Founded in 1889, Nintendo originally made this type of Japanese playing cards.",
+"Hanafuda",
+[
+"hanafuda cards"
+]
+]
+],
+"1000": [
+[
+"Markus Persson, creator of Minecraft, went by this online nickname.",
+"Notch",
+[]
+],
+[
+"Markus Persson, the original creator of Minecraft, went by this online nickname.",
+"Notch",
+[
+"Markus Notch Persson"
+]
+],
+[
+"In Portal, this sinister AI's name is an acronym for Genetic Lifeform and Disk Operating System.",
+"GLaDOS",
+[
+"Glados"
+]
+],
+[
+"The original Doom begins on Phobos, one of the moons of Mars, and continues on this other moon.",
+"Deimos",
+[]
+],
+[
+"In The Legend of Zelda: Ocarina of Time, Link rides a horse with this name.",
+"Epona",
+[]
+],
+[
+"This programmer co-created Sonic the Hedgehog with Naoto Ohshima and Hirokazu Yasuhara and later led Sonic Team.",
+"Yuji Naka",
+[
+"Naka"
+]
+],
+[
+"The Elder Scrolls III: Morrowind is set on this volcanic island in the province of Morrowind.",
+"Vvardenfell",
+[]
+]
+]
+}
+}

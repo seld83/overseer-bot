@@ -1,0 +1,9098 @@
+{
+"science": {
+"easy": [
+[
+"What is the chemical symbol for water?",
+"H2O",
+[
+"CO2",
+"O2",
+"HO"
+]
+],
+[
+"Which planet is known as the Red Planet?",
+"Mars",
+[
+"Venus",
+"Jupiter",
+"Mercury"
+]
+],
+[
+"What is the largest planet in our solar system?",
+"Jupiter",
+[
+"Saturn",
+"Neptune",
+"Earth"
+]
+],
+[
+"What process do plants use to make food from sunlight?",
+"Photosynthesis",
+[
+"Respiration",
+"Digestion",
+"Fermentation"
+]
+],
+[
+"How many legs does an insect have?",
+"Six",
+[
+"Four",
+"Eight",
+"Ten"
+]
+],
+[
+"What is the center of an atom called?",
+"Nucleus",
+[
+"Membrane",
+"Orbit",
+"Electron"
+]
+],
+[
+"Which organ pumps blood around the human body?",
+"Heart",
+[
+"Lungs",
+"Liver",
+"Kidney"
+]
+],
+[
+"What is the hardest natural substance on Earth?",
+"Diamond",
+[
+"Gold",
+"Quartz",
+"Iron"
+]
+],
+[
+"What is the name of our galaxy?",
+"The Milky Way",
+[
+"Andromeda",
+"Triangulum",
+"Whirlpool"
+]
+],
+[
+"Which gas do plants take in from the air for photosynthesis?",
+"Carbon dioxide",
+[
+"Oxygen",
+"Nitrogen",
+"Hydrogen"
+]
+],
+[
+"What is the chemical symbol for gold?",
+"Au",
+[
+"Ag",
+"Gd",
+"Go"
+]
+],
+[
+"How many planets are in our solar system?",
+"Eight",
+[
+"Seven",
+"Nine",
+"Ten"
+]
+],
+[
+"What is the name for animals that eat only plants?",
+"Herbivores",
+[
+"Carnivores",
+"Omnivores",
+"Insectivores"
+]
+],
+[
+"Which planet has prominent rings and is the sixth from the Sun?",
+"Saturn",
+[
+"Uranus",
+"Jupiter",
+"Mars"
+]
+],
+[
+"What is the boiling point of water in Fahrenheit at sea level?",
+"212°F",
+[
+"100°F",
+"180°F",
+"250°F"
+]
+],
+[
+"What type of animal is a dolphin?",
+"Mammal",
+[
+"Fish",
+"Reptile",
+"Amphibian"
+]
+],
+[
+"Which part of the human body contains the skull?",
+"Head",
+[
+"Chest",
+"Pelvis",
+"Arm"
+]
+],
+[
+"What is the natural satellite that orbits Earth called?",
+"The Moon",
+[
+"Phobos",
+"Europa",
+"Titan"
+]
+],
+[
+"What do we call frozen water?",
+"Ice",
+[
+"Steam",
+"Vapor",
+"Slush gas"
+]
+],
+[
+"What is the main gas that makes up most of Earth's atmosphere?",
+"Nitrogen",
+[
+"Oxygen",
+"Carbon dioxide",
+"Hydrogen"
+]
+],
+[
+"What do bees collect from flowers to make honey?",
+"Nectar",
+[
+"Sap",
+"Pollen oil",
+"Dew"
+]
+],
+[
+"Which instrument is used to look at very small things like cells?",
+"Microscope",
+[
+"Telescope",
+"Periscope",
+"Stethoscope"
+]
+],
+[
+"What is the process called when a caterpillar becomes a butterfly?",
+"Metamorphosis",
+[
+"Migration",
+"Hibernation",
+"Germination"
+]
+],
+[
+"How many bones are in a typical adult human body?",
+"206",
+[
+"106",
+"256",
+"312"
+]
+],
+[
+"What type of energy does the Sun provide that warms the Earth?",
+"Solar energy",
+[
+"Nuclear fission energy",
+"Wind energy",
+"Geothermal energy"
+]
+]
+],
+"medium": [
+[
+"Which gas makes up the largest share of Earth's atmosphere?",
+"Nitrogen",
+[
+"Oxygen",
+"Carbon dioxide",
+"Argon"
+]
+],
+[
+"Which part of a cell is known as its 'powerhouse' because it produces most of the cell's ATP?",
+"Mitochondria",
+[
+"Ribosome",
+"Nucleus",
+"Golgi apparatus"
+]
+],
+[
+"Approximately how fast does light travel in a vacuum?",
+"About 300,000 km per second",
+[
+"About 150,000 km per second",
+"About 30,000 km per second",
+"About 3,000,000 km per second"
+]
+],
+[
+"What is the chemical formula of table salt?",
+"NaCl",
+[
+"KCl",
+"NaOH",
+"CaCl2"
+]
+],
+[
+"Which planet is closest to the Sun?",
+"Mercury",
+[
+"Venus",
+"Mars",
+"Earth"
+]
+],
+[
+"Which type of blood cell carries oxygen around the body?",
+"Red blood cells",
+[
+"White blood cells",
+"Platelets",
+"Plasma cells"
+]
+],
+[
+"What is the process by which plants convert light energy into chemical energy?",
+"Photosynthesis",
+[
+"Respiration",
+"Transpiration",
+"Fermentation"
+]
+],
+[
+"What is the atomic number of carbon?",
+"6",
+[
+"12",
+"8",
+"4"
+]
+],
+[
+"Which scientist formulated the three laws of motion and the law of universal gravitation?",
+"Isaac Newton",
+[
+"Galileo Galilei",
+"Albert Einstein",
+"Johannes Kepler"
+]
+],
+[
+"What is the most abundant element in the universe?",
+"Hydrogen",
+[
+"Helium",
+"Oxygen",
+"Carbon"
+]
+],
+[
+"What is the pH of pure water at 25°C?",
+"7",
+[
+"0",
+"5",
+"14"
+]
+],
+[
+"What is the SI unit of electrical resistance?",
+"Ohm",
+[
+"Volt",
+"Ampere",
+"Watt"
+]
+],
+[
+"What is the largest organ of the human body?",
+"Skin",
+[
+"Liver",
+"Lungs",
+"Small intestine"
+]
+],
+[
+"Which vitamin does the skin produce when exposed to sunlight?",
+"Vitamin D",
+[
+"Vitamin C",
+"Vitamin A",
+"Vitamin K"
+]
+],
+[
+"What is the scientific study of earthquakes called?",
+"Seismology",
+[
+"Volcanology",
+"Meteorology",
+"Hydrology"
+]
+],
+[
+"What does DNA stand for?",
+"Deoxyribonucleic acid",
+[
+"Dioxyribonucleic acid",
+"Deoxyribonitrogen acid",
+"Diribonucleic acid"
+]
+],
+[
+"Which planet is known as the Red Planet?",
+"Mars",
+[
+"Jupiter",
+"Mercury",
+"Venus"
+]
+],
+[
+"At sea level, what is the boiling point of water in degrees Fahrenheit?",
+"212°F",
+[
+"100°F",
+"180°F",
+"250°F"
+]
+],
+[
+"Which element has the chemical symbol Fe?",
+"Iron",
+[
+"Fluorine",
+"Lead",
+"Tin"
+]
+],
+[
+"What type of rock forms when magma or lava cools and solidifies?",
+"Igneous",
+[
+"Sedimentary",
+"Metamorphic",
+"Clastic"
+]
+],
+[
+"What is the name of the galaxy that contains our Solar System?",
+"The Milky Way",
+[
+"Andromeda",
+"Triangulum",
+"Whirlpool"
+]
+],
+[
+"What term describes animals that have a backbone?",
+"Vertebrates",
+[
+"Invertebrates",
+"Arthropods",
+"Mollusks"
+]
+],
+[
+"Which naturalist is best known for proposing the theory of evolution by natural selection in 'On the Origin of Species'?",
+"Charles Darwin",
+[
+"Gregor Mendel",
+"Louis Pasteur",
+"Carl Linnaeus"
+]
+],
+[
+"How many chromosomes are in a typical human body (somatic) cell?",
+"46",
+[
+"23",
+"44",
+"48"
+]
+],
+[
+"Through which of these can sound NOT travel?",
+"A vacuum",
+[
+"Water",
+"Steel",
+"Air"
+]
+]
+],
+"hard": [
+[
+"Which metal has the highest melting point of any metal?",
+"Tungsten",
+[
+"Titanium",
+"Osmium",
+"Platinum"
+]
+],
+[
+"Which enzyme unwinds the DNA double helix at the replication fork?",
+"Helicase",
+[
+"Ligase",
+"DNA polymerase",
+"Primase"
+]
+],
+[
+"Which physicist formulated the exclusion principle, stating that no two identical fermions can occupy the same quantum state?",
+"Wolfgang Pauli",
+[
+"Niels Bohr",
+"Werner Heisenberg",
+"Enrico Fermi"
+]
+],
+[
+"What is the SI unit of magnetic flux density?",
+"Tesla",
+[
+"Weber",
+"Henry",
+"Gauss"
+]
+],
+[
+"Which planet in the Solar System has the highest average density?",
+"Earth",
+[
+"Mercury",
+"Venus",
+"Saturn"
+]
+],
+[
+"What type of chemical bond links amino acids together in a protein chain?",
+"Peptide bond",
+[
+"Glycosidic bond",
+"Phosphodiester bond",
+"Disulfide bond"
+]
+],
+[
+"Deficiency of which vitamin causes beriberi?",
+"Thiamine (B1)",
+[
+"Niacin (B3)",
+"Riboflavin (B2)",
+"Vitamin D"
+]
+],
+[
+"The Chandrasekhar limit, about 1.4 solar masses, is the maximum mass of what kind of stable object?",
+"A white dwarf",
+[
+"A neutron star",
+"A brown dwarf",
+"A red giant"
+]
+],
+[
+"Which particle carries the strong force between quarks?",
+"Gluon",
+[
+"Photon",
+"W boson",
+"Graviton"
+]
+],
+[
+"What is the boundary between Earth's crust and mantle called?",
+"Mohorovičić discontinuity",
+[
+"Gutenberg discontinuity",
+"Lehmann discontinuity",
+"Conrad discontinuity"
+]
+],
+[
+"Apart from mercury, which element is liquid at room temperature and standard pressure?",
+"Bromine",
+[
+"Iodine",
+"Chlorine",
+"Gallium"
+]
+],
+[
+"Which physicist discovered the neutron in 1932?",
+"James Chadwick",
+[
+"Ernest Rutherford",
+"Marie Curie",
+"Niels Bohr"
+]
+],
+[
+"What is the main component of the atmosphere of Saturn's moon Titan?",
+"Nitrogen",
+[
+"Methane",
+"Carbon dioxide",
+"Hydrogen"
+]
+],
+[
+"Which mineral has a hardness of 7 on the Mohs scale?",
+"Quartz",
+[
+"Topaz",
+"Feldspar",
+"Corundum"
+]
+],
+[
+"What is the most abundant element in Earth's crust by mass?",
+"Oxygen",
+[
+"Silicon",
+"Aluminium",
+"Iron"
+]
+],
+[
+"What is the smallest bone in the human body?",
+"Stapes",
+[
+"Incus",
+"Malleus",
+"Hyoid"
+]
+],
+[
+"The name of which element comes from the Greek word for 'pale green'?",
+"Chlorine",
+[
+"Fluorine",
+"Bromine",
+"Iodine"
+]
+],
+[
+"Which element has the chemical symbol Sb?",
+"Antimony",
+[
+"Tin",
+"Strontium",
+"Selenium"
+]
+],
+[
+"Which type of RNA delivers amino acids to the ribosome during translation?",
+"Transfer RNA (tRNA)",
+[
+"Messenger RNA (mRNA)",
+"Ribosomal RNA (rRNA)",
+"Small nuclear RNA (snRNA)"
+]
+],
+[
+"In which part of the mitochondrion does the Krebs (citric acid) cycle take place?",
+"The matrix",
+[
+"The intermembrane space",
+"The outer membrane",
+"The cristae"
+]
+],
+[
+"Which noble gas is the most abundant in Earth's atmosphere?",
+"Argon",
+[
+"Neon",
+"Helium",
+"Krypton"
+]
+],
+[
+"Which physicist's constant relates the energy of a photon to its frequency?",
+"Max Planck",
+[
+"Albert Einstein",
+"Louis de Broglie",
+"James Clerk Maxwell"
+]
+],
+[
+"What is the name of the temperature above which a ferromagnetic material loses its permanent magnetism?",
+"Curie temperature",
+[
+"Debye temperature",
+"Boyle temperature",
+"Kelvin point"
+]
+],
+[
+"Which moon of Jupiter is the most volcanically active body in the Solar System?",
+"Io",
+[
+"Europa",
+"Ganymede",
+"Callisto"
+]
+],
+[
+"Which element has the highest electronegativity on the Pauling scale?",
+"Fluorine",
+[
+"Oxygen",
+"Chlorine",
+"Nitrogen"
+]
+]
+],
+"extreme": [
+[
+"The Chandrasekhar limit, the maximum mass of a stable non-rotating white dwarf, is approximately how many solar masses?",
+"About 1.4",
+[
+"About 0.8",
+"About 2.1",
+"About 3.0"
+]
+],
+[
+"Which of the 20 standard proteinogenic amino acids is achiral because it has no stereocenter?",
+"Glycine",
+[
+"Alanine",
+"Proline",
+"Cysteine"
+]
+],
+[
+"Which enzyme catalyzes the carbon-fixing step of the Calvin cycle, attaching CO2 to ribulose-1,5-bisphosphate?",
+"RuBisCO",
+[
+"PEP carboxylase",
+"ATP synthase",
+"Carbonic anhydrase"
+]
+],
+[
+"Who discovered the neutron in 1932?",
+"James Chadwick",
+[
+"Ernest Rutherford",
+"Frédéric Joliot-Curie",
+"Niels Bohr"
+]
+],
+[
+"The Hall–Héroult process is used industrially to produce which metal?",
+"Aluminium",
+[
+"Titanium",
+"Magnesium",
+"Copper"
+]
+],
+[
+"What is the second most abundant element in Earth's crust by mass?",
+"Silicon",
+[
+"Aluminium",
+"Iron",
+"Calcium"
+]
+],
+[
+"Which geologic period immediately follows the Ordovician?",
+"Silurian",
+[
+"Devonian",
+"Cambrian",
+"Carboniferous"
+]
+],
+[
+"What is the SI derived unit of magnetic flux?",
+"Weber",
+[
+"Tesla",
+"Henry",
+"Gauss"
+]
+],
+[
+"The 1952 Hershey–Chase experiment, which supported DNA as genetic material, used which virus?",
+"Bacteriophage T2",
+[
+"Tobacco mosaic virus",
+"Bacteriophage lambda",
+"Influenza A virus"
+]
+],
+[
+"Approximately what is the half-life of carbon-14?",
+"About 5,730 years",
+[
+"About 1,570 years",
+"About 11,460 years",
+"About 24,100 years"
+]
+],
+[
+"Which astronomer discovered the period–luminosity relationship of Cepheid variable stars?",
+"Henrietta Swan Leavitt",
+[
+"Annie Jump Cannon",
+"Edwin Hubble",
+"Cecilia Payne-Gaposchkin"
+]
+],
+[
+"What is the largest moon in the Solar System?",
+"Ganymede",
+[
+"Titan",
+"Callisto",
+"Triton"
+]
+],
+[
+"In Michaelis–Menten kinetics, the constant Km equals the substrate concentration at which the reaction rate is what?",
+"Half of Vmax",
+[
+"Equal to Vmax",
+"One quarter of Vmax",
+"Twice the enzyme concentration"
+]
+],
+[
+"Deficiency of which vitamin causes beriberi?",
+"Thiamine (B1)",
+[
+"Niacin (B3)",
+"Riboflavin (B2)",
+"Cobalamin (B12)"
+]
+],
+[
+"Which naturally occurring noble gas has no stable isotopes?",
+"Radon",
+[
+"Xenon",
+"Krypton",
+"Argon"
+]
+],
+[
+"The cosmic microwave background has a temperature of approximately how many kelvin?",
+"2.725 K",
+[
+"0.27 K",
+"27.3 K",
+"3.7 K"
+]
+],
+[
+"Who discovered the positron in 1932?",
+"Carl Anderson",
+[
+"Paul Dirac",
+"Patrick Blackett",
+"Robert Millikan"
+]
+],
+[
+"Which element is the most abundant in the human body by number of atoms?",
+"Hydrogen",
+[
+"Oxygen",
+"Carbon",
+"Nitrogen"
+]
+],
+[
+"The Cori cycle shuttles which molecule from muscle to the liver for conversion back to glucose?",
+"Lactate",
+[
+"Pyruvate kinase",
+"Alanine",
+"Acetyl-CoA"
+]
+],
+[
+"Purkinje cells are a characteristic feature of which brain structure?",
+"Cerebellum",
+[
+"Hippocampus",
+"Basal ganglia",
+"Thalamus"
+]
+],
+[
+"What is the approximate H–O–H bond angle in a gaseous water molecule?",
+"104.5°",
+[
+"109.5°",
+"120°",
+"90°"
+]
+],
+[
+"Which glial cells produce myelin in the central nervous system?",
+"Oligodendrocytes",
+[
+"Schwann cells",
+"Astrocytes",
+"Microglia"
+]
+],
+[
+"Approximately what percentage of natural uranium is the fissile isotope U-235?",
+"About 0.7%",
+[
+"About 7%",
+"About 0.007%",
+"About 20%"
+]
+],
+[
+"Which cranial nerve is the vagus nerve?",
+"Cranial nerve X",
+[
+"Cranial nerve IX",
+"Cranial nerve VII",
+"Cranial nerve XII"
+]
+],
+[
+"Kleiber's law states that an animal's basal metabolic rate scales with body mass to approximately which power?",
+"3/4",
+[
+"2/3",
+"1/2",
+"1"
+]
+]
+],
+"impossible": [
+[
+"In the 1958 Meselson–Stahl experiment, which heavy isotope was used to label the parental DNA of E. coli?",
+"Nitrogen-15",
+[
+"Carbon-14",
+"Phosphorus-32",
+"Deuterium (hydrogen-2)"
+]
+],
+[
+"The 'November Revolution' in particle physics (1974) centered on the simultaneous discovery at SLAC and Brookhaven of which particle?",
+"J/ψ meson",
+[
+"Upsilon meson",
+"Tau lepton",
+"W boson"
+]
+],
+[
+"Which physicist is credited with discovering the tau lepton in experiments at SLAC in the mid-1970s?",
+"Martin Perl",
+[
+"Burton Richter",
+"Leon Lederman",
+"Samuel Ting"
+]
+],
+[
+"Which enzyme catalyzes the committed step of glycolysis, the phosphorylation of fructose 6-phosphate to fructose 1,6-bisphosphate?",
+"Phosphofructokinase-1",
+[
+"Hexokinase",
+"Pyruvate kinase",
+"Aldolase"
+]
+],
+[
+"In what year did the first industrial-scale Haber–Bosch ammonia plant begin operation at BASF's Oppau works?",
+"1913",
+[
+"1905",
+"1909",
+"1918"
+]
+],
+[
+"Which element was the first to be discovered by means of spectroscopy, by Bunsen and Kirchhoff in 1860?",
+"Caesium",
+[
+"Rubidium",
+"Thallium",
+"Indium"
+]
+],
+[
+"Which bacterium was the first free-living organism to have its complete genome sequenced, in 1995?",
+"Haemophilus influenzae",
+[
+"Escherichia coli",
+"Bacillus subtilis",
+"Mycobacterium tuberculosis"
+]
+],
+[
+"Which was the first eukaryotic organism to have its complete genome sequenced, completed in 1996?",
+"Saccharomyces cerevisiae",
+[
+"Caenorhabditis elegans",
+"Drosophila melanogaster",
+"Arabidopsis thaliana"
+]
+],
+[
+"How many somatic cells does an adult hermaphrodite Caenorhabditis elegans have (excluding germline cells)?",
+"959",
+[
+"302",
+"1,031",
+"558"
+]
+],
+[
+"The 1952 Hershey–Chase experiment labeled bacteriophage protein with which radioactive isotope?",
+"Sulfur-35",
+[
+"Phosphorus-32",
+"Carbon-14",
+"Iodine-131"
+]
+],
+[
+"The Davisson–Germer experiment, which confirmed electron diffraction, used a crystal of which metal?",
+"Nickel",
+[
+"Copper",
+"Platinum",
+"Aluminium"
+]
+],
+[
+"The Lamb shift in hydrogen is the small energy difference between which two states?",
+"2S½ and 2P½",
+[
+"1S½ and 2S½",
+"2P½ and 2P³⁄₂",
+"3S½ and 3P½"
+]
+],
+[
+"Which astronomer discovered Neptune's moon Triton in October 1846, just weeks after Neptune itself was found?",
+"William Lassell",
+[
+"Johann Galle",
+"William Herschel",
+"Urbain Le Verrier"
+]
+],
+[
+"What is the space group of the diamond crystal structure?",
+"Fd3̄m",
+[
+"Fm3̄m",
+"P6₃/mmc",
+"Im3̄m"
+]
+],
+[
+"Neil Bartlett's 1962 synthesis of the first noble gas compound involved which element?",
+"Xenon",
+[
+"Krypton",
+"Radon",
+"Argon"
+]
+],
+[
+"Which DNA polymerase preparation did Kary Mullis and colleagues originally use in early PCR, before the adoption of Taq polymerase?",
+"Klenow fragment of E. coli DNA polymerase I",
+[
+"Pfu polymerase",
+"T4 DNA polymerase",
+"Reverse transcriptase"
+]
+],
+[
+"Which of these elements is NOT named after the Swedish village of Ytterby?",
+"Holmium",
+[
+"Terbium",
+"Erbium",
+"Ytterbium"
+]
+],
+[
+"Which substance did Otto Loewi's 1921 frog-heart experiments identify as the 'Vagusstoff'?",
+"Acetylcholine",
+[
+"Noradrenaline",
+"Dopamine",
+"Serotonin"
+]
+],
+[
+"Who discovered the positron in 1932 using a cloud chamber?",
+"Carl D. Anderson",
+[
+"Patrick Blackett",
+"James Chadwick",
+"Paul Dirac"
+]
+],
+[
+"What is the sedimentation coefficient of the large subunit of the eukaryotic ribosome?",
+"60S",
+[
+"50S",
+"40S",
+"80S"
+]
+],
+[
+"Which Kuiper belt object, discovered in 1992, was the first found after Pluto and Charon?",
+"(15760) Albion (1992 QB1)",
+[
+"Eris",
+"Quaoar",
+"Sedna"
+]
+],
+[
+"On what date did Chicago Pile-1 achieve the first self-sustaining nuclear chain reaction?",
+"2 December 1942",
+[
+"16 July 1945",
+"2 August 1939",
+"17 September 1942"
+]
+],
+[
+"In 1911, Heike Kamerlingh Onnes first observed superconductivity in which element?",
+"Mercury",
+[
+"Lead",
+"Tin",
+"Niobium"
+]
+],
+[
+"Which five-carbon compound is the CO₂ acceptor that RuBisCO carboxylates in the Calvin cycle?",
+"Ribulose-1,5-bisphosphate",
+[
+"Phosphoenolpyruvate",
+"3-Phosphoglycerate",
+"Glyceraldehyde 3-phosphate"
+]
+],
+[
+"Which mineral has a hardness of 8 on the Mohs scale?",
+"Topaz",
+[
+"Quartz",
+"Corundum",
+"Orthoclase"
+]
+]
+]
+},
+"geography": {
+"easy": [
+[
+"What is the largest ocean on Earth?",
+"Pacific Ocean",
+[
+"Atlantic Ocean",
+"Indian Ocean",
+"Arctic Ocean"
+]
+],
+[
+"Which is the largest continent by area?",
+"Asia",
+[
+"Africa",
+"North America",
+"Europe"
+]
+],
+[
+"What is the capital of Japan?",
+"Tokyo",
+[
+"Kyoto",
+"Osaka",
+"Seoul"
+]
+],
+[
+"What is the capital of Canada?",
+"Ottawa",
+[
+"Toronto",
+"Vancouver",
+"Montreal"
+]
+],
+[
+"What is the capital of Australia?",
+"Canberra",
+[
+"Sydney",
+"Melbourne",
+"Perth"
+]
+],
+[
+"What is the capital of Spain?",
+"Madrid",
+[
+"Barcelona",
+"Lisbon",
+"Seville"
+]
+],
+[
+"What is the capital of Egypt?",
+"Cairo",
+[
+"Alexandria",
+"Giza",
+"Luxor"
+]
+],
+[
+"What is the largest hot desert in the world?",
+"Sahara",
+[
+"Gobi",
+"Kalahari",
+"Arabian"
+]
+],
+[
+"In which country would you find the Great Wall?",
+"China",
+[
+"Japan",
+"India",
+"Mongolia"
+]
+],
+[
+"In which country is the Taj Mahal located?",
+"India",
+[
+"Pakistan",
+"Bangladesh",
+"Iran"
+]
+],
+[
+"Which river flows through the city of Paris?",
+"Seine",
+[
+"Rhine",
+"Danube",
+"Thames"
+]
+],
+[
+"Which river flows through London?",
+"Thames",
+[
+"Seine",
+"Severn",
+"Mersey"
+]
+],
+[
+"In which country is the ancient Inca site of Machu Picchu?",
+"Peru",
+[
+"Mexico",
+"Chile",
+"Bolivia"
+]
+],
+[
+"Which is the largest US state by area?",
+"Alaska",
+[
+"Texas",
+"California",
+"Montana"
+]
+],
+[
+"What is the capital of Brazil?",
+"Brasília",
+[
+"Rio de Janeiro",
+"São Paulo",
+"Salvador"
+]
+],
+[
+"In which country is Mount Kilimanjaro, Africa's highest mountain?",
+"Tanzania",
+[
+"Kenya",
+"Uganda",
+"Ethiopia"
+]
+],
+[
+"Niagara Falls lies on the border between which two countries?",
+"Canada and the United States",
+[
+"Canada and Mexico",
+"United States and Mexico",
+"Canada and Greenland"
+]
+],
+[
+"The Panama Canal connects the Pacific Ocean with which other ocean?",
+"Atlantic Ocean",
+[
+"Indian Ocean",
+"Arctic Ocean",
+"Southern Ocean"
+]
+],
+[
+"How many continents are there on Earth, according to the most commonly taught model?",
+"7",
+[
+"5",
+"6",
+"8"
+]
+],
+[
+"What is the name of the imaginary line that circles the Earth halfway between the North and South Poles?",
+"The Equator",
+[
+"The Prime Meridian",
+"The Tropic of Cancer",
+"The Arctic Circle"
+]
+],
+[
+"Which country is the largest in the world by area?",
+"Russia",
+[
+"Canada",
+"China",
+"United States"
+]
+],
+[
+"What is the largest island in the world?",
+"Greenland",
+[
+"Madagascar",
+"Borneo",
+"New Zealand"
+]
+],
+[
+"What is the highest mountain in the world above sea level?",
+"Mount Everest",
+[
+"K2",
+"Kilimanjaro",
+"Denali"
+]
+],
+[
+"What is the capital of China?",
+"Beijing",
+[
+"Shanghai",
+"Hong Kong",
+"Guangzhou"
+]
+],
+[
+"What is the capital of Germany?",
+"Berlin",
+[
+"Munich",
+"Hamburg",
+"Frankfurt"
+]
+]
+],
+"medium": [
+[
+"Which river flows through Baghdad?",
+"Tigris",
+[
+"Euphrates",
+"Nile",
+"Jordan"
+]
+],
+[
+"What is the longest river in South America?",
+"Amazon",
+[
+"Orinoco",
+"Paraná",
+"São Francisco"
+]
+],
+[
+"Which country has the city of Timbuktu?",
+"Mali",
+[
+"Niger",
+"Chad",
+"Sudan"
+]
+],
+[
+"What is the capital of Turkey?",
+"Ankara",
+[
+"Istanbul",
+"Izmir",
+"Antalya"
+]
+],
+[
+"Which strait separates Spain from Morocco?",
+"Strait of Gibraltar",
+[
+"Bosphorus",
+"Strait of Hormuz",
+"Strait of Messina"
+]
+],
+[
+"Which is the largest island in the world (not counting continents)?",
+"Greenland",
+[
+"Borneo",
+"Madagascar",
+"New Guinea"
+]
+],
+[
+"Which African country has the city of Lagos as its largest city?",
+"Nigeria",
+[
+"Ghana",
+"Kenya",
+"Senegal"
+]
+],
+[
+"What is the capital of Brazil?",
+"Brasília",
+[
+"Rio de Janeiro",
+"São Paulo",
+"Salvador"
+]
+],
+[
+"Which sea is the saltiest and lies between Israel and Jordan?",
+"Dead Sea",
+[
+"Red Sea",
+"Black Sea",
+"Caspian Sea"
+]
+],
+[
+"Which mountain range separates Europe from Asia in Russia?",
+"Ural Mountains",
+[
+"Alps",
+"Caucasus",
+"Carpathians"
+]
+],
+[
+"What is the capital of Egypt?",
+"Cairo",
+[
+"Alexandria",
+"Giza",
+"Luxor"
+]
+],
+[
+"Which country is home to Machu Picchu?",
+"Peru",
+[
+"Bolivia",
+"Ecuador",
+"Colombia"
+]
+],
+[
+"Which ocean is the smallest of the world's five oceans?",
+"Arctic Ocean",
+[
+"Indian Ocean",
+"Southern Ocean",
+"Atlantic Ocean"
+]
+],
+[
+"Which U.S. state is the largest by area?",
+"Alaska",
+[
+"Texas",
+"California",
+"Montana"
+]
+],
+[
+"What is the capital of New Zealand?",
+"Wellington",
+[
+"Auckland",
+"Christchurch",
+"Hamilton"
+]
+],
+[
+"Which river runs through Paris?",
+"Seine",
+[
+"Loire",
+"Rhône",
+"Garonne"
+]
+],
+[
+"Which country is both the smallest in the world by area and entirely surrounded by Rome?",
+"Vatican City",
+[
+"Monaco",
+"San Marino",
+"Liechtenstein"
+]
+],
+[
+"Lake Victoria is bordered by Uganda, Kenya, and which other country?",
+"Tanzania",
+[
+"Rwanda",
+"Ethiopia",
+"Zambia"
+]
+],
+[
+"What is the capital of Thailand?",
+"Bangkok",
+[
+"Chiang Mai",
+"Phuket",
+"Hanoi"
+]
+],
+[
+"Which desert covers much of northern Africa?",
+"Sahara",
+[
+"Kalahari",
+"Namib",
+"Gobi"
+]
+],
+[
+"Which country has the most time zones when including its overseas territories?",
+"France",
+[
+"Russia",
+"United States",
+"United Kingdom"
+]
+],
+[
+"What is the capital of Argentina?",
+"Buenos Aires",
+[
+"Córdoba",
+"Montevideo",
+"Santiago"
+]
+],
+[
+"Which mountain range includes Mont Blanc?",
+"Alps",
+[
+"Pyrenees",
+"Apennines",
+"Carpathians"
+]
+],
+[
+"Which is the deepest lake in the world?",
+"Lake Baikal",
+[
+"Lake Superior",
+"Lake Tanganyika",
+"Caspian Sea"
+]
+],
+[
+"Which country lies directly south of the United States?",
+"Mexico",
+[
+"Cuba",
+"Guatemala",
+"Belize"
+]
+]
+],
+"hard": [
+[
+"What is the capital of Burkina Faso?",
+"Ouagadougou",
+[
+"Bamako",
+"Niamey",
+"Conakry"
+]
+],
+[
+"Which strait separates the island of Sicily from mainland Italy?",
+"Strait of Messina",
+[
+"Strait of Bonifacio",
+"Strait of Otranto",
+"Strait of Gibraltar"
+]
+],
+[
+"Which country borders both the Caspian Sea and the Persian Gulf?",
+"Iran",
+[
+"Iraq",
+"Azerbaijan",
+"Turkmenistan"
+]
+],
+[
+"What is the longest river in Europe?",
+"Volga",
+[
+"Danube",
+"Dnieper",
+"Ural"
+]
+],
+[
+"Lake Titicaca lies on the border between Peru and which other country?",
+"Bolivia",
+[
+"Chile",
+"Ecuador",
+"Argentina"
+]
+],
+[
+"Which desert covers much of Botswana?",
+"Kalahari Desert",
+[
+"Namib Desert",
+"Sahara",
+"Karoo"
+]
+],
+[
+"In which country is Aconcagua, the highest peak in the Americas, located?",
+"Argentina",
+[
+"Chile",
+"Peru",
+"Bolivia"
+]
+],
+[
+"Which US state has the longest coastline?",
+"Alaska",
+[
+"Florida",
+"California",
+"Hawaii"
+]
+],
+[
+"What is the capital of Bhutan?",
+"Thimphu",
+[
+"Paro",
+"Kathmandu",
+"Punakha"
+]
+],
+[
+"What is the largest island in the Mediterranean Sea?",
+"Sicily",
+[
+"Sardinia",
+"Cyprus",
+"Crete"
+]
+],
+[
+"In which country is the city of Timbuktu?",
+"Mali",
+[
+"Niger",
+"Mauritania",
+"Chad"
+]
+],
+[
+"Which of these countries is doubly landlocked, meaning it is landlocked and all its neighbors are too?",
+"Uzbekistan",
+[
+"Bolivia",
+"Switzerland",
+"Mongolia"
+]
+],
+[
+"What is the capital of Myanmar?",
+"Naypyidaw",
+[
+"Yangon",
+"Mandalay",
+"Bago"
+]
+],
+[
+"Which river flows through the city of Prague?",
+"Vltava",
+[
+"Elbe",
+"Oder",
+"Morava"
+]
+],
+[
+"In which country is Angel Falls, the world's tallest uninterrupted waterfall?",
+"Venezuela",
+[
+"Brazil",
+"Colombia",
+"Guyana"
+]
+],
+[
+"The Atacama Desert is located mainly in which country?",
+"Chile",
+[
+"Peru",
+"Argentina",
+"Bolivia"
+]
+],
+[
+"The Strait of Malacca lies between the Malay Peninsula and which large island?",
+"Sumatra",
+[
+"Borneo",
+"Java",
+"Sulawesi"
+]
+],
+[
+"What is the largest lake in Africa by surface area?",
+"Lake Victoria",
+[
+"Lake Tanganyika",
+"Lake Malawi",
+"Lake Chad"
+]
+],
+[
+"Which country has the longest coastline in the world?",
+"Canada",
+[
+"Russia",
+"Indonesia",
+"Australia"
+]
+],
+[
+"Which national capital is the southernmost in the world?",
+"Wellington",
+[
+"Canberra",
+"Buenos Aires",
+"Santiago"
+]
+],
+[
+"Which Canadian province is officially bilingual in English and French?",
+"New Brunswick",
+[
+"Quebec",
+"Ontario",
+"Manitoba"
+]
+],
+[
+"Which sea separates the Italian Peninsula from the Balkan Peninsula?",
+"Adriatic Sea",
+[
+"Ionian Sea",
+"Tyrrhenian Sea",
+"Aegean Sea"
+]
+],
+[
+"Mount Elbrus, the highest mountain in Europe by many definitions, is part of which range?",
+"Caucasus",
+[
+"Alps",
+"Urals",
+"Carpathians"
+]
+],
+[
+"What is the capital of Suriname?",
+"Paramaribo",
+[
+"Georgetown",
+"Cayenne",
+"Port of Spain"
+]
+],
+[
+"What is the capital of the Australian state of Tasmania?",
+"Hobart",
+[
+"Launceston",
+"Darwin",
+"Devonport"
+]
+]
+],
+"extreme": [
+[
+"Which strait separates the island of Sumatra from the Malay Peninsula?",
+"Strait of Malacca",
+[
+"Sunda Strait",
+"Lombok Strait",
+"Makassar Strait"
+]
+],
+[
+"What is the capital of Eritrea?",
+"Asmara",
+[
+"Massawa",
+"Keren",
+"Djibouti City"
+]
+],
+[
+"What is the longest river in Europe?",
+"Volga",
+[
+"Danube",
+"Dnieper",
+"Rhine"
+]
+],
+[
+"How many national capital cities does the Danube River flow through?",
+"Four",
+[
+"Two",
+"Three",
+"Five"
+]
+],
+[
+"Which country has coastlines on both the Caspian Sea and the Persian Gulf?",
+"Iran",
+[
+"Iraq",
+"Azerbaijan",
+"Turkmenistan"
+]
+],
+[
+"Which of these countries is doubly landlocked, meaning it is landlocked and all its neighbors are landlocked too?",
+"Liechtenstein",
+[
+"Switzerland",
+"Slovakia",
+"Luxembourg"
+]
+],
+[
+"What is the capital of Suriname?",
+"Paramaribo",
+[
+"Georgetown",
+"Cayenne",
+"Nieuw Nickerie"
+]
+],
+[
+"What is the highest mountain on the Australian mainland?",
+"Mount Kosciuszko",
+[
+"Mount Bogong",
+"Mount Townsend",
+"Mount Wellington"
+]
+],
+[
+"Lake Assal, the lowest point in Africa, is located in which country?",
+"Djibouti",
+[
+"Eritrea",
+"Ethiopia",
+"Somalia"
+]
+],
+[
+"What is the capital of the Canadian province of Saskatchewan?",
+"Regina",
+[
+"Saskatoon",
+"Moose Jaw",
+"Prince Albert"
+]
+],
+[
+"Which strait separates the islands of Corsica and Sardinia?",
+"Strait of Bonifacio",
+[
+"Strait of Messina",
+"Strait of Otranto",
+"Strait of Sicily"
+]
+],
+[
+"Kinshasa and Brazzaville face each other across which river?",
+"Congo River",
+[
+"Ubangi River",
+"Kasai River",
+"Niger River"
+]
+],
+[
+"Lake Volta, one of the world's largest reservoirs by surface area, is in which country?",
+"Ghana",
+[
+"Nigeria",
+"Ivory Coast",
+"Togo"
+]
+],
+[
+"The Wakhan Corridor is a narrow strip of Afghanistan that touches which country at its eastern end?",
+"China",
+[
+"Uzbekistan",
+"Kazakhstan",
+"India"
+]
+],
+[
+"The exclave of Cabinda belongs to which country?",
+"Angola",
+[
+"Democratic Republic of the Congo",
+"Republic of the Congo",
+"Gabon"
+]
+],
+[
+"Russia's Kaliningrad Oblast borders Poland and which other country?",
+"Lithuania",
+[
+"Latvia",
+"Belarus",
+"Estonia"
+]
+],
+[
+"Which of these countries is crossed by the Tropic of Capricorn?",
+"Paraguay",
+[
+"Uruguay",
+"Bolivia",
+"Peru"
+]
+],
+[
+"What is the smallest country by area on mainland Africa?",
+"The Gambia",
+[
+"Eswatini",
+"Djibouti",
+"Rwanda"
+]
+],
+[
+"The Strait of Hormuz connects the Persian Gulf with which body of water?",
+"Gulf of Oman",
+[
+"Gulf of Aden",
+"Red Sea",
+"Arabian Gulf of Suez"
+]
+],
+[
+"What is the capital of Myanmar?",
+"Naypyidaw",
+[
+"Yangon",
+"Mandalay",
+"Bago"
+]
+],
+[
+"Which river forms much of the border between Zambia and Zimbabwe?",
+"Zambezi",
+[
+"Limpopo",
+"Okavango",
+"Kafue"
+]
+],
+[
+"Mount Elbrus, the highest peak in Europe by the usual Caucasus definition, lies in which mountain range?",
+"Caucasus",
+[
+"Urals",
+"Carpathians",
+"Alps"
+]
+],
+[
+"Which city is the official capital of Tanzania?",
+"Dodoma",
+[
+"Dar es Salaam",
+"Arusha",
+"Mwanza"
+]
+],
+[
+"Which sea is defined by ocean currents rather than by any land coastline?",
+"Sargasso Sea",
+[
+"Coral Sea",
+"Celebes Sea",
+"Timor Sea"
+]
+],
+[
+"Honiara is the capital of which country?",
+"Solomon Islands",
+[
+"Vanuatu",
+"Papua New Guinea",
+"Fiji"
+]
+]
+],
+"impossible": [
+[
+"The Milwaukee Deep, the deepest point of the Atlantic Ocean, lies in which trench?",
+"Puerto Rico Trench",
+[
+"South Sandwich Trench",
+"Romanche Trench",
+"Cayman Trough"
+]
+],
+[
+"Which strait separates Sakhalin from Hokkaido?",
+"La Pérouse Strait (Sōya Strait)",
+[
+"Tsugaru Strait",
+"Tsushima Strait",
+"Strait of Tartary"
+]
+],
+[
+"What is the largest tributary river flowing into Lake Baikal?",
+"Selenga",
+[
+"Angara",
+"Barguzin",
+"Upper Angara"
+]
+],
+[
+"Which mountain is the highest volcano in the world, on the Chile–Argentina border?",
+"Ojos del Salado",
+[
+"Llullaillaco",
+"Cotopaxi",
+"Nevado Tres Cruces"
+]
+],
+[
+"Which island is the largest of the Kuril Islands?",
+"Iturup",
+[
+"Kunashir",
+"Paramushir",
+"Shikotan"
+]
+],
+[
+"The 1494 Treaty of Tordesillas set its dividing meridian 370 leagues west of which island group?",
+"Cape Verde Islands",
+[
+"Azores",
+"Canary Islands",
+"Madeira"
+]
+],
+[
+"Which of these countries is doubly landlocked, meaning all its neighbors are also landlocked?",
+"Uzbekistan",
+[
+"Kazakhstan",
+"Mongolia",
+"Bolivia"
+]
+],
+[
+"What is the name of the highest peak of the Rwenzori Mountains, on Mount Stanley?",
+"Margherita Peak",
+[
+"Vittorio Emanuele Peak",
+"Alexandra Peak",
+"Luigi di Savoia Peak"
+]
+],
+[
+"In the Köppen climate classification, which code denotes a temperate oceanic climate?",
+"Cfb",
+[
+"Csb",
+"Cfa",
+"Dfb"
+]
+],
+[
+"What is the term for an elongated, streamlined hill of glacial till shaped beneath moving ice?",
+"Drumlin",
+[
+"Esker",
+"Kame",
+"Cirque"
+]
+],
+[
+"In what year did Gerardus Mercator publish his world map using the projection that bears his name?",
+"1569",
+[
+"1507",
+"1543",
+"1595"
+]
+],
+[
+"The Wallace Line, a biogeographic boundary, runs between which two Indonesian islands in the south?",
+"Bali and Lombok",
+[
+"Java and Bali",
+"Lombok and Sumbawa",
+"Sulawesi and Halmahera"
+]
+],
+[
+"Which lake is the lowest point on land in Africa, at about 155 m below sea level?",
+"Lake Assal",
+[
+"Qattara Depression",
+"Lake Karum",
+"Lake Turkana"
+]
+],
+[
+"What is the lowest point in South America, at about 105 m below sea level?",
+"Laguna del Carbón",
+[
+"Salar de Uyuni",
+"Lake Maracaibo",
+"Salar de Atacama"
+]
+],
+[
+"What is the highest mountain in the Pamirs, formerly called Communism Peak?",
+"Ismoil Somoni Peak",
+[
+"Ibn Sina Peak",
+"Muztagh Ata",
+"Jengish Chokusu"
+]
+],
+[
+"At Manaus, the dark Rio Negro meets which river to form the 'Meeting of Waters' on the Amazon?",
+"Solimões",
+[
+"Madeira",
+"Tapajós",
+"Japurá"
+]
+],
+[
+"What is the highest peak of the Atlas Mountains?",
+"Toubkal",
+[
+"Jbel M'Goun",
+"Mount Tahat",
+"Jbel Ayachi"
+]
+],
+[
+"Krakatoa lies in which strait?",
+"Sunda Strait",
+[
+"Strait of Malacca",
+"Lombok Strait",
+"Makassar Strait"
+]
+],
+[
+"The catastrophic 1815 eruption of Mount Tambora occurred on which island?",
+"Sumbawa",
+[
+"Lombok",
+"Flores",
+"Java"
+]
+],
+[
+"Which of these countries is crossed by the Equator?",
+"Uganda",
+[
+"Tanzania",
+"Rwanda",
+"Ethiopia"
+]
+],
+[
+"Which of these countries is crossed by the Prime (Greenwich) Meridian?",
+"Burkina Faso",
+[
+"Senegal",
+"Nigeria",
+"Mauritania"
+]
+],
+[
+"Which British lawyer chaired the 1947 boundary commissions that drew the India–Pakistan border in Punjab and Bengal?",
+"Cyril Radcliffe",
+[
+"Henry McMahon",
+"Mortimer Durand",
+"Louis Mountbatten"
+]
+],
+[
+"The McMahon Line, a boundary between Tibet and British India, was negotiated at which conference?",
+"Simla Convention (1913–14)",
+[
+"Anglo-Russian Convention",
+"Berlin Conference",
+"Treaty of Sugauli"
+]
+],
+[
+"What is the southernmost point of mainland South America?",
+"Cape Froward",
+[
+"Cape Horn",
+"Punta Arenas",
+"Cape Pilar"
+]
+],
+[
+"What is the northernmost point of mainland Europe?",
+"Kinnarodden (Cape Nordkinn)",
+[
+"North Cape (Nordkapp)",
+"Cape Fligely",
+"Cape Sørøya"
+]
+]
+]
+},
+"history": {
+"easy": [
+[
+"In which year did World War II end?",
+"1945",
+[
+"1918",
+"1939",
+"1950"
+]
+],
+[
+"Which wall, dividing a German city, fell in 1989?",
+"The Berlin Wall",
+[
+"The Great Wall",
+"Hadrian's Wall",
+"The Western Wall"
+]
+],
+[
+"Who was the first woman to fly solo across the Atlantic Ocean?",
+"Amelia Earhart",
+[
+"Bessie Coleman",
+"Harriet Quimby",
+"Jacqueline Cochran"
+]
+],
+[
+"Which explorer is credited with reaching the Americas in 1492 on a voyage funded by Spain?",
+"Christopher Columbus",
+[
+"Marco Polo",
+"Ferdinand Magellan",
+"Vasco da Gama"
+]
+],
+[
+"Which U.S. President delivered the Gettysburg Address?",
+"Abraham Lincoln",
+[
+"George Washington",
+"Thomas Jefferson",
+"Theodore Roosevelt"
+]
+],
+[
+"What was the name of the ship that carried the Pilgrims to America in 1620?",
+"The Mayflower",
+[
+"The Santa Maria",
+"The Endeavour",
+"The Beagle"
+]
+],
+[
+"Which ancient civilization built the Colosseum in Rome?",
+"The Romans",
+[
+"The Greeks",
+"The Egyptians",
+"The Persians"
+]
+],
+[
+"Which French leader was exiled to the island of Saint Helena after losing the Battle of Waterloo?",
+"Napoleon Bonaparte",
+[
+"Louis XIV",
+"Charles de Gaulle",
+"Robespierre"
+]
+],
+[
+"In what year did Christopher Columbus first sail to the Americas?",
+"1492",
+[
+"1066",
+"1607",
+"1776"
+]
+],
+[
+"Which document, adopted in 1776, declared the American colonies independent from Britain?",
+"The Declaration of Independence",
+[
+"The Constitution",
+"The Bill of Rights",
+"The Magna Carta"
+]
+],
+[
+"Which Egyptian boy king is famous for his tomb discovered in 1922?",
+"Tutankhamun",
+[
+"Ramses II",
+"Khufu",
+"Akhenaten"
+]
+],
+[
+"Which empire was ruled by Julius Caesar's successor Augustus as its first emperor?",
+"The Roman Empire",
+[
+"The Ottoman Empire",
+"The Byzantine Empire",
+"The Persian Empire"
+]
+],
+[
+"Which civil rights leader gave the 'I Have a Dream' speech in 1963?",
+"Martin Luther King Jr.",
+[
+"Malcolm X",
+"Frederick Douglass",
+"Rosa Parks"
+]
+],
+[
+"Which country gave the Statue of Liberty to the United States?",
+"France",
+[
+"England",
+"Spain",
+"Italy"
+]
+],
+[
+"What was the name of the war fought between the northern and southern U.S. states from 1861 to 1865?",
+"The American Civil War",
+[
+"The Revolutionary War",
+"The War of 1812",
+"The Spanish-American War"
+]
+],
+[
+"Which English king was forced to sign the Magna Carta in 1215?",
+"King John",
+[
+"King Henry VIII",
+"King Richard the Lionheart",
+"King Alfred"
+]
+],
+[
+"Which Chinese structure was built over many centuries to help protect against invasions?",
+"The Great Wall of China",
+[
+"The Forbidden City",
+"The Terracotta Army",
+"The Grand Canal"
+]
+],
+[
+"Which Soviet cosmonaut became the first human in space in 1961?",
+"Yuri Gagarin",
+[
+"Alexei Leonov",
+"Neil Armstrong",
+"Valentina Tereshkova"
+]
+],
+[
+"Which ancient city was buried by the eruption of Mount Vesuvius in AD 79?",
+"Pompeii",
+[
+"Athens",
+"Carthage",
+"Troy"
+]
+],
+[
+"Which British queen ruled for 63 years in the 19th and early 20th centuries, ending in 1901?",
+"Queen Victoria",
+[
+"Queen Elizabeth I",
+"Queen Anne",
+"Queen Mary"
+]
+],
+[
+"Which Italian city was the center of the Roman Empire?",
+"Rome",
+[
+"Venice",
+"Florence",
+"Naples"
+]
+],
+[
+"Which German dictator led the Nazi Party during World War II?",
+"Adolf Hitler",
+[
+"Otto von Bismarck",
+"Kaiser Wilhelm II",
+"Erwin Rommel"
+]
+],
+[
+"Which South African leader became president in 1994 after spending 27 years in prison?",
+"Nelson Mandela",
+[
+"Desmond Tutu",
+"Steve Biko",
+"Jacob Zuma"
+]
+],
+[
+"What was the name of the airplane flown by the Wright brothers in their first powered flight in 1903?",
+"The Wright Flyer",
+[
+"The Spirit of St. Louis",
+"The Enola Gay",
+"The Kitty Hawk Express"
+]
+],
+[
+"Which ancient Greek city-state was famous for its strong warrior culture?",
+"Sparta",
+[
+"Corinth",
+"Delphi",
+"Thebes"
+]
+]
+],
+"medium": [
+[
+"Which treaty, signed in 1919, formally ended World War I with Germany?",
+"Treaty of Versailles",
+[
+"Treaty of Paris",
+"Treaty of Utrecht",
+"Treaty of Vienna"
+]
+],
+[
+"In what year did the RMS Titanic sink?",
+"1912",
+[
+"1905",
+"1915",
+"1921"
+]
+],
+[
+"Who was the first Roman emperor?",
+"Augustus",
+[
+"Nero",
+"Julius Caesar",
+"Constantine"
+]
+],
+[
+"Which English king was forced to sign the Magna Carta in 1215?",
+"King John",
+[
+"Richard the Lionheart",
+"Henry VIII",
+"Edward I"
+]
+],
+[
+"Which Duke of Normandy won the Battle of Hastings in 1066?",
+"William the Conqueror",
+[
+"Harold Godwinson",
+"Harald Hardrada",
+"Richard the Lionheart"
+]
+],
+[
+"Which fortress-prison did Parisian crowds storm on July 14, 1789?",
+"The Bastille",
+[
+"The Louvre",
+"The Tuileries",
+"The Conciergerie"
+]
+],
+[
+"Who led the Soviet Union throughout most of World War II?",
+"Joseph Stalin",
+[
+"Vladimir Lenin",
+"Nikita Khrushchev",
+"Leon Trotsky"
+]
+],
+[
+"Who was the first person to walk on the Moon?",
+"Neil Armstrong",
+[
+"Buzz Aldrin",
+"Yuri Gagarin",
+"John Glenn"
+]
+],
+[
+"Which ancient civilization built the mountain citadel of Machu Picchu?",
+"The Inca",
+[
+"The Aztec",
+"The Maya",
+"The Olmec"
+]
+],
+[
+"Which U.S. president issued the Emancipation Proclamation in 1863?",
+"Abraham Lincoln",
+[
+"Ulysses S. Grant",
+"Andrew Johnson",
+"Thomas Jefferson"
+]
+],
+[
+"Which Portuguese explorer reached India by sea in 1498?",
+"Vasco da Gama",
+[
+"Ferdinand Magellan",
+"Bartolomeu Dias",
+"Prince Henry the Navigator"
+]
+],
+[
+"Who was the British Prime Minister when World War II began in September 1939?",
+"Neville Chamberlain",
+[
+"Winston Churchill",
+"Stanley Baldwin",
+"Clement Attlee"
+]
+],
+[
+"What was the capital of the Byzantine Empire?",
+"Constantinople",
+[
+"Athens",
+"Alexandria",
+"Antioch"
+]
+],
+[
+"In what year did the Cuban Missile Crisis take place?",
+"1962",
+[
+"1956",
+"1959",
+"1968"
+]
+],
+[
+"Most of the Great Wall of China that survives today was built under which dynasty?",
+"Ming",
+[
+"Tang",
+"Song",
+"Han"
+]
+],
+[
+"Who founded the Mongol Empire in 1206?",
+"Genghis Khan",
+[
+"Kublai Khan",
+"Attila the Hun",
+"Tamerlane"
+]
+],
+[
+"In which century did the Black Death devastate Europe?",
+"14th century",
+[
+"12th century",
+"16th century",
+"10th century"
+]
+],
+[
+"Which ship carried the Pilgrims from England to North America in 1620?",
+"Mayflower",
+[
+"Santa Maria",
+"Discovery",
+"Endeavour"
+]
+],
+[
+"Who became the first woman to fly solo across the Atlantic Ocean, in 1932?",
+"Amelia Earhart",
+[
+"Bessie Coleman",
+"Harriet Quimby",
+"Beryl Markham"
+]
+],
+[
+"Which country gave the Statue of Liberty to the United States?",
+"France",
+[
+"United Kingdom",
+"Spain",
+"Italy"
+]
+],
+[
+"In what year was the U.S. Declaration of Independence adopted?",
+"1776",
+[
+"1789",
+"1765",
+"1783"
+]
+],
+[
+"Which English civil conflict was fought between the houses of Lancaster and York?",
+"Wars of the Roses",
+[
+"Hundred Years' War",
+"English Civil War",
+"Glorious Revolution"
+]
+],
+[
+"Which Indian leader led the 1930 Salt March in protest of the British salt tax?",
+"Mahatma Gandhi",
+[
+"Jawaharlal Nehru",
+"Subhas Chandra Bose",
+"Muhammad Ali Jinnah"
+]
+],
+[
+"The Rosetta Stone helped scholars decipher which ancient writing system?",
+"Egyptian hieroglyphs",
+[
+"Cuneiform",
+"Linear B",
+"Mayan glyphs"
+]
+],
+[
+"Which dynasty ruled Russia until the 1917 revolution?",
+"Romanov",
+[
+"Habsburg",
+"Rurik",
+"Bourbon"
+]
+]
+],
+"hard": [
+[
+"Which 1648 agreements ended the Thirty Years' War in the Holy Roman Empire?",
+"Peace of Westphalia",
+[
+"Peace of Augsburg",
+"Treaty of Utrecht",
+"Congress of Vienna"
+]
+],
+[
+"Which battle did Harold Godwinson win in September 1066, just days before facing William of Normandy at Hastings?",
+"Stamford Bridge",
+[
+"Fulford Gate",
+"Maldon",
+"Edington"
+]
+],
+[
+"Which Byzantine emperor commissioned the construction of the Hagia Sophia in its present form?",
+"Justinian I",
+[
+"Constantine the Great",
+"Heraclius",
+"Basil II"
+]
+],
+[
+"Which Roman emperor established the Tetrarchy, dividing rule of the empire among four rulers?",
+"Diocletian",
+[
+"Constantine",
+"Septimius Severus",
+"Aurelian"
+]
+],
+[
+"Who commanded East India Company forces at the 1757 Battle of Plassey?",
+"Robert Clive",
+[
+"Warren Hastings",
+"Charles Cornwallis",
+"Arthur Wellesley"
+]
+],
+[
+"Which French king revoked the Edict of Nantes in 1685?",
+"Louis XIV",
+[
+"Louis XIII",
+"Henry IV",
+"Louis XV"
+]
+],
+[
+"At the Battle of Kadesh, Ramesses II of Egypt fought which empire?",
+"The Hittites",
+[
+"The Assyrians",
+"The Babylonians",
+"The Mitanni"
+]
+],
+[
+"Which 1494 treaty divided newly discovered lands outside Europe between Spain and Portugal?",
+"Treaty of Tordesillas",
+[
+"Treaty of Zaragoza",
+"Treaty of Cateau-Cambrésis",
+"Treaty of Lisbon"
+]
+],
+[
+"Who led the Taiping Rebellion in 19th-century China, claiming to be the younger brother of Jesus?",
+"Hong Xiuquan",
+[
+"Sun Yat-sen",
+"Zeng Guofan",
+"Yuan Shikai"
+]
+],
+[
+"In what year did the Meiji Restoration begin in Japan?",
+"1868",
+[
+"1853",
+"1889",
+"1877"
+]
+],
+[
+"In what year was the naval Battle of Lepanto fought between the Holy League and the Ottoman Empire?",
+"1571",
+[
+"1453",
+"1588",
+"1529"
+]
+],
+[
+"The 1917 Zimmermann Telegram proposed a German alliance with which country?",
+"Mexico",
+[
+"Brazil",
+"Spain",
+"Argentina"
+]
+],
+[
+"Which pope crowned Charlemagne as emperor on Christmas Day in the year 800?",
+"Leo III",
+[
+"Gregory I",
+"Stephen II",
+"Urban II"
+]
+],
+[
+"Who was the principal leader of the Haitian Revolution until his capture by the French in 1802?",
+"Toussaint Louverture",
+[
+"Jean-Jacques Dessalines",
+"Henri Christophe",
+"Alexandre Pétion"
+]
+],
+[
+"To which island was Napoleon first exiled in 1814?",
+"Elba",
+[
+"Saint Helena",
+"Corsica",
+"Sardinia"
+]
+],
+[
+"Which English king sealed Magna Carta at Runnymede in 1215?",
+"John",
+[
+"Henry II",
+"Richard I",
+"Henry III"
+]
+],
+[
+"Which conquistador led the Spanish conquest of the Inca Empire?",
+"Francisco Pizarro",
+[
+"Hernán Cortés",
+"Pedro de Alvarado",
+"Diego de Almagro"
+]
+],
+[
+"At which 1485 battle was Richard III of England killed?",
+"Bosworth Field",
+[
+"Tewkesbury",
+"Towton",
+"Barnet"
+]
+],
+[
+"Which Chinese admiral commanded the Ming dynasty's early 15th-century treasure voyages?",
+"Zheng He",
+[
+"Koxinga",
+"Qi Jiguang",
+"Yue Fei"
+]
+],
+[
+"Which treaty, mediated by Theodore Roosevelt, ended the Russo-Japanese War in 1905?",
+"Treaty of Portsmouth",
+[
+"Treaty of Versailles",
+"Treaty of Shimonoseki",
+"Treaty of Brest-Litovsk"
+]
+],
+[
+"Which Soviet leader introduced the New Economic Policy in 1921?",
+"Vladimir Lenin",
+[
+"Joseph Stalin",
+"Leon Trotsky",
+"Nikolai Bukharin"
+]
+],
+[
+"In what year did the Suez Crisis take place?",
+"1956",
+[
+"1948",
+"1962",
+"1967"
+]
+],
+[
+"Which 202 BC battle ended the Second Punic War with Hannibal's defeat?",
+"Zama",
+[
+"Cannae",
+"Trebia",
+"Metaurus"
+]
+],
+[
+"Which Ottoman sultan conquered Constantinople in 1453?",
+"Mehmed II",
+[
+"Suleiman the Magnificent",
+"Murad II",
+"Selim I"
+]
+],
+[
+"Which 1645 battle saw the Parliamentarian New Model Army decisively defeat Charles I's Royalist forces?",
+"Naseby",
+[
+"Marston Moor",
+"Edgehill",
+"Worcester"
+]
+]
+],
+"extreme": [
+[
+"In which year did the Seljuk Turks defeat Byzantine Emperor Romanus IV Diogenes at the Battle of Manzikert?",
+"1071",
+[
+"1054",
+"1096",
+"1204"
+]
+],
+[
+"In which year was the Treaty of Tordesillas, dividing newly discovered lands between Spain and Portugal, signed?",
+"1494",
+[
+"1492",
+"1498",
+"1506"
+]
+],
+[
+"Who was the last Byzantine emperor, killed during the fall of Constantinople in 1453?",
+"Constantine XI Palaiologos",
+[
+"John VIII Palaiologos",
+"Manuel II Palaiologos",
+"Andronikos III Palaiologos"
+]
+],
+[
+"In which year was the naval Battle of Lepanto fought between the Holy League and the Ottoman Empire?",
+"1571",
+[
+"1453",
+"1588",
+"1529"
+]
+],
+[
+"Which Mongol ruler led the 1258 siege and sack of Baghdad?",
+"Hulagu Khan",
+[
+"Kublai Khan",
+"Batu Khan",
+"Ögedei Khan"
+]
+],
+[
+"Which principle, established by the 1555 Peace of Augsburg, let a ruler determine the religion of his territory?",
+"Cuius regio, eius religio",
+[
+"Ecclesia semper reformanda",
+"Pax et iustitia",
+"Sola scriptura"
+]
+],
+[
+"Which Nawab of Bengal was defeated at the Battle of Plassey in 1757?",
+"Siraj ud-Daulah",
+[
+"Mir Jafar",
+"Tipu Sultan",
+"Haider Ali"
+]
+],
+[
+"Which 1713 treaty largely ended the War of the Spanish Succession between Britain, France, and Spain?",
+"Treaty of Utrecht",
+[
+"Treaty of Ryswick",
+"Treaty of Aix-la-Chapelle",
+"Treaty of Nijmegen"
+]
+],
+[
+"Which Roman emperor was killed at the Battle of Adrianople in 378 AD?",
+"Valens",
+[
+"Valentinian I",
+"Gratian",
+"Julian"
+]
+],
+[
+"Which Visigothic leader captured and sacked Rome in 410 AD?",
+"Alaric I",
+[
+"Attila",
+"Odoacer",
+"Genseric"
+]
+],
+[
+"The Edict of Milan (313 AD) is traditionally attributed to Constantine and which co-emperor?",
+"Licinius",
+[
+"Maxentius",
+"Galerius",
+"Diocletian"
+]
+],
+[
+"Which Hittite king faced Ramesses II at the Battle of Kadesh around 1274 BC?",
+"Muwatalli II",
+[
+"Suppiluliuma I",
+"Hattusili III",
+"Mursili II"
+]
+],
+[
+"Which Spartan commander destroyed the Athenian fleet at Aegospotami in 405 BC?",
+"Lysander",
+[
+"Brasidas",
+"Gylippus",
+"Agesilaus"
+]
+],
+[
+"Which Roman general defeated Hannibal at the Battle of Zama in 202 BC?",
+"Scipio Africanus",
+[
+"Fabius Maximus",
+"Marcus Claudius Marcellus",
+"Gaius Flaminius"
+]
+],
+[
+"Who led the Taiping Rebellion in 19th-century China, claiming to be the younger brother of Jesus?",
+"Hong Xiuquan",
+[
+"Zeng Guofan",
+"Sun Yat-sen",
+"Li Hongzhang"
+]
+],
+[
+"In which year did the Meiji Restoration return political power to the Japanese emperor?",
+"1868",
+[
+"1853",
+"1877",
+"1889"
+]
+],
+[
+"Which Japanese admiral commanded the fleet that destroyed the Russian fleet at Tsushima in 1905?",
+"Tōgō Heihachirō",
+[
+"Yamamoto Isoroku",
+"Nogi Maresuke",
+"Yamagata Aritomo"
+]
+],
+[
+"Which territory was ceded to Britain by the 1842 Treaty of Nanking?",
+"Hong Kong Island",
+[
+"Macau",
+"Weihaiwei",
+"Kowloon Walled City"
+]
+],
+[
+"Which Haitian revolutionary leader died in 1803 in French captivity at Fort de Joux?",
+"Toussaint Louverture",
+[
+"Jean-Jacques Dessalines",
+"Henri Christophe",
+"Alexandre Pétion"
+]
+],
+[
+"Which Frankish leader defeated an Umayyad army near Tours (Poitiers) in 732?",
+"Charles Martel",
+[
+"Pepin the Short",
+"Clovis I",
+"Charlemagne"
+]
+],
+[
+"In which year was the First Council of Nicaea held?",
+"325",
+[
+"313",
+"381",
+"451"
+]
+],
+[
+"Who was crowned Holy Roman Emperor by Pope John XII in 962?",
+"Otto I",
+[
+"Charlemagne",
+"Henry the Fowler",
+"Conrad II"
+]
+],
+[
+"The 1917 Zimmermann Telegram proposed that Germany help Mexico regain which lands?",
+"Texas, New Mexico, and Arizona",
+[
+"California and Nevada",
+"Florida and Louisiana",
+"Colorado and Utah"
+]
+],
+[
+"Which Lord Mayor of London struck down Wat Tyler at Smithfield in 1381?",
+"William Walworth",
+[
+"Richard Whittington",
+"John Ball",
+"Simon Sudbury"
+]
+],
+[
+"Which French revolutionary leader was overthrown on 9 Thermidor, Year II (July 1794)?",
+"Maximilien Robespierre",
+[
+"Georges Danton",
+"Jean-Paul Marat",
+"Jacques Hébert"
+]
+]
+],
+"impossible": [
+[
+"Which 1689 agreement was the first treaty between Russia and Qing China, fixing much of their border along the Argun and Gorbitsa rivers?",
+"Treaty of Nerchinsk",
+[
+"Treaty of Kyakhta",
+"Treaty of Aigun",
+"Treaty of Tientsin"
+]
+],
+[
+"Which Byzantine emperor was captured by Alp Arslan's Seljuk forces at the Battle of Manzikert in 1071?",
+"Romanos IV Diogenes",
+[
+"Alexios I Komnenos",
+"Nikephoros III Botaneiates",
+"Michael VII Doukas"
+]
+],
+[
+"In which year was the Council of Chalcedon, which defined the doctrine of Christ's two natures, held?",
+"451",
+[
+"431",
+"325",
+"381"
+]
+],
+[
+"Which Hittite king led his army against Ramesses II at the Battle of Kadesh?",
+"Muwatalli II",
+[
+"Hattusili III",
+"Suppiluliuma I",
+"Mursili II"
+]
+],
+[
+"In which year was the Charter Oath, a founding statement of Meiji-era policy, promulgated in Japan?",
+"1868",
+[
+"1853",
+"1871",
+"1889"
+]
+],
+[
+"Which Zulu king's army was defeated by Voortrekkers at the Battle of Blood River in 1838?",
+"Dingane",
+[
+"Shaka",
+"Cetshwayo",
+"Mpande"
+]
+],
+[
+"In which year was the Peace of Augsburg, which established the principle cuius regio, eius religio, concluded?",
+"1555",
+[
+"1530",
+"1618",
+"1648"
+]
+],
+[
+"Who commanded the fleet of the Holy League at the Battle of Lepanto in 1571?",
+"Don John of Austria",
+[
+"Andrea Doria",
+"Álvaro de Bazán",
+"Alessandro Farnese"
+]
+],
+[
+"Which Danish Viking leader was defeated by Alfred the Great at the Battle of Edington in 878 and then accepted baptism?",
+"Guthrum",
+[
+"Ivar the Boneless",
+"Halfdan Ragnarsson",
+"Sweyn Forkbeard"
+]
+],
+[
+"Which Macedonian king was defeated by Rome at the Battle of Pydna in 168 BC?",
+"Perseus",
+[
+"Philip V",
+"Demetrius II",
+"Antigonus III Doson"
+]
+],
+[
+"Which Roman consul survived the Battle of Cannae in 216 BC and escaped from the field, while his colleague was killed?",
+"Gaius Terentius Varro",
+[
+"Lucius Aemilius Paullus",
+"Quintus Fabius Maximus",
+"Marcus Claudius Marcellus"
+]
+],
+[
+"In which year did the Nika riots nearly topple Emperor Justinian I in Constantinople?",
+"532",
+[
+"476",
+"527",
+"565"
+]
+],
+[
+"Which Mamluk sultan led the Egyptian army that defeated the Mongols at Ain Jalut in 1260?",
+"Qutuz",
+[
+"Al-Ashraf Khalil",
+"Qalawun",
+"Al-Salih Ayyub"
+]
+],
+[
+"Which Safavid shah was defeated by the Ottomans under Selim I at the Battle of Chaldiran in 1514?",
+"Ismail I",
+[
+"Tahmasp I",
+"Abbas I",
+"Sultan Husayn"
+]
+],
+[
+"Which Delhi Sultanate ruler was killed at the First Battle of Panipat in 1526?",
+"Ibrahim Lodi",
+[
+"Bahlul Lodi",
+"Sikandar Lodi",
+"Muhammad bin Tughluq"
+]
+],
+[
+"Which Qing emperor reigned when the First Opium War began in 1839?",
+"Daoguang",
+[
+"Jiaqing",
+"Xianfeng",
+"Qianlong"
+]
+],
+[
+"Which Holy Roman Emperor issued the Golden Bull of 1356, which fixed the number of imperial electors at seven?",
+"Charles IV",
+[
+"Sigismund",
+"Louis IV of Bavaria",
+"Wenceslaus"
+]
+],
+[
+"Which pope concluded the Concordat of Worms in 1122 with Emperor Henry V?",
+"Callixtus II",
+[
+"Gregory VII",
+"Urban II",
+"Paschal II"
+]
+],
+[
+"Which Takeda leader was defeated by Oda Nobunaga and Tokugawa Ieyasu at the Battle of Nagashino in 1575?",
+"Takeda Katsuyori",
+[
+"Takeda Shingen",
+"Takeda Nobutora",
+"Takeda Nobukado"
+]
+],
+[
+"In which year did the Treaty of Nystad end the Great Northern War between Russia and Sweden?",
+"1721",
+[
+"1709",
+"1713",
+"1739"
+]
+],
+[
+"Which Spartan king was killed at the Battle of Leuctra in 371 BC?",
+"Cleombrotus I",
+[
+"Agesilaus II",
+"Agis II",
+"Pausanias"
+]
+],
+[
+"In which year was the Peace of Nicias, which paused the Peloponnesian War, agreed?",
+"421 BC",
+[
+"431 BC",
+"415 BC",
+"404 BC"
+]
+],
+[
+"Which commander led Octavian's fleet to victory at the Battle of Actium in 31 BC?",
+"Marcus Vipsanius Agrippa",
+[
+"Gaius Maecenas",
+"Statilius Taurus",
+"Marcus Lepidus"
+]
+],
+[
+"Which Eastern Roman emperor was killed at the Battle of Adrianople in 378?",
+"Valens",
+[
+"Valentinian I",
+"Gratian",
+"Julian"
+]
+],
+[
+"Which Hungarian king was killed at the Battle of Mohács in 1526?",
+"Louis II",
+[
+"Vladislaus II",
+"Matthias Corvinus",
+"John Zápolya"
+]
+]
+]
+},
+"animals": {
+"easy": [
+[
+"What is a baby cat called?",
+"Kitten",
+[
+"Cub",
+"Pup",
+"Calf"
+]
+],
+[
+"What is a baby cow called?",
+"Calf",
+[
+"Foal",
+"Lamb",
+"Kid"
+]
+],
+[
+"What is a baby horse called?",
+"Foal",
+[
+"Calf",
+"Piglet",
+"Cub"
+]
+],
+[
+"What is a baby frog called?",
+"Tadpole",
+[
+"Larva",
+"Fry",
+"Hatchling"
+]
+],
+[
+"How many legs does a spider have?",
+"Eight",
+[
+"Six",
+"Ten",
+"Twelve"
+]
+],
+[
+"How many legs does an insect have?",
+"Six",
+[
+"Four",
+"Eight",
+"Ten"
+]
+],
+[
+"Which animal is the tallest in the world?",
+"Giraffe",
+[
+"Elephant",
+"Ostrich",
+"Camel"
+]
+],
+[
+"Which is the fastest land animal?",
+"Cheetah",
+[
+"Lion",
+"Horse",
+"Leopard"
+]
+],
+[
+"What type of animal is a dolphin?",
+"Mammal",
+[
+"Fish",
+"Reptile",
+"Amphibian"
+]
+],
+[
+"What do caterpillars turn into?",
+"Butterflies or moths",
+[
+"Beetles",
+"Dragonflies",
+"Bees"
+]
+],
+[
+"Which animal is known for its black-and-white stripes?",
+"Zebra",
+[
+"Tiger",
+"Okapi",
+"Badger"
+]
+],
+[
+"What do bees make?",
+"Honey",
+[
+"Silk",
+"Wax paper",
+"Nectar"
+]
+],
+[
+"Which bird is famous for being unable to fly and living in Antarctica?",
+"Penguin",
+[
+"Ostrich",
+"Kiwi",
+"Albatross"
+]
+],
+[
+"What is a group of lions called?",
+"Pride",
+[
+"Pack",
+"Herd",
+"Flock"
+]
+],
+[
+"Which animal has a long trunk?",
+"Elephant",
+[
+"Rhinoceros",
+"Hippopotamus",
+"Giraffe"
+]
+],
+[
+"Which sea creature has eight arms?",
+"Octopus",
+[
+"Starfish",
+"Jellyfish",
+"Crab"
+]
+],
+[
+"Which animal carries its home on its back?",
+"Snail",
+[
+"Beetle",
+"Hedgehog",
+"Mole"
+]
+],
+[
+"What animal is known for hopping and carrying babies in a pouch?",
+"Kangaroo",
+[
+"Koala",
+"Wombat",
+"Rabbit"
+]
+],
+[
+"Which animal is the largest living species of cat?",
+"Tiger",
+[
+"Lion",
+"Jaguar",
+"Leopard"
+]
+],
+[
+"What color are polar bears' coats typically seen as?",
+"White",
+[
+"Brown",
+"Gray",
+"Black"
+]
+],
+[
+"What do cows drink to produce milk?",
+"Water",
+[
+"Juice",
+"Milk",
+"Oil"
+]
+],
+[
+"Which animal is known for its shell and slow movement, often living very long?",
+"Tortoise",
+[
+"Lizard",
+"Crab",
+"Armadillo"
+]
+],
+[
+"What is a baby sheep called?",
+"Lamb",
+[
+"Kid",
+"Calf",
+"Piglet"
+]
+],
+[
+"Which bird is a symbol of peace?",
+"Dove",
+[
+"Eagle",
+"Owl",
+"Sparrow"
+]
+],
+[
+"Which animal produces ink to escape predators?",
+"Squid",
+[
+"Eel",
+"Seahorse",
+"Lobster"
+]
+]
+],
+"medium": [
+[
+"What is the largest living species of bird?",
+"Ostrich",
+[
+"Emu",
+"Albatross",
+"Condor"
+]
+],
+[
+"What do giant pandas mainly eat?",
+"Bamboo",
+[
+"Eucalyptus leaves",
+"Sugarcane",
+"Fish"
+]
+],
+[
+"What is a baby kangaroo called?",
+"Joey",
+[
+"Cub",
+"Pup",
+"Kit"
+]
+],
+[
+"What is the largest animal on Earth?",
+"Blue whale",
+[
+"African elephant",
+"Whale shark",
+"Sperm whale"
+]
+],
+[
+"How many legs does a spider have?",
+"Eight",
+[
+"Six",
+"Ten",
+"Twelve"
+]
+],
+[
+"Which animal is famous for building dams across streams?",
+"Beaver",
+[
+"Otter",
+"Muskrat",
+"Badger"
+]
+],
+[
+"Which flightless birds are native to Antarctica?",
+"Penguins",
+[
+"Ostriches",
+"Kiwis",
+"Emus"
+]
+],
+[
+"What is the tallest land animal?",
+"Giraffe",
+[
+"African elephant",
+"Moose",
+"Camel"
+]
+],
+[
+"What is a group of crows traditionally called?",
+"A murder",
+[
+"A parliament",
+"A flock of doom",
+"A colony"
+]
+],
+[
+"Which is the largest living species of big cat?",
+"Tiger",
+[
+"Lion",
+"Jaguar",
+"Leopard"
+]
+],
+[
+"What do koalas mainly eat?",
+"Eucalyptus leaves",
+[
+"Bamboo shoots",
+"Grass",
+"Acacia fruit"
+]
+],
+[
+"Which insect is kept by beekeepers to produce honey?",
+"Honey bee",
+[
+"Wasp",
+"Hornet",
+"Bumblebee"
+]
+],
+[
+"What is the process called by which a caterpillar changes into a butterfly?",
+"Metamorphosis",
+[
+"Photosynthesis",
+"Hibernation",
+"Migration"
+]
+],
+[
+"What do a camel's humps primarily store?",
+"Fat",
+[
+"Water",
+"Air",
+"Milk"
+]
+],
+[
+"What color is a polar bear's skin?",
+"Black",
+[
+"White",
+"Pink",
+"Gray"
+]
+],
+[
+"What is the largest living land animal?",
+"African elephant",
+[
+"White rhinoceros",
+"Hippopotamus",
+"Asian elephant"
+]
+],
+[
+"How many legs does an adult insect have?",
+"Six",
+[
+"Four",
+"Eight",
+"Ten"
+]
+],
+[
+"Which creature produces the silk traditionally used to make fabric?",
+"Silkworm",
+[
+"Orb-weaver spider",
+"Honeybee",
+"Ladybug"
+]
+],
+[
+"What is the name of the sound-based navigation method dolphins use to locate objects?",
+"Echolocation",
+[
+"Sonar mapping",
+"Telepathy",
+"Magnetoreception"
+]
+],
+[
+"In which animal does the male carry the fertilized eggs in a pouch until they hatch?",
+"Seahorse",
+[
+"Clownfish",
+"Pufferfish",
+"Stingray"
+]
+],
+[
+"What is the longest venomous snake species in the world?",
+"King cobra",
+[
+"Black mamba",
+"Inland taipan",
+"Rattlesnake"
+]
+],
+[
+"What is a group of whales called?",
+"A pod",
+[
+"A herd",
+"A swarm",
+"A school of whales"
+]
+],
+[
+"What is a young frog called before it develops legs and becomes an adult?",
+"Tadpole",
+[
+"Larva pup",
+"Fry",
+"Nymph"
+]
+],
+[
+"What is a group of wolves called?",
+"A pack",
+[
+"A pride",
+"A troop",
+"A herd"
+]
+],
+[
+"What do anteaters mainly eat?",
+"Ants and termites",
+[
+"Beetles and worms",
+"Fruit and nuts",
+"Small fish"
+]
+]
+],
+"hard": [
+[
+"What is a group of flamingos called?",
+"A flamboyance",
+[
+"A plume",
+"A blush",
+"A stalk"
+]
+],
+[
+"What is a group of ferrets traditionally called?",
+"A business",
+[
+"A troop",
+"A tumble",
+"A gang"
+]
+],
+[
+"In which country is the axolotl native?",
+"Mexico",
+[
+"Peru",
+"Brazil",
+"Costa Rica"
+]
+],
+[
+"How many hearts does an octopus have?",
+"Three",
+[
+"One",
+"Two",
+"Five"
+]
+],
+[
+"Which bird is considered the fastest animal in the world, reaching its top speed in a hunting dive?",
+"Peregrine falcon",
+[
+"Golden eagle",
+"Gyrfalcon",
+"Osprey"
+]
+],
+[
+"Which marsupial has fingerprints so similar to humans' that they could be confused at a crime scene?",
+"Koala",
+[
+"Tasmanian devil",
+"Wombat",
+"Quokka"
+]
+],
+[
+"What is the closest living relative of the okapi?",
+"Giraffe",
+[
+"Zebra",
+"Tapir",
+"Bongo antelope"
+]
+],
+[
+"Which group of mammals is covered in protective keratin scales?",
+"Pangolins",
+[
+"Armadillos",
+"Anteaters",
+"Porcupines"
+]
+],
+[
+"The long spiral tusk of a narwhal is actually an elongated version of what?",
+"A tooth",
+[
+"A horn",
+"A bone spur",
+"A claw"
+]
+],
+[
+"The Komodo dragon is native to which country?",
+"Indonesia",
+[
+"Philippines",
+"Papua New Guinea",
+"Madagascar"
+]
+],
+[
+"What is the largest living rodent?",
+"Capybara",
+[
+"Beaver",
+"Patagonian mara",
+"Coypu"
+]
+],
+[
+"What is a baby hedgehog called?",
+"Hoglet",
+[
+"Pup",
+"Kit",
+"Piglet"
+]
+],
+[
+"Which living bird lays the largest egg?",
+"Ostrich",
+[
+"Emu",
+"Cassowary",
+"Albatross"
+]
+],
+[
+"Which flightless, nocturnal New Zealand bird is the heaviest parrot in the world?",
+"Kakapo",
+[
+"Kea",
+"Takahe",
+"Weka"
+]
+],
+[
+"Monarch butterflies from eastern North America famously spend the winter in the forests of which country?",
+"Mexico",
+[
+"Cuba",
+"Costa Rica",
+"Brazil"
+]
+],
+[
+"Horseshoe crabs are more closely related to which group of animals?",
+"Arachnids",
+[
+"Crustaceans",
+"Mollusks",
+"Insects"
+]
+],
+[
+"The aye-aye, a lemur with a long thin middle finger, is native to which island?",
+"Madagascar",
+[
+"Borneo",
+"Sri Lanka",
+"New Guinea"
+]
+],
+[
+"What is the largest member of the dolphin family?",
+"Orca",
+[
+"Risso's dolphin",
+"Bottlenose dolphin",
+"Pilot whale's cousin, the false killer whale"
+]
+],
+[
+"How many neck vertebrae does a giraffe have?",
+"Seven",
+[
+"Fourteen",
+"Nine",
+"Twelve"
+]
+],
+[
+"On a male platypus, where is the venomous spur located?",
+"On the hind legs",
+[
+"On the bill",
+"On the tail",
+"On the front feet"
+]
+],
+[
+"Which microscopic animal is nicknamed the 'water bear'?",
+"Tardigrade",
+[
+"Rotifer",
+"Copepod",
+"Nematode"
+]
+],
+[
+"The bee hummingbird, the smallest bird in the world, is native to which country?",
+"Cuba",
+[
+"Mexico",
+"Costa Rica",
+"Jamaica"
+]
+],
+[
+"The extinct dodo was native to which island?",
+"Mauritius",
+[
+"Madagascar",
+"New Zealand",
+"Sri Lanka"
+]
+],
+[
+"In what year did the last known thylacine die in captivity at Hobart Zoo?",
+"1936",
+[
+"1912",
+"1958",
+"1974"
+]
+],
+[
+"What is a baby llama or alpaca called?",
+"Cria",
+[
+"Joey",
+"Calf",
+"Kit"
+]
+]
+],
+"extreme": [
+[
+"Which digit does the aye-aye use to tap on wood and extract grubs from tunnels?",
+"Middle finger",
+[
+"Index finger",
+"Thumb",
+"Ring finger"
+]
+],
+[
+"On a male platypus, where is the venom-delivering spur located?",
+"On the hind legs",
+[
+"On the front legs",
+"At the base of the tail",
+"Beside the bill"
+]
+],
+[
+"The wild axolotl is native to the lake system around which place?",
+"Xochimilco",
+[
+"Lake Chapala",
+"Lake Pátzcuaro",
+"Lake Nicaragua"
+]
+],
+[
+"Which copper-containing protein gives octopus blood its blue color?",
+"Hemocyanin",
+[
+"Hemoglobin",
+"Chlorocruorin",
+"Myoglobin"
+]
+],
+[
+"The tusk of a male narwhal is an elongated version of which tooth?",
+"Left upper canine",
+[
+"Right lower canine",
+"Left lower molar",
+"Fused pair of incisors"
+]
+],
+[
+"Which species is the world's heaviest parrot, a flightless nocturnal bird from New Zealand?",
+"Kakapo",
+[
+"Kea",
+"Kaka",
+"Hyacinth macaw"
+]
+],
+[
+"Sirenians (manatees and dugongs) share a common ancestry with which group of land mammals?",
+"Elephants",
+[
+"Hippopotamuses",
+"Walruses",
+"Rhinoceroses"
+]
+],
+[
+"Platypuses and echidnas belong to which order of egg-laying mammals?",
+"Monotremata",
+[
+"Marsupialia",
+"Afrosoricida",
+"Pholidota"
+]
+],
+[
+"A bombardier beetle's boiling defensive spray results from mixing hydroquinones with which compound?",
+"Hydrogen peroxide",
+[
+"Hydrochloric acid",
+"Formic acid",
+"Ammonia"
+]
+],
+[
+"The snapping claw of a pistol shrimp produces a shockwave through which phenomenon?",
+"Collapse of a cavitation bubble",
+[
+"Rapid release of electric charge",
+"Ultrasonic vibration of the shell",
+"Expulsion of compressed gas"
+]
+],
+[
+"The electric eel is biologically a member of which group of fishes?",
+"Knifefishes",
+[
+"True eels (Anguilliformes)",
+"Moray eels",
+"Lampreys"
+]
+],
+[
+"Which jawless fish is famous for producing huge amounts of slime and tying itself in knots?",
+"Hagfish",
+[
+"Lamprey",
+"Lungfish",
+"Sturgeon"
+]
+],
+[
+"Which scientist shared the 1973 Nobel Prize partly for decoding the honeybee waggle dance?",
+"Karl von Frisch",
+[
+"Konrad Lorenz",
+"Niko Tinbergen",
+"E. O. Wilson"
+]
+],
+[
+"Konrad Lorenz's famous imprinting studies were conducted mainly on which bird?",
+"Greylag goose",
+[
+"Mallard duck",
+"Zebra finch",
+"Domestic chicken"
+]
+],
+[
+"Which year is the formal starting point for zoological nomenclature, based on the 10th edition of Linnaeus's Systema Naturae?",
+"1758",
+[
+"1735",
+"1801",
+"1859"
+]
+],
+[
+"In which year was a living coelacanth first identified by science off the coast of South Africa?",
+"1938",
+[
+"1912",
+"1952",
+"1961"
+]
+],
+[
+"In which year did the last known captive thylacine die at Hobart's Beaumaris Zoo?",
+"1936",
+[
+"1914",
+"1952",
+"1969"
+]
+],
+[
+"Pangolins belong to which mammalian order?",
+"Pholidota",
+[
+"Xenarthra",
+"Tubulidentata",
+"Afrosoricida"
+]
+],
+[
+"Tasmanian devil populations have been devastated by which type of disease?",
+"A transmissible cancer",
+[
+"A fungal skin infection",
+"A prion disease",
+"A mosquito-borne virus"
+]
+],
+[
+"Which South American bird is known for foregut fermentation of leaves and for chicks with claws on their wings?",
+"Hoatzin",
+[
+"Oilbird",
+"Seriema",
+"Screamer"
+]
+],
+[
+"Eastern monarch butterflies overwinter in central Mexico mainly in forests of which tree?",
+"Oyamel fir",
+[
+"Ponderosa pine",
+"Mexican cypress",
+"Live oak"
+]
+],
+[
+"Horseshoe crabs are more closely related to which group?",
+"Arachnids",
+[
+"Crustaceans",
+"Insects",
+"Trilobite-descended millipedes"
+]
+],
+[
+"Which primate genus is notable for having a venomous bite?",
+"Slow lorises (Nycticebus)",
+[
+"Tarsiers",
+"Bushbabies (Galago)",
+"Marmosets"
+]
+],
+[
+"What is the bulbous growth on the snout of an adult male gharial called?",
+"Ghara",
+[
+"Casque",
+"Rostrum",
+"Wattle"
+]
+],
+[
+"Which chamber of a ruminant's stomach is considered the 'true stomach'?",
+"Abomasum",
+[
+"Rumen",
+"Reticulum",
+"Omasum"
+]
+]
+],
+"impossible": [
+[
+"The first living coelacanth specimen, found in December 1938, was trawled off the mouth of which South African river, which gave the species its name Latimeria chalumnae?",
+"Chalumna River",
+[
+"Kei River",
+"Mzimvubu River",
+"Great Fish River"
+]
+],
+[
+"On what date did the last known captive thylacine, 'Benjamin', die at Hobart's Beaumaris Zoo?",
+"7 September 1936",
+[
+"12 December 1934",
+"3 March 1938",
+"21 August 1939"
+]
+],
+[
+"George Shaw's original 1799 genus name Platypus for the platypus was invalid because a beetle genus already used it. What is the platypus's accepted genus name?",
+"Ornithorhynchus",
+[
+"Tachyglossus",
+"Zaglossus",
+"Anatinus"
+]
+],
+[
+"The aye-aye's genus, Daubentonia, honors which French naturalist?",
+"Louis-Jean-Marie Daubenton",
+[
+"Georges Cuvier",
+"Étienne Geoffroy Saint-Hilaire",
+"Jean-Baptiste Lamarck"
+]
+],
+[
+"Who coined the name 'Tardigrada' ('slow steppers') for the water bears in 1776?",
+"Lazzaro Spallanzani",
+[
+"Johann August Ephraim Goeze",
+"Antonie van Leeuwenhoek",
+"Carl Linnaeus"
+]
+],
+[
+"Which of the four chambers of a cow's stomach is considered the 'true stomach', secreting acid and digestive enzymes?",
+"Abomasum",
+[
+"Omasum",
+"Reticulum",
+"Rumen"
+]
+],
+[
+"How many teeth does the Virginia opossum (Didelphis virginiana) have, the most of any North American land mammal?",
+"50",
+[
+"44",
+"38",
+"56"
+]
+],
+[
+"What is the diploid chromosome number of Przewalski's horse (Equus ferus przewalskii)?",
+"66",
+[
+"64",
+"62",
+"68"
+]
+],
+[
+"To which mammal family does the naked mole-rat (Heterocephalus glaber) belong?",
+"Bathyergidae",
+[
+"Octodontidae",
+"Muridae",
+"Echimyidae"
+]
+],
+[
+"Bombykol, the first pheromone to be chemically characterized (Butenandt and colleagues, 1959), was isolated from which insect?",
+"Silk moth (Bombyx mori)",
+[
+"Honeybee (Apis mellifera)",
+"Gypsy moth (Lymantria dispar)",
+"Fruit fly (Drosophila melanogaster)"
+]
+],
+[
+"Which naturalist, working in Brazil, proposed in 1878 the form of mimicry in which several harmful species evolve to resemble one another?",
+"Fritz Müller",
+[
+"Henry Walter Bates",
+"Alfred Russel Wallace",
+"Edward Bagnall Poulton"
+]
+],
+[
+"How many neurons does the adult hermaphrodite Caenorhabditis elegans have?",
+"302",
+[
+"118",
+"1,031",
+"959"
+]
+],
+[
+"Dolly the sheep was cloned from a mammary gland cell taken from which breed of ewe?",
+"Finn-Dorset",
+[
+"Scottish Blackface",
+"Merino",
+"Suffolk"
+]
+],
+[
+"The last confirmed pair of great auks was killed in June 1844 on which island?",
+"Eldey, Iceland",
+[
+"Funk Island, Newfoundland",
+"St Kilda, Scotland",
+"Surtsey, Iceland"
+]
+],
+[
+"Georg Steller discovered Steller's sea cow in 1741 on which island?",
+"Bering Island",
+[
+"Kodiak Island",
+"Attu Island",
+"Sakhalin"
+]
+],
+[
+"Lonesome George, who died in June 2012, was the last known individual of which tortoise species?",
+"Chelonoidis abingdonii",
+[
+"Chelonoidis hoodensis",
+"Chelonoidis porteri",
+"Chelonoidis vicina"
+]
+],
+[
+"Which zoologist named the okapi's genus, Okapia, in 1901?",
+"E. Ray Lankester",
+[
+"Philip Lutley Sclater",
+"Harry Johnston",
+"Oldfield Thomas"
+]
+],
+[
+"The tuatara (Sphenodon punctatus) is the only surviving member of which reptile order?",
+"Rhynchocephalia",
+[
+"Squamata",
+"Crocodilia",
+"Testudines"
+]
+],
+[
+"Pangolins constitute which mammalian order?",
+"Pholidota",
+[
+"Xenarthra",
+"Tubulidentata",
+"Eulipotyphla"
+]
+],
+[
+"The aardvark is the only living member of which mammalian order?",
+"Tubulidentata",
+[
+"Hyracoidea",
+"Pholidota",
+"Proboscidea"
+]
+],
+[
+"The electroreceptive ampullae of Lorenzini in sharks are named after which Italian who described them in 1678?",
+"Stefano Lorenzini",
+[
+"Francesco Redi",
+"Marcello Malpighi",
+"Luigi Galvani"
+]
+],
+[
+"Which South American bird, Opisthocomus hoazin, has chicks with functional claws on their wings and ferments plant matter in its foregut?",
+"Hoatzin",
+[
+"Kagu",
+"Sunbittern",
+"Screamer"
+]
+],
+[
+"In which year did Karl von Frisch share the Nobel Prize in Physiology or Medicine with Konrad Lorenz and Nikolaas Tinbergen?",
+"1973",
+[
+"1965",
+"1969",
+"1978"
+]
+],
+[
+"Who formally described the Komodo dragon (Varanus komodoensis) in 1912?",
+"Peter Ouwens",
+[
+"Joseph Banks",
+"Eugène Dubois",
+"Thomas Barbour"
+]
+],
+[
+"The narwhal's tusk is an elongated version of which tooth?",
+"Upper left canine",
+[
+"Lower right incisor",
+"Upper right molar",
+"Lower left canine"
+]
+]
+]
+},
+"food": {
+"easy": [
+[
+"What is the main ingredient in guacamole?",
+"Avocado",
+[
+"Cucumber",
+"Lime",
+"Green pepper"
+]
+],
+[
+"Which country is sushi originally from?",
+"Japan",
+[
+"China",
+"Thailand",
+"Korea"
+]
+],
+[
+"What do bees make that people eat?",
+"Honey",
+[
+"Syrup",
+"Jam",
+"Molasses"
+]
+],
+[
+"What is the main ingredient in traditional hummus?",
+"Chickpeas",
+[
+"Lentils",
+"Black beans",
+"Peanuts"
+]
+],
+[
+"Which sweet food is made from cocoa beans?",
+"Chocolate",
+[
+"Caramel",
+"Marshmallow",
+"Nougat"
+]
+],
+[
+"What type of pasta is shaped like long, thin strings?",
+"Spaghetti",
+[
+"Penne",
+"Fusilli",
+"Macaroni"
+]
+],
+[
+"What is the name of the Italian frozen dessert similar to ice cream?",
+"Gelato",
+[
+"Tiramisu",
+"Panna cotta",
+"Cannoli"
+]
+],
+[
+"Which fruit is traditionally used to make raisins?",
+"Grapes",
+[
+"Plums",
+"Cherries",
+"Figs"
+]
+],
+[
+"What is the main ingredient in bread?",
+"Flour",
+[
+"Rice",
+"Sugar",
+"Butter"
+]
+],
+[
+"Which drink is made by steeping leaves in hot water?",
+"Tea",
+[
+"Coffee",
+"Cocoa",
+"Lemonade"
+]
+],
+[
+"What animal does bacon come from?",
+"Pig",
+[
+"Cow",
+"Sheep",
+"Chicken"
+]
+],
+[
+"Which vegetable is known for making people cry when cut?",
+"Onion",
+[
+"Carrot",
+"Potato",
+"Celery"
+]
+],
+[
+"What is the main ingredient in a traditional Margherita pizza topping besides tomato and basil?",
+"Mozzarella",
+[
+"Cheddar",
+"Pepperoni",
+"Feta"
+]
+],
+[
+"Which nut is used to make marzipan?",
+"Almond",
+[
+"Walnut",
+"Peanut",
+"Cashew"
+]
+],
+[
+"What is the main ingredient in popcorn?",
+"Corn kernels",
+[
+"Wheat grains",
+"Rice",
+"Oats"
+]
+],
+[
+"What color is a ripe banana?",
+"Yellow",
+[
+"Red",
+"Purple",
+"Orange"
+]
+],
+[
+"Which fruit is known as the main ingredient in lemonade?",
+"Lemon",
+[
+"Orange",
+"Lime",
+"Grapefruit"
+]
+],
+[
+"What dairy product is made by churning cream?",
+"Butter",
+[
+"Yogurt",
+"Cheese",
+"Margarine"
+]
+],
+[
+"Which Mexican food is a folded or rolled tortilla with filling, often with meat and cheese?",
+"Taco",
+[
+"Sushi",
+"Pierogi",
+"Dumpling"
+]
+],
+[
+"What is the main ingredient of a traditional omelette?",
+"Eggs",
+[
+"Potatoes",
+"Cheese",
+"Milk"
+]
+],
+[
+"Which fruit has its seeds on the outside of its skin?",
+"Strawberry",
+[
+"Raspberry",
+"Blueberry",
+"Cherry"
+]
+],
+[
+"What is the name of the Japanese soup made with miso paste?",
+"Miso soup",
+[
+"Ramen",
+"Pho",
+"Laksa"
+]
+],
+[
+"What kind of animal's milk is used to make traditional feta cheese, along with goat's milk?",
+"Sheep",
+[
+"Horse",
+"Camel",
+"Buffalo"
+]
+],
+[
+"What spice gives curry its yellow color?",
+"Turmeric",
+[
+"Paprika",
+"Cinnamon",
+"Black pepper"
+]
+],
+[
+"What is a baby cow's meat called?",
+"Veal",
+[
+"Venison",
+"Mutton",
+"Lamb"
+]
+]
+],
+"medium": [
+[
+"What fruit is the main ingredient of guacamole?",
+"Avocado",
+[
+"Tomato",
+"Lime",
+"Green pepper"
+]
+],
+[
+"Which cheese is traditionally used on a Margherita pizza?",
+"Mozzarella",
+[
+"Cheddar",
+"Parmesan",
+"Gorgonzola"
+]
+],
+[
+"Which country is the traditional home of paella?",
+"Spain",
+[
+"Portugal",
+"Italy",
+"Mexico"
+]
+],
+[
+"Which spirit is the base of a classic Mojito?",
+"Rum",
+[
+"Vodka",
+"Gin",
+"Tequila"
+]
+],
+[
+"What legume is the main ingredient of hummus?",
+"Chickpeas",
+[
+"Lentils",
+"Black beans",
+"Green peas"
+]
+],
+[
+"Which fruit is dried to make raisins?",
+"Grapes",
+[
+"Plums",
+"Cherries",
+"Figs"
+]
+],
+[
+"Tequila is made from which plant?",
+"Blue agave",
+[
+"Sugarcane",
+"Cactus fig",
+"Corn"
+]
+],
+[
+"Which country is feta cheese traditionally associated with?",
+"Greece",
+[
+"Turkey",
+"Italy",
+"Bulgaria"
+]
+],
+[
+"What Japanese fermented soybean paste is the base of a famous soup?",
+"Miso",
+[
+"Wasabi",
+"Tofu",
+"Mirin"
+]
+],
+[
+"Oranges are well known for being rich in which vitamin?",
+"Vitamin C",
+[
+"Vitamin D",
+"Vitamin B12",
+"Vitamin K"
+]
+],
+[
+"Which living ingredient makes bread dough rise?",
+"Yeast",
+[
+"Baking soda",
+"Salt",
+"Gluten"
+]
+],
+[
+"Which grain is the main ingredient in traditional Scotch malt whisky?",
+"Malted barley",
+[
+"Rye",
+"Corn",
+"Rice"
+]
+],
+[
+"Which Italian dessert is made with coffee-soaked ladyfingers and mascarpone?",
+"Tiramisu",
+[
+"Panna cotta",
+"Cannoli",
+"Zabaglione"
+]
+],
+[
+"Kimchi, a dish of fermented vegetables, comes from which country?",
+"Korea",
+[
+"Japan",
+"China",
+"Vietnam"
+]
+],
+[
+"Which cocktail is made with vodka and tomato juice?",
+"Bloody Mary",
+[
+"Cosmopolitan",
+"Moscow Mule",
+"Screwdriver"
+]
+],
+[
+"The name of which pasta translates roughly as \"little worms\"?",
+"Vermicelli",
+[
+"Farfalle",
+"Orecchiette",
+"Penne"
+]
+],
+[
+"Which spice comes from the stigmas of crocus flowers?",
+"Saffron",
+[
+"Turmeric",
+"Paprika",
+"Cardamom"
+]
+],
+[
+"Sauerkraut is made from fermented what?",
+"Cabbage",
+[
+"Cucumber",
+"Turnip",
+"Beetroot"
+]
+],
+[
+"Which flowering plant is used to add bitterness and aroma to beer?",
+"Hops",
+[
+"Barley",
+"Juniper",
+"Wheat"
+]
+],
+[
+"Gouda cheese originates from which country?",
+"Netherlands",
+[
+"Belgium",
+"Switzerland",
+"Denmark"
+]
+],
+[
+"Which sparkling wine is named after a region in northeastern France?",
+"Champagne",
+[
+"Prosecco",
+"Cava",
+"Chablis"
+]
+],
+[
+"What compound in chili peppers is responsible for their heat?",
+"Capsaicin",
+[
+"Piperine",
+"Allicin",
+"Curcumin"
+]
+],
+[
+"What type of seaweed is typically used to wrap maki sushi rolls?",
+"Nori",
+[
+"Kombu",
+"Wakame",
+"Dulse"
+]
+],
+[
+"Which herb is the main ingredient in traditional Genoese pesto?",
+"Basil",
+[
+"Parsley",
+"Oregano",
+"Mint"
+]
+],
+[
+"Which dairy product forms the base of Greek tzatziki?",
+"Yogurt",
+[
+"Sour cream",
+"Feta",
+"Cream cheese"
+]
+]
+],
+"hard": [
+[
+"Which Italian cheese is the traditional filling ingredient in tiramisu?",
+"Mascarpone",
+[
+"Ricotta",
+"Gorgonzola",
+"Mozzarella"
+]
+],
+[
+"Which bitter red Italian liqueur is combined with gin and sweet vermouth in a classic Negroni?",
+"Campari",
+[
+"Aperol",
+"Cynar",
+"Fernet-Branca"
+]
+],
+[
+"Which grape variety is used to make white Chablis wine?",
+"Chardonnay",
+[
+"Sauvignon Blanc",
+"Chenin Blanc",
+"Pinot Gris"
+]
+],
+[
+"What is the main ingredient of the Japanese dish natto?",
+"Fermented soybeans",
+[
+"Fermented rice",
+"Pickled radish",
+"Fermented fish"
+]
+],
+[
+"Traditional Roquefort cheese is made from the milk of which animal?",
+"Sheep",
+[
+"Cow",
+"Goat",
+"Water buffalo"
+]
+],
+[
+"Which flavor defines the Italian liqueur Sambuca?",
+"Anise",
+[
+"Hazelnut",
+"Orange",
+"Almond"
+]
+],
+[
+"Sherry takes its name from, and is produced around, which Spanish town?",
+"Jerez",
+[
+"Rioja",
+"Valencia",
+"Málaga"
+]
+],
+[
+"The Scoville scale for measuring chili heat is named after Wilbur Scoville, who worked as what?",
+"A pharmacist",
+[
+"A chef",
+"A botanist",
+"A farmer"
+]
+],
+[
+"Which famous Viennese chocolate cake has a layer of apricot jam beneath its chocolate glaze?",
+"Sachertorte",
+[
+"Black Forest cake",
+"Dobos torte",
+"Linzer torte"
+]
+],
+[
+"The meringue dessert pavlova is named after a famous what?",
+"Ballerina",
+[
+"Opera singer",
+"Queen",
+"Chef"
+]
+],
+[
+"Which chef created the dessert Peach Melba in honor of an opera singer?",
+"Auguste Escoffier",
+[
+"Marie-Antoine Carême",
+"Paul Bocuse",
+"Fernand Point"
+]
+],
+[
+"Which Chinese black tea is traditionally dried over smoking pinewood fires?",
+"Lapsang souchong",
+[
+"Keemun",
+"Darjeeling",
+"Oolong"
+]
+],
+[
+"Earl Grey tea is flavored with oil from which citrus fruit?",
+"Bergamot",
+[
+"Lemon",
+"Yuzu",
+"Bitter orange"
+]
+],
+[
+"The pilsner style of pale lager originated in which country?",
+"Czech Republic",
+[
+"Germany",
+"Belgium",
+"Austria"
+]
+],
+[
+"Traditional Japanese dashi stock is made from kombu seaweed and flakes of which dried fish?",
+"Bonito (katsuobushi)",
+[
+"Salmon",
+"Mackerel roe",
+"Eel"
+]
+],
+[
+"Which French mother sauce is made from a white roux and milk?",
+"Béchamel",
+[
+"Velouté",
+"Espagnole",
+"Hollandaise"
+]
+],
+[
+"The Brazilian spirit cachaça is distilled from what?",
+"Fresh sugarcane juice",
+[
+"Molasses",
+"Cassava",
+"Agave sap"
+]
+],
+[
+"Tequila can only be made from which type of plant?",
+"Blue Weber agave",
+[
+"Prickly pear cactus",
+"Sugarcane",
+"Yucca"
+]
+],
+[
+"The clear fruit brandy kirsch is traditionally distilled from which fruit?",
+"Cherries",
+[
+"Plums",
+"Pears",
+"Apricots"
+]
+],
+[
+"Traditionally, haggis is cooked inside which of the following?",
+"A sheep's stomach",
+[
+"A pig's bladder",
+"A cow's intestine",
+"A cabbage leaf wrap"
+]
+],
+[
+"Which Spanish city is the birthplace of paella?",
+"Valencia",
+[
+"Seville",
+"Barcelona",
+"Madrid"
+]
+],
+[
+"What is the minimum aging period required for Parmigiano Reggiano?",
+"12 months",
+[
+"3 months",
+"6 months",
+"24 months"
+]
+],
+[
+"Gruyère cheese takes its name from a town in which country?",
+"Switzerland",
+[
+"France",
+"Austria",
+"Italy"
+]
+],
+[
+"The Sazerac cocktail is most closely associated with which US city?",
+"New Orleans",
+[
+"Chicago",
+"New York City",
+"Louisville"
+]
+],
+[
+"Which bitter compound gives tonic water its characteristic taste?",
+"Quinine",
+[
+"Caffeine",
+"Tannin",
+"Capsaicin"
+]
+]
+],
+"extreme": [
+[
+"Pharmacist Wilbur Scoville devised his famous pungency scale in which year?",
+"1912",
+[
+"1895",
+"1934",
+"1957"
+]
+],
+[
+"Chartreuse liqueur is made by monks of which religious order?",
+"Carthusians",
+[
+"Benedictines",
+"Cistercians",
+"Trappists"
+]
+],
+[
+"Which grape variety is used to make Barolo wine?",
+"Nebbiolo",
+[
+"Sangiovese",
+"Barbera",
+"Montepulciano"
+]
+],
+[
+"What is the name of the yeast layer that forms on top of Fino sherry as it ages?",
+"Flor",
+[
+"Lees",
+"Mother",
+"Crema"
+]
+],
+[
+"The Maillard reaction, responsible for browning in cooked foods, is named after a chemist of which nationality?",
+"French",
+[
+"German",
+"Swiss",
+"Belgian"
+]
+],
+[
+"Katsuobushi, the dried shaved flakes used in dashi, is made from which fish?",
+"Skipjack tuna",
+[
+"Mackerel",
+"Sardine",
+"Bluefin tuna"
+]
+],
+[
+"The classic Chateaubriand is cut from which part of the beef?",
+"Tenderloin",
+[
+"Short rib",
+"Brisket",
+"Rump"
+]
+],
+[
+"Mace, the spice, is derived from which part of the nutmeg fruit?",
+"The aril surrounding the seed",
+[
+"The outer rind",
+"The leaf",
+"The flower petal"
+]
+],
+[
+"Vanilla is the fruit of a climbing plant belonging to which plant family?",
+"Orchid family",
+[
+"Pea family",
+"Ginger family",
+"Laurel family"
+]
+],
+[
+"Which Mexican state is most closely associated with mezcal production?",
+"Oaxaca",
+[
+"Jalisco",
+"Yucatán",
+"Sonora"
+]
+],
+[
+"Tequila may legally be made from only which variety of agave?",
+"Blue Weber agave",
+[
+"Agave salmiana",
+"Agave americana",
+"Agave angustifolia"
+]
+],
+[
+"Which chef created the dessert Pêche Melba for the soprano Nellie Melba?",
+"Auguste Escoffier",
+[
+"Marie-Antoine Carême",
+"Paul Bocuse",
+"Fernand Point"
+]
+],
+[
+"Orecchiette, the 'little ears' pasta, is most associated with which Italian region?",
+"Puglia",
+[
+"Liguria",
+"Emilia-Romagna",
+"Tuscany"
+]
+],
+[
+"Which fish is the key ingredient of the Scottish soup Cullen skink?",
+"Smoked haddock",
+[
+"Salmon",
+"Herring",
+"Cod roe"
+]
+],
+[
+"Lapsang souchong, a smoky black tea, originated in which Chinese province?",
+"Fujian",
+[
+"Yunnan",
+"Sichuan",
+"Zhejiang"
+]
+],
+[
+"Kopi luwak coffee beans are collected after passing through which animal?",
+"Asian palm civet",
+[
+"Fruit bat",
+"Macaque",
+"Civet-like genet of Africa"
+]
+],
+[
+"Which yeast species is used to brew lager beer?",
+"Saccharomyces pastorianus",
+[
+"Saccharomyces cerevisiae",
+"Brettanomyces bruxellensis",
+"Kluyveromyces lactis"
+]
+],
+[
+"Which Japanese chemist identified umami as a distinct taste in 1908 after studying kombu broth?",
+"Kikunae Ikeda",
+[
+"Shinichiro Suzuki",
+"Umetaro Suzuki",
+"Jokichi Takamine"
+]
+],
+[
+"Which sulfur compound, formed when garlic is crushed, is mainly responsible for its characteristic aroma?",
+"Allicin",
+[
+"Capsaicin",
+"Piperine",
+"Alliin-free sulfate"
+]
+],
+[
+"Which enzyme is the main active component of traditional animal rennet used in cheesemaking?",
+"Chymosin",
+[
+"Amylase",
+"Lipase",
+"Papain"
+]
+],
+[
+"Which mold species gives Roquefort cheese its blue veins?",
+"Penicillium roqueforti",
+[
+"Penicillium camemberti",
+"Aspergillus oryzae",
+"Geotrichum candidum"
+]
+],
+[
+"Which Georgian dish is a boat-shaped bread filled with cheese and often topped with an egg yolk?",
+"Khachapuri",
+[
+"Khinkali",
+"Lobiani",
+"Churchkhela"
+]
+],
+[
+"Which fish is fermented to make the Swedish delicacy surströmming?",
+"Baltic herring",
+[
+"Sprat",
+"Mackerel",
+"Cod"
+]
+],
+[
+"Which bacterium species, named after a US city, is characteristic of San Francisco sourdough?",
+"Lactobacillus sanfranciscensis",
+[
+"Lactobacillus bulgaricus",
+"Streptococcus thermophilus",
+"Acetobacter pasteurianus"
+]
+],
+[
+"Which grape variety is used to make white Chablis?",
+"Chardonnay",
+[
+"Sauvignon Blanc",
+"Chenin Blanc",
+"Aligoté"
+]
+]
+],
+"impossible": [
+[
+"Which pharmaceutical company employed Wilbur Scoville when he devised his pungency scale for chili peppers in 1912?",
+"Parke-Davis",
+[
+"Eli Lilly",
+"Merck",
+"Burroughs Wellcome"
+]
+],
+[
+"Which English engineer partnered with John Hall to establish the first commercial canning factory, at Bermondsey, around 1812–1813?",
+"Bryan Donkin",
+[
+"Henry Maudslay",
+"Joseph Bramah",
+"Marc Brunel"
+]
+],
+[
+"Which New Orleans Creole apothecary gave his name to the bitters that are the defining ingredient of the original Sazerac cocktail?",
+"Antoine Amédée Peychaud",
+[
+"Jerry Thomas",
+"Henry C. Ramos",
+"Joseph Santini"
+]
+],
+[
+"In Tokaji Aszú wine, what does the number of 'puttonyos' traditionally indicate?",
+"The number of baskets of aszú berry paste added to a Gönc cask of base wine",
+[
+"The number of years the wine aged in oak",
+"The number of grape varieties blended",
+"The number of harvest passes made through the vineyard"
+]
+],
+[
+"Which breed of sheep provides the milk used to make Roquefort cheese?",
+"Lacaune",
+[
+"Manech",
+"Churra",
+"Östfriesisches Milchschaf"
+]
+],
+[
+"What is the minimum ageing period required for Parmigiano-Reggiano under its PDO rules?",
+"12 months",
+[
+"6 months",
+"18 months",
+"24 months"
+]
+],
+[
+"Which rice cultivar, developed in Hyōgo Prefecture, is often called the 'king of sake rice'?",
+"Yamada Nishiki",
+[
+"Gohyakumangoku",
+"Omachi",
+"Miyama Nishiki"
+]
+],
+[
+"In Champagne bottle sizes, what volume does a Balthazar hold?",
+"12 litres",
+[
+"9 litres",
+"15 litres",
+"6 litres"
+]
+],
+[
+"In which Bavarian city was the 1516 Reinheitsgebot (beer purity law) proclaimed by Duke Wilhelm IV?",
+"Ingolstadt",
+[
+"Munich",
+"Regensburg",
+"Nuremberg"
+]
+],
+[
+"Which Bavarian brewer produced the first golden Pilsner-style lager at Plzeň in 1842?",
+"Josef Groll",
+[
+"Gabriel Sedlmayr",
+"Anton Dreher",
+"Carl von Linde"
+]
+],
+[
+"How many chromosomes (2n) does the tetraploid species Coffea arabica have?",
+"44",
+[
+"22",
+"33",
+"66"
+]
+],
+[
+"Which Scottish explorer is credited with encountering the indigenous Assam tea plant (Camellia sinensis var. assamica) in 1823?",
+"Robert Bruce",
+[
+"Robert Fortune",
+"James Taylor",
+"Archibald Campbell"
+]
+],
+[
+"Which Swiss chocolatier invented the conching machine in 1879, giving chocolate its smooth texture?",
+"Rodolphe Lindt",
+[
+"Daniel Peter",
+"Jean Tobler",
+"Coenraad van Houten"
+]
+],
+[
+"On which island did the Trinitario cacao group originate as a hybrid of Criollo and Forastero?",
+"Trinidad",
+[
+"Grenada",
+"Jamaica",
+"São Tomé"
+]
+],
+[
+"Which twelve-year-old enslaved boy devised the practical hand-pollination method for vanilla in 1841 on Réunion?",
+"Edmond Albius",
+[
+"Charles Morren",
+"Joseph Lalande",
+"Jean-Baptiste Fouché"
+]
+],
+[
+"Crocus sativus, the source of saffron, is sterile because it has what ploidy level?",
+"Triploid",
+[
+"Diploid",
+"Tetraploid",
+"Haploid"
+]
+],
+[
+"Which compound is chiefly responsible for the bitter taste of saffron?",
+"Picrocrocin",
+[
+"Crocin",
+"Safranal",
+"Crocetin"
+]
+],
+[
+"In what year did Kikunae Ikeda identify glutamate from kombu as the source of the taste he called umami?",
+"1908",
+[
+"1886",
+"1921",
+"1934"
+]
+],
+[
+"Which chemist discovered saccharin in 1879 while working in Ira Remsen's laboratory at Johns Hopkins University?",
+"Constantin Fahlberg",
+[
+"James Schlatter",
+"Michael Sveda",
+"Harvey Wiley"
+]
+],
+[
+"Which Irish inventor patented the continuous column still in 1830?",
+"Aeneas Coffey",
+[
+"Robert Stein",
+"Alexander Cumming",
+"Jacob Perkins"
+]
+],
+[
+"Which white grape variety dominates the vineyards of Cognac?",
+"Ugni Blanc",
+[
+"Folle Blanche",
+"Colombard",
+"Baco Blanc"
+]
+],
+[
+"By law, which agave variety must be used to make tequila?",
+"Weber Blue (Agave tequilana)",
+[
+"Espadín (Agave angustifolia)",
+"Agave salmiana",
+"Agave americana"
+]
+],
+[
+"In which year was the Methuen Treaty, which favoured Portuguese wine imports into England, signed?",
+"1703",
+[
+"1667",
+"1688",
+"1713"
+]
+],
+[
+"Which Andalusian town is the only place where Manzanilla sherry may be aged?",
+"Sanlúcar de Barrameda",
+[
+"Jerez de la Frontera",
+"El Puerto de Santa María",
+"Chiclana de la Frontera"
+]
+],
+[
+"In what year was Auguste Escoffier's 'Le Guide Culinaire' first published?",
+"1903",
+[
+"1873",
+"1891",
+"1921"
+]
+]
+]
+},
+"movies": {
+"easy": [
+[
+"What is the name of the lion cub who becomes king in The Lion King?",
+"Simba",
+[
+"Mufasa",
+"Scar",
+"Nala"
+]
+],
+[
+"What is the name of Harry Potter's owl?",
+"Hedwig",
+[
+"Errol",
+"Pigwidgeon",
+"Crookshanks"
+]
+],
+[
+"In Star Wars, who is Luke Skywalker's father?",
+"Darth Vader",
+[
+"Obi-Wan Kenobi",
+"Emperor Palpatine",
+"Han Solo"
+]
+],
+[
+"What is the name of the ogre's talking donkey friend in Shrek?",
+"Donkey",
+[
+"Eddie",
+"Puss",
+"Dobbin"
+]
+],
+[
+"Which Disney princess loses a glass slipper at a ball?",
+"Cinderella",
+[
+"Snow White",
+"Aurora",
+"Belle"
+]
+],
+[
+"What is the name of the main villain in Disney's Aladdin?",
+"Jafar",
+[
+"Scar",
+"Hades",
+"Gaston"
+]
+],
+[
+"In The Wizard of Oz, what is the name of Dorothy's dog?",
+"Toto",
+[
+"Fido",
+"Spot",
+"Benji"
+]
+],
+[
+"Which superhero is known as the Man of Steel?",
+"Superman",
+[
+"Batman",
+"Iron Man",
+"Captain America"
+]
+],
+[
+"What is the name of Batman's butler?",
+"Alfred",
+[
+"Jeeves",
+"Lucius",
+"Gordon"
+]
+],
+[
+"In Finding Nemo, what kind of fish is Dory?",
+"Blue tang",
+[
+"Clownfish",
+"Pufferfish",
+"Angelfish"
+]
+],
+[
+"What is the name of the reindeer in Frozen who is Kristoff's best friend?",
+"Sven",
+[
+"Olaf",
+"Rudolph",
+"Hans"
+]
+],
+[
+"In Harry Potter, what is the name of the school Harry attends?",
+"Hogwarts",
+[
+"Beauxbatons",
+"Durmstrang",
+"Ilvermorny"
+]
+],
+[
+"What are the yellow helper creatures in Despicable Me called?",
+"Minions",
+[
+"Gremlins",
+"Oompa Loompas",
+"Ewoks"
+]
+],
+[
+"Which movie features a toy space ranger named Buzz Lightyear?",
+"Toy Story",
+[
+"Monsters, Inc.",
+"Cars",
+"Wall-E"
+]
+],
+[
+"In Monsters, Inc., what is the name of the big, blue, furry monster?",
+"Sulley",
+[
+"Mike",
+"Randall",
+"Boo"
+]
+],
+[
+"What is the name of the sea witch in Disney's The Little Mermaid?",
+"Ursula",
+[
+"Maleficent",
+"Cruella",
+"Yzma"
+]
+],
+[
+"In The Simpsons, what is the name of Homer's wife?",
+"Marge",
+[
+"Lisa",
+"Patty",
+"Maggie"
+]
+],
+[
+"Which Marvel hero wields a hammer called Mjolnir?",
+"Thor",
+[
+"Loki",
+"Hulk",
+"Hawkeye"
+]
+],
+[
+"What is the name of the fairy in Peter Pan?",
+"Tinker Bell",
+[
+"Flora",
+"Fauna",
+"Merryweather"
+]
+],
+[
+"In Jurassic Park, what type of creatures are brought back to life?",
+"Dinosaurs",
+[
+"Mammoths",
+"Dragons",
+"Sharks"
+]
+],
+[
+"In Beauty and the Beast, what is Belle's love interest transformed into?",
+"A beast",
+[
+"A frog",
+"A candlestick",
+"A wolf"
+]
+],
+[
+"What is the name of the main character in Moana's pet rooster?",
+"Heihei",
+[
+"Pua",
+"Maui",
+"Tamatoa"
+]
+],
+[
+"Which cartoon features a boy named Charlie Brown and his dog Snoopy?",
+"Peanuts",
+[
+"Garfield",
+"Scooby-Doo",
+"Dennis the Menace"
+]
+],
+[
+"In Scooby-Doo, what is the name of Scooby's best human friend who loves Scooby Snacks?",
+"Shaggy",
+[
+"Fred",
+"Velma",
+"Daphne"
+]
+],
+[
+"What is the name of the young wizard's best friend with red hair in Harry Potter?",
+"Ron Weasley",
+[
+"Neville Longbottom",
+"Draco Malfoy",
+"Seamus Finnigan"
+]
+]
+],
+"medium": [
+[
+"Who directed the 1975 thriller Jaws?",
+"Steven Spielberg",
+[
+"George Lucas",
+"Francis Ford Coppola",
+"Ridley Scott"
+]
+],
+[
+"Which actor played the title character in the 1984 film The Terminator?",
+"Arnold Schwarzenegger",
+[
+"Sylvester Stallone",
+"Bruce Willis",
+"Jean-Claude Van Damme"
+]
+],
+[
+"Who directed the 1997 film Titanic?",
+"James Cameron",
+[
+"Steven Spielberg",
+"Ron Howard",
+"Christopher Nolan"
+]
+],
+[
+"In The Matrix, what color pill does Neo take to learn the truth?",
+"Red",
+[
+"Blue",
+"Green",
+"Yellow"
+]
+],
+[
+"In Breaking Bad, what is Walter White's original job?",
+"High school chemistry teacher",
+[
+"Pharmacist",
+"Police detective",
+"Car mechanic"
+]
+],
+[
+"Which animal is the sigil of House Stark in Game of Thrones?",
+"Direwolf",
+[
+"Lion",
+"Dragon",
+"Stag"
+]
+],
+[
+"Which actor starred as the title character in the 1994 film Forrest Gump?",
+"Tom Hanks",
+[
+"Tom Cruise",
+"Kevin Costner",
+"Robin Williams"
+]
+],
+[
+"What is the name of the cowboy doll in Toy Story?",
+"Woody",
+[
+"Buzz",
+"Rex",
+"Slinky"
+]
+],
+[
+"Which comedian voiced Dory in Finding Nemo?",
+"Ellen DeGeneres",
+[
+"Tina Fey",
+"Whoopi Goldberg",
+"Amy Poehler"
+]
+],
+[
+"In the US version of The Office, in which Pennsylvania city is the Dunder Mifflin branch located?",
+"Scranton",
+[
+"Pittsburgh",
+"Philadelphia",
+"Harrisburg"
+]
+],
+[
+"In Star Wars, who is Luke Skywalker's father?",
+"Darth Vader",
+[
+"Obi-Wan Kenobi",
+"Emperor Palpatine",
+"Han Solo"
+]
+],
+[
+"In Stranger Things, what is the name of the Indiana town where the story is set?",
+"Hawkins",
+[
+"Haddonfield",
+"Springwood",
+"Derry"
+]
+],
+[
+"Which director made the 1960 horror film Psycho?",
+"Alfred Hitchcock",
+[
+"Stanley Kubrick",
+"Orson Welles",
+"John Carpenter"
+]
+],
+[
+"In Jurassic Park, dinosaur DNA is extracted from blood in which type of preserved insect?",
+"A mosquito",
+[
+"A fly",
+"A beetle",
+"A tick"
+]
+],
+[
+"What type of creature is Shrek?",
+"An ogre",
+[
+"A troll",
+"A goblin",
+"A giant"
+]
+],
+[
+"What is the name of Homer Simpson's saxophone-playing daughter in The Simpsons?",
+"Lisa",
+[
+"Maggie",
+"Marge",
+"Patty"
+]
+],
+[
+"What is the name of the fictional African nation in Black Panther?",
+"Wakanda",
+[
+"Zamunda",
+"Genovia",
+"Latveria"
+]
+],
+[
+"Which character sings \"Let It Go\" in Disney's Frozen?",
+"Elsa",
+[
+"Anna",
+"Moana",
+"Rapunzel"
+]
+],
+[
+"Which actor plays Captain Jack Sparrow in the Pirates of the Caribbean films?",
+"Johnny Depp",
+[
+"Orlando Bloom",
+"Brad Pitt",
+"Geoffrey Rush"
+]
+],
+[
+"Which actor played Maximus in the 2000 film Gladiator?",
+"Russell Crowe",
+[
+"Mel Gibson",
+"Brad Pitt",
+"Joaquin Phoenix"
+]
+],
+[
+"Which actor played Vito Corleone in the 1972 film The Godfather?",
+"Marlon Brando",
+[
+"Al Pacino",
+"Robert De Niro",
+"James Caan"
+]
+],
+[
+"What is the name of Dorothy's dog in The Wizard of Oz?",
+"Toto",
+[
+"Rex",
+"Benji",
+"Lassie"
+]
+],
+[
+"In Back to the Future, which car is turned into a time machine?",
+"DeLorean",
+[
+"Ford Mustang",
+"Chevrolet Corvette",
+"Pontiac Firebird"
+]
+],
+[
+"In The Lord of the Rings, which hobbit is the main bearer of the One Ring to Mordor?",
+"Frodo Baggins",
+[
+"Samwise Gamgee",
+"Bilbo Baggins",
+"Pippin Took"
+]
+],
+[
+"Which Pixar film features a rat who dreams of becoming a chef in Paris?",
+"Ratatouille",
+[
+"Cars",
+"Up",
+"Ice Age"
+]
+]
+],
+"hard": [
+[
+"Which director made the 1950 film Rashomon?",
+"Akira Kurosawa",
+[
+"Yasujirō Ozu",
+"Kenji Mizoguchi",
+"Masaki Kobayashi"
+]
+],
+[
+"Which actor played Hannibal Lecktor in Michael Mann's 1986 film Manhunter?",
+"Brian Cox",
+[
+"Anthony Hopkins",
+"Brian Dennehy",
+"Ed Harris"
+]
+],
+[
+"Who composed the famous screeching-strings score for Hitchcock's Psycho (1960)?",
+"Bernard Herrmann",
+[
+"Jerry Goldsmith",
+"Henry Mancini",
+"Elmer Bernstein"
+]
+],
+[
+"Who created the HBO series The Wire?",
+"David Simon",
+[
+"David Chase",
+"Vince Gilligan",
+"David Milch"
+]
+],
+[
+"Which 1984 film was the first released in the US with a PG-13 rating?",
+"Red Dawn",
+[
+"Gremlins",
+"Indiana Jones and the Temple of Doom",
+"Ghostbusters"
+]
+],
+[
+"Which Russian director made the 1979 science-fiction film Stalker?",
+"Andrei Tarkovsky",
+[
+"Sergei Eisenstein",
+"Nikita Mikhalkov",
+"Elem Klimov"
+]
+],
+[
+"In Twin Peaks, which character is revealed to be the killer of Laura Palmer?",
+"Leland Palmer",
+[
+"Benjamin Horne",
+"Leo Johnson",
+"Dr. Jacoby"
+]
+],
+[
+"Who directed the 1927 silent science-fiction film Metropolis?",
+"Fritz Lang",
+[
+"F. W. Murnau",
+"G. W. Pabst",
+"Robert Wiene"
+]
+],
+[
+"In Mad Men, what was Don Draper's birth name?",
+"Dick Whitman",
+[
+"Dick Campbell",
+"Don Whitman",
+"Richard Sterling"
+]
+],
+[
+"Which of these films won all of the 'Big Five' Academy Awards (Picture, Director, Actor, Actress, Screenplay)?",
+"The Silence of the Lambs",
+[
+"Annie Hall",
+"Rain Man",
+"Gandhi"
+]
+],
+[
+"What is the name of the commercial towing spaceship in Alien (1979)?",
+"Nostromo",
+[
+"Sulaco",
+"Prometheus",
+"Covenant"
+]
+],
+[
+"Who played the title role in Lawrence of Arabia (1962)?",
+"Peter O'Toole",
+[
+"Omar Sharif",
+"Alec Guinness",
+"Richard Burton"
+]
+],
+[
+"What is the surname of Tony Soprano's psychiatrist in The Sopranos?",
+"Melfi",
+[
+"Cusamano",
+"Kupferberg",
+"Schiavo"
+]
+],
+[
+"What is Kramer's first name in Seinfeld?",
+"Cosmo",
+[
+"Newman",
+"Hugh",
+"Jerome"
+]
+],
+[
+"In Blade Runner, what is the name of the test used to identify replicants?",
+"Voight-Kampff test",
+[
+"Tyrell-Nexus test",
+"Baseline test",
+"Deckard-Rachael test"
+]
+],
+[
+"For which film did cinematographer Roger Deakins win his first Academy Award?",
+"Blade Runner 2049",
+[
+"1917",
+"Skyfall",
+"No Country for Old Men"
+]
+],
+[
+"What was Stanley Kubrick's final feature film?",
+"Eyes Wide Shut",
+[
+"A.I. Artificial Intelligence",
+"Full Metal Jacket",
+"The Shining"
+]
+],
+[
+"Which Alfred Hitchcock film won the Academy Award for Best Picture?",
+"Rebecca",
+[
+"Psycho",
+"Rear Window",
+"Notorious"
+]
+],
+[
+"Who directed the 1948 Italian neorealist film Bicycle Thieves?",
+"Vittorio De Sica",
+[
+"Roberto Rossellini",
+"Federico Fellini",
+"Luchino Visconti"
+]
+],
+[
+"In which TV series does Jessica Fletcher live in the fictional town of Cabot Cove, Maine?",
+"Murder, She Wrote",
+[
+"Diagnosis: Murder",
+"Columbo",
+"Matlock"
+]
+],
+[
+"In which English seaside town is the sitcom Fawlty Towers set?",
+"Torquay",
+[
+"Brighton",
+"Blackpool",
+"Scarborough"
+]
+],
+[
+"Who composed the score for Once Upon a Time in the West (1968)?",
+"Ennio Morricone",
+[
+"Nino Rota",
+"Lalo Schifrin",
+"Riz Ortolani"
+]
+],
+[
+"Which actor physically wore the Darth Vader costume in most scenes of the original Star Wars trilogy?",
+"David Prowse",
+[
+"Peter Mayhew",
+"Anthony Daniels",
+"Kenny Baker"
+]
+],
+[
+"Which actor played Captain Louis Renault in Casablanca?",
+"Claude Rains",
+[
+"Sydney Greenstreet",
+"Peter Lorre",
+"Conrad Veidt"
+]
+],
+[
+"Which 1995 film was the first fully computer-animated feature film?",
+"Toy Story",
+[
+"A Bug's Life",
+"Antz",
+"The Lion King"
+]
+]
+],
+"extreme": [
+[
+"Who composed the famously shrieking-strings score for Alfred Hitchcock's Psycho (1960)?",
+"Bernard Herrmann",
+[
+"Jerry Goldsmith",
+"Henry Mancini",
+"Elmer Bernstein"
+]
+],
+[
+"Which cinematographer won the Academy Award for Best Cinematography for Apocalypse Now (1979)?",
+"Vittorio Storaro",
+[
+"Gordon Willis",
+"Néstor Almendros",
+"Conrad Hall"
+]
+],
+[
+"Which Soviet director made the 1979 science-fiction film Stalker?",
+"Andrei Tarkovsky",
+[
+"Sergei Parajanov",
+"Elem Klimov",
+"Andrei Konchalovsky"
+]
+],
+[
+"Which 1934 film was the first to win the 'Big Five' Academy Awards (Picture, Director, Actor, Actress, Screenplay)?",
+"It Happened One Night",
+[
+"Mutiny on the Bounty",
+"Cavalcade",
+"The Thin Man"
+]
+],
+[
+"Akira Kurosawa's Throne of Blood (1957) is an adaptation of which Shakespeare play?",
+"Macbeth",
+[
+"King Lear",
+"Hamlet",
+"Othello"
+]
+],
+[
+"Which director made the 1925 silent film Battleship Potemkin?",
+"Sergei Eisenstein",
+[
+"Dziga Vertov",
+"Vsevolod Pudovkin",
+"Fritz Lang"
+]
+],
+[
+"Who co-created the 1967 British TV series The Prisoner and starred as Number Six?",
+"Patrick McGoohan",
+[
+"Patrick Macnee",
+"Edward Woodward",
+"Ian Hendry"
+]
+],
+[
+"Who composed the music for the TV series Twin Peaks, including its main theme?",
+"Angelo Badalamenti",
+[
+"Danny Elfman",
+"Hans Zimmer",
+"Mark Snow"
+]
+],
+[
+"Stanley Kubrick's Barry Lyndon (1975) is based on a novel by which author?",
+"William Makepeace Thackeray",
+[
+"Charles Dickens",
+"Henry Fielding",
+"Anthony Trollope"
+]
+],
+[
+"Which actor played the knight Antonius Block in Ingmar Bergman's The Seventh Seal (1957)?",
+"Max von Sydow",
+[
+"Gunnar Björnstrand",
+"Erland Josephson",
+"Bibi Andersson"
+]
+],
+[
+"Which silent film won the first Academy Award for Outstanding Picture, at the ceremony honoring 1927–28 films?",
+"Wings",
+[
+"Sunrise",
+"The Jazz Singer",
+"The Last Command"
+]
+],
+[
+"Who composed the score for Lawrence of Arabia (1962)?",
+"Maurice Jarre",
+[
+"John Barry",
+"Nino Rota",
+"Ennio Morricone"
+]
+],
+[
+"Which waltz plays during the space station docking sequence in Kubrick's 2001: A Space Odyssey?",
+"The Blue Danube",
+[
+"Tales from the Vienna Woods",
+"Emperor Waltz",
+"Waltz of the Flowers"
+]
+],
+[
+"Which Alfred Hitchcock film is his only one to win the Academy Award for Best Picture?",
+"Rebecca",
+[
+"Notorious",
+"Rear Window",
+"Spellbound"
+]
+],
+[
+"In Mad Men, what is Don Draper's birth name?",
+"Richard Whitman",
+[
+"Donald Francis",
+"Robert Calvin",
+"Richard Sterling"
+]
+],
+[
+"In which English seaside town is the sitcom Fawlty Towers set?",
+"Torquay",
+[
+"Brighton",
+"Blackpool",
+"Scarborough"
+]
+],
+[
+"Which Swiss artist designed the Xenomorph in Alien (1979)?",
+"H. R. Giger",
+[
+"Moebius",
+"Ron Cobb",
+"Chris Foss"
+]
+],
+[
+"Who directed the 1981 German submarine film Das Boot?",
+"Wolfgang Petersen",
+[
+"Werner Herzog",
+"Wim Wenders",
+"Rainer Werner Fassbinder"
+]
+],
+[
+"Kurosawa's Rashomon draws its story mainly from a short story by which author?",
+"Ryūnosuke Akutagawa",
+[
+"Yukio Mishima",
+"Jun'ichirō Tanizaki",
+"Yasunari Kawabata"
+]
+],
+[
+"Which musician performed the zither score of The Third Man (1949)?",
+"Anton Karas",
+[
+"Django Reinhardt",
+"Mikis Theodorakis",
+"Ravi Shankar"
+]
+],
+[
+"A Fistful of Dollars (1964) was an unofficial remake of which Kurosawa film?",
+"Yojimbo",
+[
+"Sanjuro",
+"Seven Samurai",
+"The Hidden Fortress"
+]
+],
+[
+"Which film became the first non-English-language film to win Best Picture at the Academy Awards?",
+"Parasite",
+[
+"Roma",
+"Life Is Beautiful",
+"Crouching Tiger, Hidden Dragon"
+]
+],
+[
+"Which film won the Palme d'Or at the 1994 Cannes Film Festival?",
+"Pulp Fiction",
+[
+"Three Colors: Red",
+"Forrest Gump",
+"Burnt by the Sun"
+]
+],
+[
+"Which actor played the Second Doctor in the original run of Doctor Who?",
+"Patrick Troughton",
+[
+"William Hartnell",
+"Jon Pertwee",
+"Tom Baker"
+]
+],
+[
+"Who was the director of photography on Ridley Scott's Blade Runner (1982)?",
+"Jordan Cronenweth",
+[
+"Jan de Bont",
+"Dariusz Wolski",
+"Adrian Biddle"
+]
+]
+],
+"impossible": [
+[
+"Which Paramount camera operator is credited with conceiving the 'dolly zoom' effect first used in Hitchcock's Vertigo (1958)?",
+"Irmin Roberts",
+[
+"Linwood G. Dunn",
+"Farciot Edouart",
+"Loyal Griggs"
+]
+],
+[
+"For the candlelit interiors of Barry Lyndon (1975), Kubrick used Carl Zeiss lenses originally made for NASA with what maximum aperture?",
+"f/0.7",
+[
+"f/1.4",
+"f/0.95",
+"f/1.0"
+]
+],
+[
+"Which 1935 film, directed by Rouben Mamoulian, was the first feature-length live-action film shot in three-strip Technicolor?",
+"Becky Sharp",
+[
+"Trail of the Lonesome Pine",
+"The Garden of Allah",
+"A Star Is Born"
+]
+],
+[
+"Who invented the Steadicam stabilizing camera mount?",
+"Garrett Brown",
+[
+"Ub Iwerks",
+"Linwood Dunn",
+"Haskell Wexler"
+]
+],
+[
+"Which 1982 film was reportedly judged ineligible for a Visual Effects Academy Award because the Academy felt using computers was 'cheating'?",
+"Tron",
+[
+"Blade Runner",
+"Poltergeist",
+"The Thing"
+]
+],
+[
+"Citizen Kane (1941) won only one Academy Award. Which one?",
+"Best Original Screenplay",
+[
+"Best Cinematography",
+"Best Art Direction",
+"Best Film Editing"
+]
+],
+[
+"Kurosawa's Rashomon (1950) is based on the short story 'In a Grove' by which author?",
+"Ryūnosuke Akutagawa",
+[
+"Yukio Mishima",
+"Jun'ichirō Tanizaki",
+"Yasunari Kawabata"
+]
+],
+[
+"Kurosawa's Ran (1985) is an adaptation of which Shakespeare play?",
+"King Lear",
+[
+"Macbeth",
+"Hamlet",
+"Othello"
+]
+],
+[
+"Which film topped the 2022 Sight and Sound critics' poll of the greatest films of all time?",
+"Jeanne Dielman, 23 quai du Commerce, 1080 Bruxelles",
+[
+"Vertigo",
+"Citizen Kane",
+"Tokyo Story"
+]
+],
+[
+"The pseudonym of Soviet filmmaker Dziga Vertov, adopted from Ukrainian, roughly translates as what?",
+"Spinning top",
+[
+"Film reel",
+"Iron wheel",
+"Eye of the camera"
+]
+],
+[
+"Which film is officially Dogme 95 certificate number 1, directed by Thomas Vinterberg?",
+"Festen (The Celebration)",
+[
+"The Idiots",
+"Mifune's Last Song",
+"Julien Donkey-Boy"
+]
+],
+[
+"Which BBC Radiophonic Workshop member realised Ron Grainer's original Doctor Who theme in 1963?",
+"Delia Derbyshire",
+[
+"Daphne Oram",
+"Brian Hodgson",
+"Dick Mills"
+]
+],
+[
+"On what date did Monty Python's Flying Circus first air on BBC1?",
+"5 October 1969",
+[
+"14 September 1969",
+"19 October 1969",
+"2 November 1969"
+]
+],
+[
+"The 1967 series The Prisoner was primarily filmed in the Italianate village of which name in Wales?",
+"Portmeirion",
+[
+"Llandudno",
+"Betws-y-Coed",
+"Conwy"
+]
+],
+[
+"Which actor played Captain Christopher Pike in Star Trek's original 1964 pilot 'The Cage'?",
+"Jeffrey Hunter",
+[
+"Jack Lord",
+"Lloyd Bridges",
+"Gene Barry"
+]
+],
+[
+"Which veteran cinematographer, known for Metropolis, devised the three-camera filming system used for I Love Lucy?",
+"Karl Freund",
+[
+"Gregg Toland",
+"James Wong Howe",
+"Karl Struss"
+]
+],
+[
+"Which MGM art director designed the Academy Award statuette?",
+"Cedric Gibbons",
+[
+"Hans Dreier",
+"William Cameron Menzies",
+"Anton Grot"
+]
+],
+[
+"Ray Harryhausen's stop-motion process was branded 'Dynamation' and debuted in which 1958 film?",
+"The 7th Voyage of Sinbad",
+[
+"The Beast from 20,000 Fathoms",
+"It Came from Beneath the Sea",
+"Jason and the Argonauts"
+]
+],
+[
+"Which 1937 Disney short was the first to use the multiplane camera?",
+"The Old Mill",
+[
+"Flowers and Trees",
+"Three Little Pigs",
+"The Band Concert"
+]
+],
+[
+"Who invented the rotoscope, patented in 1917?",
+"Max Fleischer",
+[
+"Ub Iwerks",
+"Winsor McCay",
+"Walter Lantz"
+]
+],
+[
+"Who composed the score of the original 1954 Godzilla?",
+"Akira Ifukube",
+[
+"Masaru Satō",
+"Toshiro Mayuzumi",
+"Fumio Hayasaka"
+]
+],
+[
+"Which musician played the zither score for The Third Man (1949)?",
+"Anton Karas",
+[
+"Miklós Rózsa",
+"Franz Waxman",
+"Mantovani"
+]
+],
+[
+"Who composed 'As Time Goes By', featured in Casablanca, in 1931?",
+"Herman Hupfeld",
+[
+"Irving Berlin",
+"Max Steiner",
+"Harry Warren"
+]
+],
+[
+"Which photographic technique was used by Douglas Trumbull for the 'Star Gate' sequence in 2001: A Space Odyssey?",
+"Slit-scan photography",
+[
+"Schüfftan process",
+"Front projection",
+"Optical printing with traveling mattes"
+]
+],
+[
+"Who won the Academy Award for Best Film Editing for Lawrence of Arabia (1962)?",
+"Anne V. Coates",
+[
+"Thelma Schoonmaker",
+"Margaret Booth",
+"Dede Allen"
+]
+]
+]
+},
+"music": {
+"easy": [
+[
+"Which band recorded 'Bohemian Rhapsody'?",
+"Queen",
+[
+"The Rolling Stones",
+"Led Zeppelin",
+"Pink Floyd"
+]
+],
+[
+"In which English city did the Beatles form?",
+"Liverpool",
+[
+"London",
+"Manchester",
+"Birmingham"
+]
+],
+[
+"Who sang 'Rolling in the Deep'?",
+"Adele",
+[
+"Beyoncé",
+"Rihanna",
+"Katy Perry"
+]
+],
+[
+"The flute belongs to which family of instruments?",
+"Woodwind",
+[
+"Brass",
+"Percussion",
+"Strings"
+]
+],
+[
+"In music, what does the term 'forte' mean?",
+"Loud",
+[
+"Soft",
+"Fast",
+"Slow"
+]
+],
+[
+"Who sang the 2019 hit 'Bad Guy'?",
+"Billie Eilish",
+[
+"Ariana Grande",
+"Dua Lipa",
+"Olivia Rodrigo"
+]
+],
+[
+"Which Disney movie features the song 'Let It Go'?",
+"Frozen",
+[
+"Moana",
+"Tangled",
+"Encanto"
+]
+],
+[
+"How many different letter names (A to G) are used for musical notes?",
+"Seven",
+[
+"Five",
+"Eight",
+"Twelve"
+]
+],
+[
+"Which instrument is the famous musician Yo-Yo Ma known for playing?",
+"Cello",
+[
+"Violin",
+"Flute",
+"Trumpet"
+]
+],
+[
+"Which brass instrument is played by moving a slide back and forth?",
+"Trombone",
+[
+"Trumpet",
+"Tuba",
+"French horn"
+]
+],
+[
+"Who sang 'Poker Face'?",
+"Lady Gaga",
+[
+"Madonna",
+"Pink",
+"Britney Spears"
+]
+],
+[
+"Which band sang 'Hey Jude'?",
+"The Beatles",
+[
+"The Beach Boys",
+"The Who",
+"The Kinks"
+]
+],
+[
+"What is singing without any instrumental accompaniment called?",
+"A cappella",
+[
+"Staccato",
+"Crescendo",
+"Falsetto"
+]
+],
+[
+"Which K-pop group released the hit song 'Dynamite' in 2020?",
+"BTS",
+[
+"BLACKPINK",
+"EXO",
+"TWICE"
+]
+],
+[
+"Who sang 'Shape of You'?",
+"Ed Sheeran",
+[
+"Justin Bieber",
+"Shawn Mendes",
+"Sam Smith"
+]
+],
+[
+"Which country is the pop group ABBA from?",
+"Sweden",
+[
+"Norway",
+"Denmark",
+"Finland"
+]
+],
+[
+"Which Broadway musical features the song 'Defying Gravity'?",
+"Wicked",
+[
+"Hamilton",
+"Cats",
+"Matilda"
+]
+],
+[
+"Who sang 'Blinding Lights'?",
+"The Weeknd",
+[
+"Drake",
+"Bruno Mars",
+"Post Malone"
+]
+],
+[
+"Which singer is known for the song 'Umbrella'?",
+"Rihanna",
+[
+"Beyoncé",
+"Alicia Keys",
+"Taylor Swift"
+]
+],
+[
+"What word describes the speed of a piece of music?",
+"Tempo",
+[
+"Pitch",
+"Harmony",
+"Timbre"
+]
+],
+[
+"Which large keyboard instrument with pipes is often found in churches?",
+"Organ",
+[
+"Accordion",
+"Harpsichord",
+"Synthesizer"
+]
+],
+[
+"Which composer wrote 'Für Elise'?",
+"Beethoven",
+[
+"Mozart",
+"Bach",
+"Chopin"
+]
+],
+[
+"Which composer wrote 'The Four Seasons'?",
+"Vivaldi",
+[
+"Handel",
+"Haydn",
+"Tchaikovsky"
+]
+],
+[
+"Who had a huge hit with 'Old Town Road'?",
+"Lil Nas X",
+[
+"Post Malone",
+"Travis Scott",
+"Drake"
+]
+],
+[
+"What does an orchestra conductor typically hold to lead the musicians?",
+"A baton",
+[
+"A tuning fork",
+"A metronome",
+"A mallet"
+]
+]
+],
+"medium": [
+[
+"How many strings does a standard violin have?",
+"4",
+[
+"3",
+"5",
+"6"
+]
+],
+[
+"Which Baroque composer wrote 'The Four Seasons'?",
+"Antonio Vivaldi",
+[
+"Johann Sebastian Bach",
+"George Frideric Handel",
+"Claudio Monteverdi"
+]
+],
+[
+"Which member of The Beatles was the drummer?",
+"Ringo Starr",
+[
+"George Harrison",
+"Paul McCartney",
+"John Lennon"
+]
+],
+[
+"Which Pink Floyd album has a prism and rainbow on its cover?",
+"The Dark Side of the Moon",
+[
+"Wish You Were Here",
+"The Wall",
+"Animals"
+]
+],
+[
+"Which pop star was born Stefani Germanotta?",
+"Lady Gaga",
+[
+"Katy Perry",
+"Pink",
+"Lorde"
+]
+],
+[
+"How many keys does a standard modern piano have?",
+"88",
+[
+"76",
+"92",
+"100"
+]
+],
+[
+"Which composer wrote the Ninth Symphony that includes 'Ode to Joy'?",
+"Ludwig van Beethoven",
+[
+"Wolfgang Amadeus Mozart",
+"Johannes Brahms",
+"Franz Schubert"
+]
+],
+[
+"Which band released the 1976 album 'Hotel California'?",
+"Eagles",
+[
+"Fleetwood Mac",
+"The Doobie Brothers",
+"Creedence Clearwater Revival"
+]
+],
+[
+"Which rapper released the 2000 album 'The Marshall Mathers LP'?",
+"Eminem",
+[
+"Jay-Z",
+"50 Cent",
+"Dr. Dre"
+]
+],
+[
+"Which artist released the 1982 album 'Thriller'?",
+"Michael Jackson",
+[
+"Prince",
+"Stevie Wonder",
+"Lionel Richie"
+]
+],
+[
+"Which Swedish group had hits with 'Dancing Queen' and 'Mamma Mia'?",
+"ABBA",
+[
+"Roxette",
+"Ace of Base",
+"Europe"
+]
+],
+[
+"Which singer is widely known as the 'Queen of Soul'?",
+"Aretha Franklin",
+[
+"Diana Ross",
+"Tina Turner",
+"Whitney Houston"
+]
+],
+[
+"In music, what term means to gradually get louder?",
+"Crescendo",
+[
+"Diminuendo",
+"Staccato",
+"Legato"
+]
+],
+[
+"Which band is fronted by the singer Bono?",
+"U2",
+[
+"Coldplay",
+"R.E.M.",
+"INXS"
+]
+],
+[
+"Which instrument is the famous musician Yo-Yo Ma known for playing?",
+"Cello",
+[
+"Violin",
+"Viola",
+"Double bass"
+]
+],
+[
+"Which Mozart opera features the character the Queen of the Night?",
+"The Magic Flute",
+[
+"Don Giovanni",
+"The Marriage of Figaro",
+"Così fan tutte"
+]
+],
+[
+"Which Adele album includes the song 'Rolling in the Deep'?",
+"21",
+[
+"19",
+"25",
+"30"
+]
+],
+[
+"Which singer was the frontman of Nirvana?",
+"Kurt Cobain",
+[
+"Eddie Vedder",
+"Chris Cornell",
+"Layne Staley"
+]
+],
+[
+"Which famous 1969 music festival was held in New York State?",
+"Woodstock",
+[
+"Monterey Pop",
+"Altamont",
+"Isle of Wight"
+]
+],
+[
+"Which music genre is Bob Marley most associated with?",
+"Reggae",
+[
+"Ska",
+"Calypso",
+"Soca"
+]
+],
+[
+"Which rock musician is nicknamed 'The Boss'?",
+"Bruce Springsteen",
+[
+"Billy Joel",
+"Bob Seger",
+"Tom Petty"
+]
+],
+[
+"Which artist released the 1984 album 'Purple Rain'?",
+"Prince",
+[
+"David Bowie",
+"Rick James",
+"George Michael"
+]
+],
+[
+"Which Russian composer wrote the ballet 'The Nutcracker'?",
+"Pyotr Ilyich Tchaikovsky",
+[
+"Igor Stravinsky",
+"Sergei Rachmaninoff",
+"Dmitri Shostakovich"
+]
+],
+[
+"Which former Beatle released the 1971 solo song 'Imagine'?",
+"John Lennon",
+[
+"Paul McCartney",
+"George Harrison",
+"Ringo Starr"
+]
+],
+[
+"Which British girl group released the 1996 hit 'Wannabe'?",
+"Spice Girls",
+[
+"All Saints",
+"Girls Aloud",
+"Little Mix"
+]
+]
+],
+"hard": [
+[
+"What is the title of Beethoven's only opera?",
+"Fidelio",
+[
+"Don Giovanni",
+"Euryanthe",
+"Oberon"
+]
+],
+[
+"Which founding member of Pink Floyd left the band in 1968?",
+"Syd Barrett",
+[
+"Roger Waters",
+"Richard Wright",
+"Nick Mason"
+]
+],
+[
+"Which composer's ballet 'The Rite of Spring' famously provoked a disturbance at its 1913 Paris premiere?",
+"Igor Stravinsky",
+[
+"Claude Debussy",
+"Sergei Prokofiev",
+"Maurice Ravel"
+]
+],
+[
+"Which saxophonist recorded the 1965 album 'A Love Supreme'?",
+"John Coltrane",
+[
+"Sonny Rollins",
+"Charlie Parker",
+"Ornette Coleman"
+]
+],
+[
+"On which Beatles album does 'Eleanor Rigby' appear?",
+"Revolver",
+[
+"Rubber Soul",
+"Sgt. Pepper's Lonely Hearts Club Band",
+"Help!"
+]
+],
+[
+"Who was the Beatles' drummer before Ringo Starr joined in 1962?",
+"Pete Best",
+[
+"Stuart Sutcliffe",
+"Jimmie Nicol",
+"Tony Sheridan"
+]
+],
+[
+"Which composer wrote the 'Goldberg Variations'?",
+"Johann Sebastian Bach",
+[
+"George Frideric Handel",
+"Domenico Scarlatti",
+"Joseph Haydn"
+]
+],
+[
+"The 'Anvil Chorus' comes from which Verdi opera?",
+"Il trovatore",
+[
+"La traviata",
+"Rigoletto",
+"Aida"
+]
+],
+[
+"Which French composer wrote 'Boléro'?",
+"Maurice Ravel",
+[
+"Claude Debussy",
+"Erik Satie",
+"Camille Saint-Saëns"
+]
+],
+[
+"Which 1965 Bob Dylan album opens with 'Like a Rolling Stone'?",
+"Highway 61 Revisited",
+[
+"Bringing It All Back Home",
+"Blonde on Blonde",
+"Blood on the Tracks"
+]
+],
+[
+"Which producer worked on Nirvana's 1991 album 'Nevermind'?",
+"Butch Vig",
+[
+"Steve Albini",
+"Rick Rubin",
+"Brendan O'Brien"
+]
+],
+[
+"Which Russian composer wrote the symphonic suite 'Scheherazade'?",
+"Nikolai Rimsky-Korsakov",
+[
+"Modest Mussorgsky",
+"Alexander Borodin",
+"Mikhail Glinka"
+]
+],
+[
+"Which composer wrote the Symphony No. 9 'From the New World'?",
+"Antonín Dvořák",
+[
+"Bedřich Smetana",
+"Leoš Janáček",
+"Johannes Brahms"
+]
+],
+[
+"Which Queen guitarist earned a PhD in astrophysics?",
+"Brian May",
+[
+"Roger Taylor",
+"John Deacon",
+"Jeff Beck"
+]
+],
+[
+"Which 1972 Stevie Wonder album contains 'Superstition'?",
+"Talking Book",
+[
+"Innervisions",
+"Songs in the Key of Life",
+"Fulfillingness' First Finale"
+]
+],
+[
+"Which Finnish composer wrote the tone poem 'Finlandia'?",
+"Jean Sibelius",
+[
+"Carl Nielsen",
+"Edvard Grieg",
+"Wilhelm Stenhammar"
+]
+],
+[
+"In a musical score, what does the Italian term 'tutti' indicate?",
+"All performers play together",
+[
+"Play very softly",
+"Pause for a measure",
+"Play detached notes"
+]
+],
+[
+"Which German band released the 1977 album 'Trans-Europe Express'?",
+"Kraftwerk",
+[
+"Can",
+"Tangerine Dream",
+"Neu!"
+]
+],
+[
+"Which American guitarist produced the 1997 album 'Buena Vista Social Club'?",
+"Ry Cooder",
+[
+"Carlos Santana",
+"Mark Knopfler",
+"Lee Ritenour"
+]
+],
+[
+"Who was the bassist in the Jimi Hendrix Experience?",
+"Noel Redding",
+[
+"Mitch Mitchell",
+"Billy Cox",
+"Jack Bruce"
+]
+],
+[
+"What was the name of Prince's backing band on the album 'Purple Rain'?",
+"The Revolution",
+[
+"The New Power Generation",
+"The Time",
+"The Family"
+]
+],
+[
+"Which 1966 Beach Boys album includes 'God Only Knows'?",
+"Pet Sounds",
+[
+"Smiley Smile",
+"Surf's Up",
+"Today!"
+]
+],
+[
+"Which composer wrote 'Vltava' (The Moldau) as part of the cycle 'Má vlast'?",
+"Bedřich Smetana",
+[
+"Antonín Dvořák",
+"Leoš Janáček",
+"Bohuslav Martinů"
+]
+],
+[
+"How many operas make up Wagner's 'Der Ring des Nibelungen'?",
+"Four",
+[
+"Three",
+"Five",
+"Six"
+]
+],
+[
+"Which 1971 Joni Mitchell album includes 'A Case of You'?",
+"Blue",
+[
+"Court and Spark",
+"Ladies of the Canyon",
+"Hejira"
+]
+]
+],
+"extreme": [
+[
+"Which composer wrote the opera Wozzeck, based on Georg Büchner's play Woyzeck?",
+"Alban Berg",
+[
+"Arnold Schoenberg",
+"Anton Webern",
+"Paul Hindemith"
+]
+],
+[
+"Who conducted the 1913 Paris premiere of Stravinsky's The Rite of Spring?",
+"Pierre Monteux",
+[
+"Ernest Ansermet",
+"Serge Koussevitzky",
+"Leopold Stokowski"
+]
+],
+[
+"Which pianist plays on 'Freddie Freeloader' on Miles Davis's Kind of Blue instead of Bill Evans?",
+"Wynton Kelly",
+[
+"Red Garland",
+"Herbie Hancock",
+"Ahmad Jamal"
+]
+],
+[
+"In what key are Bach's Goldberg Variations?",
+"G major",
+[
+"D major",
+"C major",
+"E-flat major"
+]
+],
+[
+"Which Hungarian composer wrote the one-act opera Duke Bluebeard's Castle?",
+"Béla Bartók",
+[
+"Zoltán Kodály",
+"Franz Liszt",
+"György Ligeti"
+]
+],
+[
+"Which Mahler symphony is nicknamed the 'Symphony of a Thousand'?",
+"Symphony No. 8",
+[
+"Symphony No. 2",
+"Symphony No. 5",
+"Symphony No. 9"
+]
+],
+[
+"Which pianist's 1975 solo improvised album, recorded in Germany, is The Köln Concert?",
+"Keith Jarrett",
+[
+"Bill Evans",
+"Chick Corea",
+"Brad Mehldau"
+]
+],
+[
+"Which 1965 John Coltrane album contains the four-part suite 'Acknowledgement', 'Resolution', 'Pursuance' and 'Psalm'?",
+"A Love Supreme",
+[
+"Giant Steps",
+"Ascension",
+"Meditations"
+]
+],
+[
+"Which 1978 Brian Eno album is the first in his 'Ambient' series?",
+"Music for Airports",
+[
+"Another Green World",
+"Discreet Music",
+"On Land"
+]
+],
+[
+"Who orchestrated the original 1924 jazz-band version of Gershwin's Rhapsody in Blue?",
+"Ferde Grofé",
+[
+"Leonard Bernstein",
+"Kurt Weill",
+"Paul Whiteman"
+]
+],
+[
+"In which type of place did Olivier Messiaen first perform his Quartet for the End of Time in 1941?",
+"A prisoner-of-war camp",
+[
+"A Paris cathedral",
+"A Vienna concert hall",
+"A Swiss sanatorium"
+]
+],
+[
+"Which American composer wrote Music for 18 Musicians (1976)?",
+"Steve Reich",
+[
+"Philip Glass",
+"Terry Riley",
+"John Adams"
+]
+],
+[
+"Which pianist gave the 1952 premiere of John Cage's 4′33″?",
+"David Tudor",
+[
+"Glenn Gould",
+"Morton Feldman",
+"Cecil Taylor"
+]
+],
+[
+"Which Ligeti work, used in Kubrick's 2001: A Space Odyssey, is a 1961 orchestral piece without conventional melody or rhythm?",
+"Atmosphères",
+[
+"Lontano",
+"Apparitions",
+"San Francisco Polyphony"
+]
+],
+[
+"Which Jamaican producer ran the Black Ark studio in Kingston?",
+"Lee 'Scratch' Perry",
+[
+"King Tubby",
+"Coxsone Dodd",
+"Prince Buster"
+]
+],
+[
+"Who invented the theremin, patented in the 1920s?",
+"Leon Theremin",
+[
+"Robert Moog",
+"Maurice Martenot",
+"Laurens Hammond"
+]
+],
+[
+"Which movement of Holst's The Planets is subtitled 'The Bringer of Jollity'?",
+"Jupiter",
+[
+"Venus",
+"Mercury",
+"Uranus"
+]
+],
+[
+"In which German town was J.S. Bach born?",
+"Eisenach",
+[
+"Leipzig",
+"Weimar",
+"Köthen"
+]
+],
+[
+"Which Brazilian composer wrote the Bachianas Brasileiras?",
+"Heitor Villa-Lobos",
+[
+"Carlos Gomes",
+"Alberto Ginastera",
+"Antônio Carlos Jobim"
+]
+],
+[
+"Which Argentine composer is most associated with 'nuevo tango'?",
+"Astor Piazzolla",
+[
+"Carlos Gardel",
+"Alberto Ginastera",
+"Osvaldo Pugliese"
+]
+],
+[
+"Who made the best-known 1922 orchestration of Mussorgsky's Pictures at an Exhibition?",
+"Maurice Ravel",
+[
+"Nikolai Rimsky-Korsakov",
+"Sergei Prokofiev",
+"Claude Debussy"
+]
+],
+[
+"Which Verdi opera premiered in Cairo in 1871?",
+"Aida",
+[
+"Otello",
+"Don Carlos",
+"La forza del destino"
+]
+],
+[
+"Which Bach work breaks off unfinished in its final fugue, Contrapunctus XIV?",
+"The Art of Fugue",
+[
+"The Musical Offering",
+"Clavier-Übung III",
+"Mass in B minor"
+]
+],
+[
+"Which composer wrote the opera Peter Grimes (1945)?",
+"Benjamin Britten",
+[
+"Ralph Vaughan Williams",
+"William Walton",
+"Michael Tippett"
+]
+],
+[
+"What does the musical term 'sforzando' indicate?",
+"A sudden, strongly accented note",
+[
+"A gradual slowing down",
+"A very soft passage",
+"A smooth, connected style"
+]
+]
+],
+"impossible": [
+[
+"On what date did Stravinsky's The Rite of Spring receive its premiere at the Théâtre des Champs-Élysées?",
+"29 May 1913",
+[
+"28 May 1913",
+"15 June 1913",
+"29 April 1912"
+]
+],
+[
+"Which Latin hymn to St John the Baptist supplied the syllables ut, re, mi, fa, sol, la used in Guido of Arezzo's solmization?",
+"Ut queant laxis",
+[
+"Veni Creator Spiritus",
+"Pange lingua gloriosi",
+"Dies irae"
+]
+],
+[
+"In which prisoner-of-war camp was Messiaen's Quatuor pour la fin du temps first performed, in January 1941?",
+"Stalag VIII-A",
+[
+"Stalag Luft III",
+"Stalag XVIII-A",
+"Oflag IV-C"
+]
+],
+[
+"What is the BWV number of Bach's Goldberg Variations?",
+"BWV 988",
+[
+"BWV 846",
+"BWV 1052",
+"BWV 1080"
+]
+],
+[
+"What is the Köchel catalogue number of Mozart's Requiem in D minor?",
+"K. 626",
+[
+"K. 525",
+"K. 550",
+"K. 622"
+]
+],
+[
+"In what key is Beethoven's Piano Sonata No. 32, Op. 111, his last piano sonata?",
+"C minor",
+[
+"C-sharp minor",
+"E-flat major",
+"D minor"
+]
+],
+[
+"Which pianist played on 'Freddie Freeloader' on Miles Davis's Kind of Blue, rather than Bill Evans?",
+"Wynton Kelly",
+[
+"Red Garland",
+"Herbie Hancock",
+"Tommy Flanagan"
+]
+],
+[
+"Whose painting 'White Light' appears on the cover of Ornette Coleman's 1960 album Free Jazz?",
+"Jackson Pollock",
+[
+"Willem de Kooning",
+"Mark Rothko",
+"Franz Kline"
+]
+],
+[
+"Stockhausen's electronic work Gesang der Jünglinge (1955–56) draws its text from which source?",
+"The Book of Daniel (Song of the Three Holy Children)",
+[
+"The Book of Psalms",
+"The Song of Songs",
+"Goethe's Faust"
+]
+],
+[
+"Whose recorded voice is the source material for Steve Reich's tape piece Come Out (1966)?",
+"Daniel Hamm",
+[
+"Claude Hamm",
+"Malcolm X",
+"Bayard Rustin"
+]
+],
+[
+"How many musical phrases make up the score of Terry Riley's In C?",
+"53",
+[
+"35",
+"48",
+"64"
+]
+],
+[
+"How many metronomes does Ligeti's Poème symphonique (1962) call for?",
+"100",
+[
+"10",
+"60",
+"200"
+]
+],
+[
+"Which Irish actress inspired Berlioz's Symphonie fantastique and later became his wife?",
+"Harriet Smithson",
+[
+"Marie Recio",
+"Estelle Duboeuf",
+"Maria Malibran"
+]
+],
+[
+"Which theorist wrote the 1725 counterpoint treatise Gradus ad Parnassum?",
+"Johann Joseph Fux",
+[
+"Gioseffo Zarlino",
+"Johann Mattheson",
+"Jean-Philippe Rameau"
+]
+],
+[
+"Which composer wrote the morality play Ordo Virtutum?",
+"Hildegard von Bingen",
+[
+"Hucbald of Saint-Amand",
+"Léonin",
+"Guillaume de Machaut"
+]
+],
+[
+"Who wrote the libretto for Monteverdi's L'Orfeo (1607)?",
+"Alessandro Striggio",
+[
+"Ottavio Rinuccini",
+"Giovanni Battista Guarini",
+"Lorenzo Da Ponte"
+]
+],
+[
+"Which session singer provided the wordless vocals on 'The Great Gig in the Sky' by Pink Floyd?",
+"Clare Torry",
+[
+"Madeline Bell",
+"Doris Troy",
+"Liza Strike"
+]
+],
+[
+"Who produced Miles Davis's album In a Silent Way (1969)?",
+"Teo Macero",
+[
+"George Avakian",
+"Rudy Van Gelder",
+"Creed Taylor"
+]
+],
+[
+"In classical harmony, on which scale degree is the Neapolitan chord built?",
+"Lowered second degree",
+[
+"Raised fourth degree",
+"Lowered sixth degree",
+"Lowered seventh degree"
+]
+],
+[
+"Which set of pitches spells the Tristan chord from the opening of Wagner's Tristan und Isolde?",
+"F, B, D♯, G♯",
+[
+"F, A♭, C, E",
+"E, G♯, B, D",
+"F, B, D, A♭"
+]
+],
+[
+"Which tala of 16 beats is the most common in Hindustani classical music?",
+"Teental",
+[
+"Jhaptal",
+"Ektal",
+"Rupak"
+]
+],
+[
+"Which Carnatic composer wrote the Pancharatna Kritis?",
+"Tyagaraja",
+[
+"Muthuswami Dikshitar",
+"Syama Sastri",
+"Purandara Dasa"
+]
+],
+[
+"On what date in 1954 did Elvis Presley record 'That's All Right' at Sun Studio?",
+"5 July 1954",
+[
+"19 July 1954",
+"5 June 1954",
+"15 August 1954"
+]
+],
+[
+"In which city did Robert Johnson make his first recording sessions in November 1936?",
+"San Antonio",
+[
+"Dallas",
+"Memphis",
+"Jackson"
+]
+],
+[
+"On what date was Verdi's Aida premiered at the Khedivial Opera House in Cairo?",
+"24 December 1871",
+[
+"24 December 1870",
+"1 January 1872",
+"24 February 1872"
+]
+]
+]
+},
+"games": {
+"easy": [
+[
+"What is the name of the princess Mario often rescues from Bowser?",
+"Princess Peach",
+[
+"Princess Zelda",
+"Princess Daisy",
+"Princess Rosalina"
+]
+],
+[
+"In The Legend of Zelda series, what is the name of the main hero you play as?",
+"Link",
+[
+"Zelda",
+"Ganon",
+"Navi"
+]
+],
+[
+"What is the name of the yellow, circular character who eats dots in a maze and avoids ghosts?",
+"Pac-Man",
+[
+"Q*bert",
+"Kirby",
+"Pong"
+]
+],
+[
+"In Among Us, what term is used for the players who secretly sabotage and kill others?",
+"Impostors",
+[
+"Traitors",
+"Spies",
+"Saboteurs"
+]
+],
+[
+"Which company created the Super Mario series?",
+"Nintendo",
+[
+"Sega",
+"Sony",
+"Microsoft"
+]
+],
+[
+"In Minecraft, what material do you use to make a Nether portal frame?",
+"Obsidian",
+[
+"Diamond",
+"Bedrock",
+"Iron"
+]
+],
+[
+"What is the name of Link's companion fairy in Ocarina of Time?",
+"Navi",
+[
+"Tatl",
+"Midna",
+"Epona"
+]
+],
+[
+"Which game features building and surviving with blocks in a world made of cubes, created by Markus 'Notch' Persson?",
+"Minecraft",
+[
+"Roblox",
+"Terraria",
+"Fortnite"
+]
+],
+[
+"What is the name of the pink round character in Nintendo's Kirby series?",
+"Kirby",
+[
+"Jigglypuff",
+"Waddle Dee",
+"Meta Knight"
+]
+],
+[
+"In Pokémon, which Pokémon evolves from Charmander?",
+"Charmeleon",
+[
+"Charizard",
+"Squirtle",
+"Ivysaur"
+]
+],
+[
+"What is the name of Mario's green-clad brother?",
+"Luigi",
+[
+"Wario",
+"Yoshi",
+"Toad"
+]
+],
+[
+"In Super Mario games, what is the name of the dinosaur-like companion Mario can ride?",
+"Yoshi",
+[
+"Donkey Kong",
+"Bowser",
+"Toadette"
+]
+],
+[
+"What is the name of the main villain king in most Super Mario games?",
+"Bowser",
+[
+"Ganondorf",
+"Dr. Eggman",
+"King Dedede"
+]
+],
+[
+"Who is Sonic the Hedgehog's two-tailed fox friend?",
+"Tails",
+[
+"Knuckles",
+"Shadow",
+"Amy"
+]
+],
+[
+"In Tetris, what are the falling pieces called?",
+"Tetrominoes",
+[
+"Pentominoes",
+"Blockoids",
+"Polygons"
+]
+],
+[
+"Which video game console is made by Sony and includes the PS5?",
+"PlayStation",
+[
+"Xbox",
+"Switch",
+"Dreamcast"
+]
+],
+[
+"What is the name of the handheld-home hybrid console released by Nintendo in 2017?",
+"Nintendo Switch",
+[
+"Wii U",
+"Game Boy Advance",
+"Nintendo 3DS"
+]
+],
+[
+"In Animal Crossing, what animal is Tom Nook?",
+"Tanuki",
+[
+"Fox",
+"Cat",
+"Dog"
+]
+],
+[
+"In Fortnite, what is the in-game currency called?",
+"V-Bucks",
+[
+"Robux",
+"Coins",
+"Gems"
+]
+],
+[
+"In Roblox, what is the in-game currency called?",
+"Robux",
+[
+"V-Bucks",
+"Rupees",
+"Minecoins"
+]
+],
+[
+"In Minecraft, which hostile mob shoots arrows at the player?",
+"Skeleton",
+[
+"Zombie",
+"Creeper",
+"Enderman"
+]
+],
+[
+"What is the name of the main character in the Halo series, known as Master ___?",
+"Master Chief",
+[
+"Master Sergeant",
+"Master Captain",
+"Master Blaster"
+]
+],
+[
+"In Pokémon, what item is thrown to catch wild Pokémon?",
+"Poké Ball",
+[
+"Net Ball",
+"Capture Disc",
+"Pokécube"
+]
+],
+[
+"What is the name of the ape character who throws barrels in a classic Nintendo arcade game?",
+"Donkey Kong",
+[
+"Diddy Kong",
+"King Kong",
+"Crash Bandicoot"
+]
+],
+[
+"In Super Mario games, what do you collect to gain an extra life in the form of a green mushroom?",
+"1-Up Mushroom",
+[
+"Super Star",
+"Fire Flower",
+"Poison Mushroom"
+]
+]
+],
+"medium": [
+[
+"What is the name of Mario's younger twin brother?",
+"Luigi",
+[
+"Wario",
+"Toad",
+"Yoshi"
+]
+],
+[
+"In Pac-Man, the four ghosts are Blinky, Pinky, Inky, and which other?",
+"Clyde",
+[
+"Sue",
+"Dave",
+"Spike"
+]
+],
+[
+"Who created Minecraft?",
+"Markus Persson",
+[
+"John Carmack",
+"Hideo Kojima",
+"Gabe Newell"
+]
+],
+[
+"What is the name of Sonic the Hedgehog's two-tailed fox sidekick?",
+"Tails",
+[
+"Knuckles",
+"Shadow",
+"Amy"
+]
+],
+[
+"Which company developed Fortnite?",
+"Epic Games",
+[
+"Activision",
+"Ubisoft",
+"Valve"
+]
+],
+[
+"Which Pokémon does Pikachu evolve into?",
+"Raichu",
+[
+"Pichu",
+"Plusle",
+"Electabuzz"
+]
+],
+[
+"Who is the armored protagonist of the Halo series?",
+"Master Chief",
+[
+"Marcus Fenix",
+"Doomguy",
+"Commander Shepard"
+]
+],
+[
+"Which fictional US state is Grand Theft Auto V set in?",
+"San Andreas",
+[
+"Liberty State",
+"Vice State",
+"North Yankton"
+]
+],
+[
+"Which Nintendo console, released in 2006, popularized motion controls with the Remote?",
+"Wii",
+[
+"GameCube",
+"Switch",
+"Nintendo 64"
+]
+],
+[
+"Which puzzle game features the line \"The cake is a lie\"?",
+"Portal",
+[
+"Half-Life",
+"BioShock",
+"Braid"
+]
+],
+[
+"Which company developed Half-Life?",
+"Valve",
+[
+"id Software",
+"Bungie",
+"Blizzard"
+]
+],
+[
+"What was Mario originally called in the 1981 arcade game Donkey Kong?",
+"Jumpman",
+[
+"Mr. Video",
+"Plumber Pete",
+"Marty"
+]
+],
+[
+"Which video game series stars the archaeologist Lara Croft?",
+"Tomb Raider",
+[
+"Uncharted",
+"Indiana Jones",
+"Resident Evil"
+]
+],
+[
+"In which game do you play as the Dragonborn?",
+"Skyrim",
+[
+"The Witcher 3",
+"Dragon Age: Origins",
+"Dark Souls"
+]
+],
+[
+"What green creature in Minecraft sneaks up on players and explodes?",
+"Creeper",
+[
+"Zombie",
+"Enderman",
+"Slime"
+]
+],
+[
+"Which company developed Overwatch?",
+"Blizzard Entertainment",
+[
+"Riot Games",
+"Electronic Arts",
+"Bungie"
+]
+],
+[
+"Who is the spiky-haired protagonist of Final Fantasy VII?",
+"Cloud Strife",
+[
+"Squall Leonhart",
+"Sephiroth",
+"Tidus"
+]
+],
+[
+"What is the currency called in the Animal Crossing series?",
+"Bells",
+[
+"Coins",
+"Rupees",
+"Gil"
+]
+],
+[
+"Which company created Sonic the Hedgehog?",
+"Sega",
+[
+"Nintendo",
+"Atari",
+"Capcom"
+]
+],
+[
+"Kratos is the main character of which video game series?",
+"God of War",
+[
+"Devil May Cry",
+"Darksiders",
+"Bayonetta"
+]
+],
+[
+"Who is the white-haired monster hunter in The Witcher games?",
+"Geralt of Rivia",
+[
+"Vesemir",
+"Dandelion",
+"Aiden Pearce"
+]
+],
+[
+"In Mario Kart, which item is notorious for targeting the player in first place?",
+"Blue shell",
+[
+"Banana peel",
+"Green shell",
+"Bob-omb"
+]
+],
+[
+"Which of these is a starter Pokémon from the original Kanto games?",
+"Squirtle",
+[
+"Chikorita",
+"Torchic",
+"Piplup"
+]
+],
+[
+"Who is the main protagonist of the original Metal Gear Solid?",
+"Solid Snake",
+[
+"Big Boss",
+"Raiden",
+"Revolver Ocelot"
+]
+],
+[
+"What is the name of Valve's digital game distribution platform?",
+"Steam",
+[
+"Origin",
+"Epic Games Store",
+"Battle.net"
+]
+]
+],
+"hard": [
+[
+"What was Pac-Man's original title in Japan?",
+"Puck Man",
+[
+"Pak Runner",
+"Dot Man",
+"Mr. Munch"
+]
+],
+[
+"At which institution did Half-Life's Gordon Freeman earn his doctorate?",
+"MIT",
+[
+"Caltech",
+"Stanford",
+"Black Mesa University"
+]
+],
+[
+"Which designer created Tetris in 1984?",
+"Alexey Pajitnov",
+[
+"Gunpei Yokoi",
+"Eugene Jarvis",
+"Vladimir Pokhilko"
+]
+],
+[
+"In Metal Gear Solid 3: Snake Eater, the protagonist Naked Snake later becomes known by what title?",
+"Big Boss",
+[
+"Solid Snake",
+"Liquid Snake",
+"Revolver Ocelot"
+]
+],
+[
+"What is the name of the main setting in the original Dark Souls?",
+"Lordran",
+[
+"Boletaria",
+"Drangleic",
+"Yharnam"
+]
+],
+[
+"In Skyrim, what is the English name of the Shout whose words are 'Fus Ro Dah'?",
+"Unrelenting Force",
+[
+"Dragonrend",
+"Whirlwind Sprint",
+"Storm Call"
+]
+],
+[
+"Who is the final boss of EarthBound?",
+"Giygas",
+[
+"Porky Minch",
+"Starman Deluxe",
+"Master Belch"
+]
+],
+[
+"To which school of witchers does Geralt of Rivia belong?",
+"School of the Wolf",
+[
+"School of the Cat",
+"School of the Griffin",
+"School of the Bear"
+]
+],
+[
+"What is Tails' real name in the Sonic the Hedgehog series?",
+"Miles Prower",
+[
+"Miles Edgeworth",
+"Marcus Fox",
+"Tyler Prower"
+]
+],
+[
+"Which company manufactured the Neo Geo home console and arcade system?",
+"SNK",
+[
+"Capcom",
+"Taito",
+"Namco"
+]
+],
+[
+"Which Street Fighter II character hails from Brazil?",
+"Blanka",
+[
+"Dhalsim",
+"Zangief",
+"Balrog"
+]
+],
+[
+"What is Scorpion's real name in Mortal Kombat?",
+"Hanzo Hasashi",
+[
+"Kuai Liang",
+"Kenshi Takahashi",
+"Takeda Takahashi"
+]
+],
+[
+"What is Cloud Strife's hometown in Final Fantasy VII?",
+"Nibelheim",
+[
+"Midgar",
+"Kalm",
+"Cosmo Canyon"
+]
+],
+[
+"Who founded the underwater city of Rapture in BioShock?",
+"Andrew Ryan",
+[
+"Frank Fontaine",
+"Sander Cohen",
+"Atlas"
+]
+],
+[
+"In what year was Minecraft's full 1.0 version officially released?",
+"2011",
+[
+"2009",
+"2010",
+"2013"
+]
+],
+[
+"Which game first introduced Yoshi?",
+"Super Mario World",
+[
+"Super Mario Bros. 3",
+"Super Mario 64",
+"Yoshi's Island"
+]
+],
+[
+"What was Mario's original name in the arcade game Donkey Kong?",
+"Jumpman",
+[
+"Mr. Video",
+"Plumber Pete",
+"Carpenter Joe"
+]
+],
+[
+"What does GLaDOS stand for in Portal?",
+"Genetic Lifeform and Disk Operating System",
+[
+"Giant Logic and Data Operating System",
+"General Laboratory and Defense Operating System",
+"Genetic Logic and Disk Observation System"
+]
+],
+[
+"What is the player character called in the original Fallout (1997)?",
+"Vault Dweller",
+[
+"Lone Wanderer",
+"Sole Survivor",
+"Courier"
+]
+],
+[
+"Which studio developed Hollow Knight?",
+"Team Cherry",
+[
+"Studio MDHR",
+"Moon Studios",
+"Yacht Club Games"
+]
+],
+[
+"Who created Undertale?",
+"Toby Fox",
+[
+"Edmund McMillen",
+"Lucas Pope",
+"Jonathan Blow"
+]
+],
+[
+"How many playable characters are in the original Super Smash Bros. (1999), counting unlockables?",
+"12",
+[
+"8",
+"10",
+"14"
+]
+],
+[
+"What is the name of the city devastated by the T-virus in Resident Evil 2?",
+"Raccoon City",
+[
+"Silent Hill",
+"Arklay City",
+"Rockport"
+]
+],
+[
+"What is the setting island of The Legend of Zelda: Link's Awakening called?",
+"Koholint Island",
+[
+"Outset Island",
+"Windfall Island",
+"Lanayru Island"
+]
+],
+[
+"What is the name of Commander Shepard's starship in the original Mass Effect?",
+"Normandy",
+[
+"Nostromo",
+"Rocinante",
+"Serenity"
+]
+]
+],
+"extreme": [
+[
+"Which composer wrote most of the Chrono Trigger score before falling ill, leaving Nobuo Uematsu to complete the remainder?",
+"Yasunori Mitsuda",
+[
+"Motoi Sakuraba",
+"Koji Kondo",
+"Hitoshi Sakimoto"
+]
+],
+[
+"Which studio developed the original Deus Ex, released in 2000?",
+"Ion Storm",
+[
+"Looking Glass Studios",
+"Irrational Games",
+"Eidos Montréal"
+]
+],
+[
+"On which Nintendo hardware add-on was the original The Legend of Zelda first released in Japan in 1986?",
+"Famicom Disk System",
+[
+"Satellaview",
+"Famicom Modem",
+"64DD"
+]
+],
+[
+"In which US state is the Black Mesa Research Facility located in Half-Life?",
+"New Mexico",
+[
+"Nevada",
+"Arizona",
+"Colorado"
+]
+],
+[
+"In which city did Alexey Pajitnov create the original Tetris in 1984?",
+"Moscow",
+[
+"Leningrad",
+"Kyiv",
+"Riga"
+]
+],
+[
+"Who created the Konami Code while debugging the NES version of Gradius?",
+"Kazuhisa Hashimoto",
+[
+"Hideo Kojima",
+"Shigeru Miyamoto",
+"Yoshinori Kitase"
+]
+],
+[
+"Which programmer led the creation of the 1962 MIT game Spacewar!?",
+"Steve Russell",
+[
+"Ralph Baer",
+"Nolan Bushnell",
+"Willy Higinbotham"
+]
+],
+[
+"In which game did Knuckles the Echidna make his series debut?",
+"Sonic the Hedgehog 3",
+[
+"Sonic the Hedgehog 2",
+"Sonic CD",
+"Sonic Adventure"
+]
+],
+[
+"What is the name of the planet on which the original 1986 Metroid is set?",
+"Zebes",
+[
+"SR388",
+"Tallon IV",
+"Aether"
+]
+],
+[
+"What was the development codename of the Nintendo GameCube?",
+"Dolphin",
+[
+"Revolution",
+"Project Reality",
+"Atlantis"
+]
+],
+[
+"Dinosaur Planet, a Rare game originally in development for the Nintendo 64, was reworked into which GameCube title?",
+"Star Fox Adventures",
+[
+"Donkey Kong Jungle Beat",
+"Metroid Prime",
+"Banjo-Kazooie: Grunty's Revenge"
+]
+],
+[
+"Which studio developed the original 1997 Grand Theft Auto?",
+"DMA Design",
+[
+"Bullfrog Productions",
+"Core Design",
+"Psygnosis"
+]
+],
+[
+"What is the name of the kingdom in which the first Dark Souls takes place?",
+"Lordran",
+[
+"Drangleic",
+"Lothric",
+"Boletaria"
+]
+],
+[
+"Which ship does the player start with in the original 1984 Elite?",
+"Cobra Mk III",
+[
+"Sidewinder",
+"Viper",
+"Asp Mk II"
+]
+],
+[
+"In what year is the original BioShock (2007) set?",
+"1960",
+[
+"1952",
+"1958",
+"1968"
+]
+],
+[
+"Which Final Fantasy game introduced the Active Time Battle system?",
+"Final Fantasy IV",
+[
+"Final Fantasy II",
+"Final Fantasy V",
+"Final Fantasy VI"
+]
+],
+[
+"Who hid the first widely known video game Easter egg in the Atari 2600 game Adventure?",
+"Warren Robinett",
+[
+"Howard Scott Warshaw",
+"David Crane",
+"Rob Fulop"
+]
+],
+[
+"What was Pac-Man's original Japanese title?",
+"Puck-Man",
+[
+"Pakku-Man",
+"Gobble Man",
+"Mazeman"
+]
+],
+[
+"Who was the original character designer of Sonic the Hedgehog?",
+"Naoto Ohshima",
+[
+"Yuji Naka",
+"Hirokazu Yasuhara",
+"Takashi Iizuka"
+]
+],
+[
+"In Portal, what does the acronym GLaDOS stand for?",
+"Genetic Lifeform and Disk Operating System",
+[
+"Generic Laboratory and Disk Operating System",
+"Genetic Logic and Data Operating System",
+"Global Lifeform and Disk Optimization System"
+]
+],
+[
+"Who directed the original 1996 Resident Evil?",
+"Shinji Mikami",
+[
+"Hideki Kamiya",
+"Keiji Inafune",
+"Yoshiki Okamoto"
+]
+],
+[
+"In the original Fallout (1997), which Vault is the player character's home?",
+"Vault 13",
+[
+"Vault 101",
+"Vault 111",
+"Vault 8"
+]
+],
+[
+"Which sound chip gave the Commodore 64 its distinctive audio?",
+"MOS 6581 SID",
+[
+"Paula",
+"POKEY",
+"Yamaha YM2612"
+]
+],
+[
+"Which CPU, based on the 6502 design, did the NES use?",
+"Ricoh 2A03",
+[
+"Zilog Z80",
+"Motorola 68000",
+"Ricoh 5A22"
+]
+],
+[
+"In what year was the full 1.0 version of Minecraft released?",
+"2011",
+[
+"2009",
+"2010",
+"2012"
+]
+]
+],
+"impossible": [
+[
+"Tennis for Two (1958), an early interactive electronic game on an oscilloscope, was built by William Higinbotham at which institution?",
+"Brookhaven National Laboratory",
+[
+"Los Alamos National Laboratory",
+"MIT Lincoln Laboratory",
+"Bell Telephone Laboratories"
+]
+],
+[
+"On which computer was the original 1962 version of Spacewar! first developed?",
+"DEC PDP-1",
+[
+"DEC PDP-8",
+"IBM 704",
+"MIT TX-0"
+]
+],
+[
+"In the Japanese materials for the original Pac-Man, what is the character name of the red ghost Blinky?",
+"Oikake",
+[
+"Machibuse",
+"Kimagure",
+"Otoboke"
+]
+],
+[
+"Who programmed the 1980 Atari 2600 game Adventure, which contains one of the earliest known video game Easter eggs?",
+"Warren Robinett",
+[
+"Howard Scott Warshaw",
+"Rick Maurer",
+"Tod Frye"
+]
+],
+[
+"Alexey Pajitnov created Tetris in 1985 while working at which Soviet institution?",
+"Dorodnitsyn Computing Centre of the Academy of Sciences",
+[
+"Moscow State University Faculty of Physics",
+"Keldysh Institute of Applied Mathematics",
+"Glushkov Institute of Cybernetics"
+]
+],
+[
+"In which programming language was the original mainframe version of Zork written at MIT?",
+"MDL",
+[
+"Lisp",
+"PL/I",
+"FORTRAN"
+]
+],
+[
+"Who wrote the original Colossal Cave Adventure, first created around 1975–76 on a PDP-10?",
+"Will Crowther",
+[
+"Don Woods",
+"Scott Adams",
+"Dave Lebling"
+]
+],
+[
+"Which CPU powered the original 1981 Donkey Kong arcade hardware?",
+"Zilog Z80",
+[
+"Intel 8080",
+"MOS 6502",
+"Motorola 6809"
+]
+],
+[
+"Which CPU did the original 1978 Space Invaders arcade hardware use?",
+"Intel 8080",
+[
+"Zilog Z80",
+"MOS 6502",
+"Motorola 6800"
+]
+],
+[
+"The Super Nintendo's Ricoh 5A22 CPU is based on which processor core?",
+"WDC 65C816",
+[
+"Motorola 68000",
+"Zilog Z80A",
+"MOS 6502"
+]
+],
+[
+"Which Yamaha FM synthesis chip served as the main sound chip of the Sega Genesis/Mega Drive?",
+"YM2612",
+[
+"YM2151",
+"YM2203",
+"YM3812"
+]
+],
+[
+"What is the name of the custom Sharp CPU used in the original Nintendo Game Boy?",
+"Sharp LR35902",
+[
+"Ricoh 2A03",
+"Hudson HuC6280",
+"NEC V810"
+]
+],
+[
+"What was the name of Ralph Baer's prototype that preceded the Magnavox Odyssey?",
+"Brown Box",
+[
+"Black Box",
+"Gray Box",
+"Blue Box"
+]
+],
+[
+"Which company manufactured the 1971 arcade game Computer Space, created by Nolan Bushnell and Ted Dabney?",
+"Nutting Associates",
+[
+"Atari, Inc.",
+"Midway Manufacturing",
+"Williams Electronics"
+]
+],
+[
+"On what date was id Software's Doom first released?",
+"December 10, 1993",
+[
+"December 3, 1993",
+"November 22, 1993",
+"January 14, 1994"
+]
+],
+[
+"What hexadecimal 'magic number' is used in the fast inverse square root function (Q_rsqrt) from the Quake III Arena source code?",
+"0x5f3759df",
+[
+"0x5f375a86",
+"0x5f400000",
+"0x5f3759dd"
+]
+],
+[
+"What was the original working title of Minecraft in its earliest development?",
+"Cave Game",
+[
+"Block Game",
+"Craftworld",
+"Mine Quest"
+]
+],
+[
+"Which 1989 Capcom Famicom horror RPG was a main inspiration for the original Resident Evil?",
+"Sweet Home",
+[
+"Gargoyle's Quest",
+"Maniac Mansion",
+"Haunted Mansion Quest"
+]
+],
+[
+"Cyan's Myst was originally authored using which software?",
+"HyperCard",
+[
+"Macromedia Director",
+"SuperCard",
+"Authorware"
+]
+],
+[
+"Capcom's original Street Fighter II arcade release ran on which arcade system board?",
+"CP System (CPS-1)",
+[
+"Neo Geo MVS",
+"Sega System 16",
+"Namco System 22"
+]
+],
+[
+"Which engineer is credited with designing the Atari 2600's TIA (Television Interface Adaptor) chip?",
+"Jay Miner",
+[
+"Steve Wozniak",
+"Al Alcorn",
+"Bob Yannes"
+]
+],
+[
+"Which engineer designed the Commodore 64's SID (6581) sound chip?",
+"Bob Yannes",
+[
+"Chuck Peddle",
+"Jay Miner",
+"Al Charpentier"
+]
+],
+[
+"What was the working title of Pokémon during its development by Game Freak?",
+"Capsule Monsters",
+[
+"Pocket Creatures",
+"Monster Link",
+"Kaiju Collector"
+]
+],
+[
+"What was the placeholder working name of Kirby during the development of Kirby's Dream Land?",
+"Popopo",
+[
+"Pupupu",
+"Poyo",
+"Dedede"
+]
+],
+[
+"On which platform was Konami's original Castlevania (Akumajō Dracula) first released in September 1986?",
+"Famicom Disk System",
+[
+"MSX2",
+"Standard Famicom cartridge",
+"Arcade (Nintendo VS. System)"
+]
+]
+]
+}
+}
