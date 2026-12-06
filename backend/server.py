@@ -16,6 +16,8 @@ from botcore.bot import PreviewBlocked
 from auth import auth_router
 from api_routes import api
 from personal_routes import router as personal_router
+from public_routes import router as public_router
+from setup_routes import router as setup_router, members_router
 from audit import audit_middleware
 
 logging.basicConfig(level=logging.INFO, format="%(asctime)s - %(name)s - %(levelname)s - %(message)s")
@@ -80,6 +82,9 @@ app.middleware("http")(audit_middleware)
 app.include_router(auth_router)
 app.include_router(api)
 app.include_router(personal_router)
+app.include_router(public_router)
+app.include_router(setup_router)
+app.include_router(members_router)
 
 
 @app.exception_handler(PreviewBlocked)

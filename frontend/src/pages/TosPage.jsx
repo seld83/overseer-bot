@@ -8,6 +8,7 @@ export const Footer = ({ centered }) => (
     <span>© Overseer</span>
     <Link to="/tos" data-testid="footer-tos-link" className="text-[#8B6FC6] font-bold">Terms of Service</Link>
     <Link to="/privacy" data-testid="footer-privacy-link" className="text-[#8B6FC6] font-bold">Privacy Policy</Link>
+    <Link to="/stats" data-testid="footer-stats-link" className="text-[#8B6FC6] font-bold">Live stats</Link>
     <span data-testid="footer-contact">Contact me on Discord: <b>{CONTACT.name}</b> (ID {CONTACT.id})</span>
   </footer>
 );

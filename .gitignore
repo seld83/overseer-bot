@@ -82,11 +82,6 @@ memory/test_credentials.md
 android-sdk/
 
 # overlay black-box crash/user-report dumps — session data, never history
-frontend/node_modules/.cache/default-development/0.pack
-frontend/node_modules/.cache/default-development/2.pack
-frontend/node_modules/.cache/default-development/5.pack
-frontend/node_modules/.cache/default-development/7.pack
-frontend/node_modules/.cache/default-development/6.pack
 
 # Secrets and local-only files (never commit these)
 .env
@@ -112,5 +107,3 @@ scripts/seed_test_users.py
 design_guidelines.json
 memory/
 scripts/
-frontend/node_modules/.cache/default-development/3.pack
-frontend/node_modules/.cache/default-development/4.pack

@@ -26,10 +26,11 @@ import ApplicationsTab from "@/pages/tabs/ApplicationsTab";
 import OwnerSystemsTab from "@/pages/tabs/OwnerSystemsTab";
 import ServerActivityTab from "@/pages/tabs/ServerActivityTab";
 import BuildTab from "@/pages/tabs/BuildTab";
+import QuickSetupTab from "@/pages/tabs/QuickSetupTab";
 
 const SECTIONS = [
   ["Overview", [["stats", "Stats", StatsTab, false, "view"], ["inbox", "Inbox", InboxTab, false, "manage"], ["activity", "Activity log", ServerActivityTab, false, "owner"]]],
-  ["Setup", [["features", "Features", FeaturesTab, true, "manage"], ["channels", "Channels & Roles", ChannelsTab, true, "channels"], ["customize", "Customize", CustomizeTab, true, "manage"],
+  ["Setup", [["quicksetup", "Quick Bot Set Up", QuickSetupTab, false, "manage"], ["features", "Features", FeaturesTab, true, "manage"], ["channels", "Channels & Roles", ChannelsTab, true, "channels"], ["customize", "Customize", CustomizeTab, true, "manage"],
     ["build", "Presets & builder", BuildTab, false, "owner"], ["commands", "Commands", CommandsTab, true, "owner"], ["access", "Dashboard access", AccessTab, false, "owner"]]],
   ["Moderation", [["automod", "AutoMod", AutomodTab, true, "messages"], ["words", "Blocked words", WordsTab, false, "moderate"], ["warnings", "Warnings & Tickets", WarningsTab, false, "moderate"],
     ["purge", "Purge backups", PurgeTab, false, "messages"], ["owner-systems", "Anti-raid & schedules", OwnerSystemsTab, true, "owner"]]],

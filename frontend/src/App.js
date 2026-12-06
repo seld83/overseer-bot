@@ -10,6 +10,7 @@ import OwnerPage from "@/pages/OwnerPage";
 import AccountPage from "@/pages/AccountPage";
 import MyOverseerPage from "@/pages/MyOverseerPage";
 import TrialsPage from "@/pages/TrialsPage";
+import StatsPage from "@/pages/StatsPage";
 import { LoginPage, RegisterPage, SetupPage, DiscordCallback, ForgotPage, ResetPage } from "@/pages/AuthPages";
 import { Toaster } from "@/components/ui/sonner";
 import TosPage from "@/pages/TosPage";
@@ -47,6 +48,7 @@ export default function App() {
           <Route path="/discord/callback" element={<CallbackRoute />} />
           <Route path="/tos" element={<TosPage />} />
           <Route path="/privacy" element={<PrivacyPage />} />
+          <Route path="/stats" element={<StatsPage />} />
           <Route element={<Protected />}>
             <Route path="/" element={<ServersPage />} />
             <Route path="/servers/:gid" element={<ServerPage />} />

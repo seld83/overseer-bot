@@ -88,13 +88,38 @@ async def deliver(bot, d):
         else:
             e = discord.Embed(title="💌 A time capsule just opened!", description=d["text"], color=0xFFD1DC)
             e.set_footer(text=f"Sealed by {d['user_name']} on {datetime.fromtimestamp(d['created'], timezone.utc):%B %d, %Y}")
-        await u.send(embed=e)
+        await u.send(embed=e, view=snooze_view(d["id"]) if d["kind"] == "remind" else None)
         if d.get("repeat"):
             await db.reminders.update_one({"id": d["id"], "sent": False}, {"$set": {"due": next_due(d), "last_sent": time.time()}})
         else:
             await db.reminders.update_one({"id": d["id"]}, {"$set": {"sent": True, "sent_at": time.time()}})
     except discord.HTTPException as e:
         await db.reminders.update_one({"id": d["id"]}, {"$set": {"sent": True, "failed": f"Couldn't DM ({e.status})"}})
+
+
+SNOOZE = "taffy:snooze:"
+SNOOZES = [("10 min", 600), ("1 hour", 3600)]
+
+
+def snooze_view(rid, done: str | None = None):
+    v = discord.ui.View(timeout=None)
+    for label, secs in SNOOZES:
+        v.add_item(discord.ui.Button(label=f"Snooze {label}", emoji="💤", style=discord.ButtonStyle.secondary, custom_id=f"{SNOOZE}{rid}:{secs}", disabled=bool(done)))
+    return v
+
+
+async def snooze(i: discord.Interaction, rid: str, secs: int):
+    d = await db.reminders.find_one({"id": rid, "to_id": str(i.user.id), "kind": "remind"}, {"_id": 0})
+    if not d or secs not in dict((s, s) for _, s in SNOOZES):
+        return await i.response.send_message("I can't snooze that reminder.", ephemeral=True)
+    if await db.reminders.count_documents({"user_id": d["user_id"], "sent": False}) >= MAX_ACTIVE:
+        return await i.response.send_message(f"You already have {MAX_ACTIVE} reminders waiting.", ephemeral=True)
+    due = time.time() + secs
+    await db.reminders.insert_one({**{k: v for k, v in d.items() if k not in ("sent_at", "last_sent", "failed", "cancelled")},
+                                   "id": secrets.token_urlsafe(9), "due": due, "sent": False, "repeat": None, "snoozed_from": rid, "created": time.time()})
+    label = next(lbl for lbl, s in SNOOZES if s == secs)
+    await i.response.edit_message(view=snooze_view(rid, done=label))
+    await i.followup.send(f"💤 Snoozed for {label} — I'll remind you again <t:{int(due)}:R>.", ephemeral=True)
 
 
 class TTT(discord.ui.View):
@@ -292,6 +317,9 @@ class Personal(commands.Cog):
     @commands.Cog.listener()
     async def on_interaction(self, i: discord.Interaction):
         cid = (i.data or {}).get("custom_id", "") if i.type == discord.InteractionType.component else ""
+        if cid.startswith(SNOOZE):
+            rid, secs = cid[len(SNOOZE):].rsplit(":", 1)
+            return await snooze(i, rid, int(secs) if secs.isdigit() else 0)
         if cid.startswith(access.EXT_PREFIX):
             await access.fresh(0)
             kind, oid = cid[len(access.EXT_PREFIX):].split(":", 1)

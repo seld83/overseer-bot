@@ -282,6 +282,8 @@ class TaffyBot(commands.Bot):
         await state.load_allowlist()
         if self.silent:
             return
+        from public_routes import mark_online
+        await mark_online()
         from . import access
         await access.load()
         await access.seed_existing(self)
@@ -301,6 +303,8 @@ class TaffyBot(commands.Bot):
         if self.silent:
             return
         from audit import audit, discord_actor
+        from public_routes import bump_commands
+        await bump_commands()
         opts = " ".join(f"{o['name']}={o.get('value', '')}" for o in (interaction.data or {}).get("options", []) if "value" in o)
         await audit("command", f"/{command.qualified_name}", discord_actor(interaction.user), guild_id=interaction.guild_id or "",
                     detail=opts[:300])
